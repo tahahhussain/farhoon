@@ -723,5 +723,65 @@
   "file": "115-dua-entering-leaving-home.json",
   "slug": "dua-entering-leaving-home",
   "title": "دعاء دخول المنزل والخروج منه: الصحيح والضعيف وآداب الدخول"
+ },
+ {
+  "number": 116,
+  "file": "116-qalqalah.json",
+  "slug": "qalqalah",
+  "title": "القلقلة في التجويد: حروفها قطب جد ومراتبها الصغرى والكبرى مع الأمثلة"
+ },
+ {
+  "number": 117,
+  "file": "117-makharij-al-huruf.json",
+  "slug": "makharij-al-huruf",
+  "title": "مخارج الحروف: المخارج الخمسة والسبعة عشر في جدول وكيف تعرف مخرج الحرف"
+ },
+ {
+  "number": 118,
+  "file": "118-madd-rules.json",
+  "slug": "madd-rules",
+  "title": "أحكام المد في التجويد: أنواع المدود ومقدار كل مد بالحركات"
+ },
+ {
+  "number": 119,
+  "file": "119-surat-al-mulk-virtue.json",
+  "slug": "surat-al-mulk-virtue",
+  "title": "فضل سورة الملك: ما صح وما لم يصح من الأحاديث مع درجة كل حديث"
+ },
+ {
+  "number": 120,
+  "file": "120-how-to-memorize-quran.json",
+  "slug": "how-to-memorize-quran",
+  "title": "طريقة حفظ القرآن: خطة عملية بمقدار يومي وجدول مراجعة"
+ },
+ {
+  "number": 121,
+  "file": "121-teaching-quran-to-kids.json",
+  "slug": "teaching-quran-to-kids",
+  "title": "تحفيظ القرآن للأطفال: العمر المناسب وطرق مجرّبة وجدول"
+ },
+ {
+  "number": 122,
+  "file": "122-prophets-stories-for-kids.json",
+  "slug": "prophets-stories-for-kids",
+  "title": "قصص الأنبياء للأطفال: ملخصات قصيرة من القرآن مع الدرس والآية"
+ },
+ {
+  "number": 123,
+  "file": "123-zakat-on-worn-gold.json",
+  "slug": "zakat-on-worn-gold",
+  "title": "زكاة الذهب الملبوس: هل تجب فيه الزكاة؟ أقوال العلماء وطريقة الحساب"
+ },
+ {
+  "number": 124,
+  "file": "124-zakat-on-stocks.json",
+  "slug": "zakat-on-stocks",
+  "title": "زكاة الأسهم: كيف تحسبها للمضاربة وللاستثمار مع أمثلة وقرار المجمع"
+ },
+ {
+  "number": 125,
+  "file": "125-sadaqah-jariyah.json",
+  "slug": "sadaqah-jariyah",
+  "title": "الصدقة الجارية: تعريفها وأمثلتها وحكمها عن الميت والحي"
  }
 ]
