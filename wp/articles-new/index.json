@@ -813,5 +813,65 @@
   "file": "125-sadaqah-jariyah.json",
   "slug": "sadaqah-jariyah",
   "title": "الصدقة الجارية: تعريفها وأمثلتها وحكمها عن الميت والحي"
+ },
+ {
+  "number": 126,
+  "file": "126-istighfar.json",
+  "slug": "istighfar",
+  "title": "الاستغفار: فضله وصيغه الثابتة وعلاقته بالرزق وما لم يثبت"
+ },
+ {
+  "number": 127,
+  "file": "127-ghusl-janabah.json",
+  "slug": "ghusl-janabah",
+  "title": "الغسل من الجنابة: متى يجب وكيف يكون المجزئ والكامل خطوة بخطوة"
+ },
+ {
+  "number": 128,
+  "file": "128-wiping-over-socks.json",
+  "slug": "wiping-over-socks",
+  "title": "المسح على الخفين: شروطه ومدته للمقيم والمسافر وحكم الجورب"
+ },
+ {
+  "number": 129,
+  "file": "129-sujud-tilawah.json",
+  "slug": "sujud-tilawah",
+  "title": "سجود التلاوة: حكمه وعدد سجداته ومواضعها وما يقال فيه"
+ },
+ {
+  "number": 130,
+  "file": "130-istisqa-rain-dua.json",
+  "slug": "istisqa-rain-dua",
+  "title": "صلاة الاستسقاء: صفتها وحكمها وأدعية المطر والرعد والريح"
+ },
+ {
+  "number": 131,
+  "file": "131-al-muawwidhatayn.json",
+  "slug": "al-muawwidhatayn",
+  "title": "المعوذتان: فضلهما ومعناهما ومتى تقرآن وسبب نزولهما"
+ },
+ {
+  "number": 132,
+  "file": "132-kaffarat-yamin.json",
+  "slug": "kaffarat-yamin",
+  "title": "كفارة اليمين: مقدار الإطعام والكسوة والصيام وخلاف المذاهب"
+ },
+ {
+  "number": 133,
+  "file": "133-birr-al-walidayn.json",
+  "slug": "birr-al-walidayn",
+  "title": "بر الوالدين: فضله ووسائله العملية وحدود الطاعة وبرهما بعد الموت"
+ },
+ {
+  "number": 134,
+  "file": "134-silat-al-rahim.json",
+  "slug": "silat-al-rahim",
+  "title": "صلة الرحم: حكمها ومن هم الأرحام وكيف تصلهم وإن آذوك"
+ },
+ {
+  "number": 135,
+  "file": "135-tafkhim-tarqiq.json",
+  "slug": "tafkhim-tarqiq",
+  "title": "التفخيم والترقيق في التجويد: حروفه وأحكام الراء واللام والألف"
  }
 ]
