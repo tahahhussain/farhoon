@@ -1,0 +1,179 @@
+{
+ "number": 48,
+ "slug": "who-can-break-fast-ramadan",
+ "category": "Fasting",
+ "title": "Who Is Exempt from Fasting in Ramadan? The Seven Excuses and the Ruling on Each",
+ "meta_title": "Who Is Exempt from Fasting in Ramadan? 7 Excuses | Farhoon",
+ "meta_description": "Who is exempt from fasting in Ramadan: the sick, travellers, the elderly, pregnant or nursing women, menstruation, fear of harm, with a qada/fidya table.",
+ "focus_keyword": "who is exempt from fasting in ramadan",
+ "keywords": [
+  {
+   "keyword": "who is exempt from fasting in ramadan",
+   "type": "primary",
+   "est_monthly_searches": "1,000–4,000, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium; many pages list the groups without one table of make-up and fidyah (estimated)"
+  },
+  {
+   "keyword": "valid excuses to not fast in ramadan",
+   "type": "secondary",
+   "est_monthly_searches": "500–2,000, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium; common on educational and fatwa sites (estimated)"
+  },
+  {
+   "keyword": "who can break their fast in ramadan",
+   "type": "question",
+   "est_monthly_searches": "500–2,000, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy to medium (estimated)"
+  },
+  {
+   "keyword": "exemptions from fasting",
+   "type": "secondary",
+   "est_monthly_searches": "500–2,000 (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy to medium (estimated)"
+  },
+  {
+   "keyword": "can i break my fast if i am very thirsty",
+   "type": "question",
+   "est_monthly_searches": "200–800, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy; short scattered answers (estimated)"
+  },
+  {
+   "keyword": "who makes up fasts and who pays fidya",
+   "type": "long-tail",
+   "est_monthly_searches": "100–500 (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy (estimated)"
+  },
+  {
+   "keyword": "concession to break fast for sick and traveller",
+   "type": "LSI",
+   "est_monthly_searches": "200–800 (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium (estimated)"
+  }
+ ],
+ "keyword_variations": [
+  "who is exempt from fasting in ramadan",
+  "who is exempt from fasting",
+  "who doesn't have to fast in ramadan",
+  "who is allowed not to fast in ramadan",
+  "valid reasons to break fast",
+  "excuses for not fasting in ramadan",
+  "exemptions from fasting in islam",
+  "who can break fast in ramadan",
+  "rukhsah to break the fast",
+  "breaking fast to save someone drowning",
+  "من يرخص لهم في الفطر في رمضان"
+ ],
+ "featured_snippet": {
+  "target_query": "who is allowed not to fast in ramadan",
+  "type": "table",
+  "html": "<table>\n<thead><tr><th>Person with an excuse</th><th>Ruling on not fasting</th><th>What they owe</th></tr></thead>\n<tbody>\n<tr><td>Sick, with recovery expected</td><td>Concession</td><td>Make-up (qada)</td></tr>\n<tr><td>Chronically ill</td><td>Concession</td><td>Fidyah</td></tr>\n<tr><td>Traveller</td><td>Concession</td><td>Make-up</td></tr>\n<tr><td>Elderly and unable to fast</td><td>Concession</td><td>Fidyah</td></tr>\n<tr><td>Pregnant and breastfeeding women</td><td>Concession when there is fear of harm</td><td>Make-up according to the majority, with disagreement</td></tr>\n<tr><td>Women in menstruation or post-natal bleeding</td><td>Obligatory; fasting is forbidden</td><td>Make-up</td></tr>\n<tr><td>Someone who fears death, or rescues another person</td><td>Concession, and may be obligatory</td><td>Make-up</td></tr>\n</tbody>\n</table>"
+ },
+ "excerpt": "A complete summary of who is exempt from fasting in Ramadan, from the sick and the traveller to pregnant women, menstruation and fear of death, with a table showing whether each owes a make-up fast or fidyah.",
+ "reading_minutes": 10,
+ "featured_image": {
+  "headline": "Who Is Exempt from Fasting?",
+  "alt": "Who is exempt from fasting in Ramadan: table of excuses, make-up fasts and fidyah"
+ },
+ "cta_text": "Review the rulings of fasting in the simplified fiqh section of Rafiq Al-Taa, our free ad-free app (Arabic interface), with a Ramadan timetable and prayer times. Coming soon to Google Play.",
+ "images": [
+  {
+   "file": "who-can-break-fast-ramadan-cover-en.webp",
+   "alt": "Cover image for the article on who is exempt from fasting in Ramadan on a Farhoon background",
+   "caption": "",
+   "type": "cover",
+   "spec": "Title: Who is exempt from fasting in Ramadan? | The seven excuses and the ruling on each"
+  },
+  {
+   "file": "ramadan-fasting-excuses-qada-fidya-table-en.webp",
+   "alt": "Table of people with excuses in Ramadan and whether they owe a make-up fast or fidyah",
+   "caption": "According to the majority of scholars",
+   "type": "table",
+   "spec": "Title: Make-up or fidyah? | Sick, recovery expected → make-up | Chronically ill → fidyah | Traveller → make-up | Elderly and unable to fast → fidyah | Pregnant and breastfeeding → make-up according to the majority (disputed) | Menstruation and post-natal bleeding → must not fast + make-up | Fear of death or rescuing another → make-up"
+  },
+  {
+   "file": "ramadan-excuse-or-obligation-diagram-en.webp",
+   "alt": "Diagram distinguishing between breaking the fast as a concession and as an obligation in Ramadan",
+   "caption": "",
+   "type": "diagram",
+   "spec": "Title: Concession or obligation? | A concession, fasting still allowed: the traveller, the sick without serious harm | Breaking the fast is obligatory: menstruation and post-natal bleeding, fear of death, the sick person harmed by fasting, the rescuer who can only rescue by breaking the fast"
+  },
+  {
+   "file": "ramadan-excuse-steps-after-ramadan-en.webp",
+   "alt": "Practical steps for someone who broke the fast with an excuse in Ramadan",
+   "caption": "",
+   "type": "steps",
+   "spec": "Title: Broke your fast with an excuse? Four steps | Record the number of days and the reason right after Ramadan | Temporary excuse → plan your make-up before Sha'ban | Permanent excuse → feed a poor person for each day | Ask a trustworthy scholar and your doctor about your case"
+  }
+ ],
+ "content_html": "<p>There are seven well-known groups who are allowed not to fast in Ramadan: the sick, the traveller, the elderly person who cannot fast, pregnant and breastfeeding women, someone who fears death from extreme hunger or thirst, and someone who needs to break the fast to rescue another person. For women in menstruation or post-natal bleeding, not fasting is an obligation, not just a concession. This article is a summary of <strong>who is exempt from fasting in Ramadan</strong> and what each person owes, a make-up fast or fidyah, with one complete table and links to the detailed articles.</p>\n\n<h2>Who is allowed not to fast in Ramadan?</h2>\n<div class=\"f-snippet\"><table>\n<thead><tr><th>Person with an excuse</th><th>Ruling on not fasting</th><th>What they owe</th></tr></thead>\n<tbody>\n<tr><td>Sick, with recovery expected</td><td>Concession</td><td>Make-up (qada)</td></tr>\n<tr><td>Chronically ill</td><td>Concession</td><td>Fidyah</td></tr>\n<tr><td>Traveller</td><td>Concession</td><td>Make-up</td></tr>\n<tr><td>Elderly and unable to fast</td><td>Concession</td><td>Fidyah</td></tr>\n<tr><td>Pregnant and breastfeeding women</td><td>Concession when there is fear of harm</td><td>Make-up according to the majority, with disagreement</td></tr>\n<tr><td>Women in menstruation or post-natal bleeding</td><td>Obligatory; fasting is forbidden</td><td>Make-up</td></tr>\n<tr><td>Someone who fears death, or rescues another person</td><td>Concession, and may be obligatory</td><td>Make-up</td></tr>\n</tbody>\n</table></div>\n<p>The basis for these concessions is the saying of Allah:</p>\n<blockquote><bdi dir=\"rtl\" lang=\"ar\">﴿أَيَّامًا مَعْدُودَاتٍ ۚ فَمَنْ كَانَ مِنْكُمْ مَرِيضًا أَوْ عَلَىٰ سَفَرٍ فَعِدَّةٌ مِنْ أَيَّامٍ أُخَرَ ۚ وَعَلَى الَّذِينَ يُطِيقُونَهُ فِدْيَةٌ طَعَامُ مِسْكِينٍ ۖ فَمَنْ تَطَوَّعَ خَيْرًا فَهُوَ خَيْرٌ لَهُ ۚ وَأَنْ تَصُومُوا خَيْرٌ لَكُمْ ۖ إِنْ كُنْتُمْ تَعْلَمُونَ﴾</bdi> \"[Fasting for] a limited number of days. So whoever among you is ill or on a journey [during them] - then an equal number of other days [are to be made up]. And upon those who are able [to fast, but with hardship] - a ransom [as substitute] of feeding a poor person [each day]. And whoever volunteers good [i.e., excess] - it is better for him. But to fast is best for you, if you only knew.\" (Surah Al-Baqarah 2:184, translation: Sahih International)</blockquote>\n<p>And His saying in the next verse:</p>\n<blockquote><bdi dir=\"rtl\" lang=\"ar\">﴿فَمَنْ شَهِدَ مِنْكُمُ الشَّهْرَ فَلْيَصُمْهُ ۖ وَمَنْ كَانَ مَرِيضًا أَوْ عَلَىٰ سَفَرٍ فَعِدَّةٌ مِنْ أَيَّامٍ أُخَرَ ۗ يُرِيدُ اللَّهُ بِكُمُ الْيُسْرَ وَلَا يُرِيدُ بِكُمُ الْعُسْرَ﴾</bdi> \"So whoever sights [the crescent of] the month, let him fast it; and whoever is ill or on a journey - then an equal number of other days. Allah intends for you ease and does not intend for you hardship.\" (Surah Al-Baqarah 2:185, translation: Sahih International)</blockquote>\n<p>The principle that unites all these excuses is the removal of hardship and harm: fasting is an act of worship meant to build taqwa (God-consciousness), not to destroy oneself. That is why scholars tied every concession to the presence of its cause: once the cause is gone, the obligation to fast returns.</p>\n\n<h2>What is the difference between a make-up fast and fidyah?</h2>\n<p>Before the details, it helps to know the difference between the two rulings, because every excuse leads to one of them:</p>\n<ul>\n<li><strong>Make-up (qada):</strong> fasting after Ramadan the same number of days you missed, before the next Ramadan begins. It is owed by everyone whose excuse is temporary and expected to end, such as a sick person expected to recover, a traveller and a menstruating woman.</li>\n<li><strong>Fidyah:</strong> feeding one poor person for each day. According to the majority its amount is one mudd of the country's food (about 600 to 750 grams of rice or wheat), and some scholars allowed a filling meal. It is owed by someone whose excuse is permanent and not expected to end, such as an elderly person unable to fast and someone with a chronic illness.</li>\n</ul>\n<p>The heavy expiation (kaffarah) is something else: it is specific to someone who deliberately has intercourse during a day of Ramadan. You will find the difference between it and fidyah, and the amount of each, in our article on <a href=\"/en/blog/fasting-kaffarah-fidyah/\">kaffarah and fidyah in fasting</a>.</p>\n\n<h2>The sick: when may they break the fast?</h2>\n<p>Not every illness allows breaking the fast. The majority, including the four imams, hold that the illness that allows it is one that gets worse with fasting, or whose recovery is delayed by it, or with which fasting causes clear hardship; and someone who fears falling ill if they fast is treated the same way. A minor ailment, such as a light cold that fasting does not affect, does not allow breaking the fast. See the IslamQA fatwa on <a href=\"https://islamqa.info/ar/answers/12488\">the illness that allows breaking the fast</a> (Arabic).</p>\n<ul>\n<li><strong>An illness with recovery expected:</strong> they break the fast and make up the days after recovering.</li>\n<li><strong>A chronic illness with no hope of recovery:</strong> they break the fast and feed one poor person for each day, with no make-up.</li>\n</ul>\n<p>Chronic illnesses, diabetes and the doctor's role are covered in detail in our article on <a href=\"/en/blog/fasting-sick-traveler/\">fasting for the sick and the traveller</a>.</p>\n\n<h2>The traveller: can they break the fast on every journey?</h2>\n<p>A traveller may break the fast by consensus of the scholars, whether fasting is hard for them or not, and they must make up the days. The majority require that the journey reach the distance at which prayers are shortened, estimated at about 80 kilometres, and that the traveller not break the fast before leaving the built-up area of their town. The evidence for the choice is that Hamzah ibn 'Amr al-Aslami (may Allah be pleased with him) asked the Prophet ﷺ about fasting while travelling, and he said:</p>\n<blockquote>\"If you wish, fast, and if you wish, break your fast.\" (Sahih al-Bukhari 1943; Sahih Muslim 1121)</blockquote>\n<p>Fasting is better for someone who finds it easy, and breaking the fast is better for someone who finds it hard. The distance according to each school, when breaking the fast may begin, and the ruling for drivers and aircrew are in our article on <a href=\"/en/blog/fasting-sick-traveler/\">fasting for the sick and the traveller</a>.</p>\n<!--IMG:2-->\n\n<h2>The elderly person who cannot fast</h2>\n<p>Someone who has reached an age at which they cannot fast, or at which fasting clearly harms them, does not have to fast or make up the days, because there is no hope that they will be able to fast later; instead they feed one poor person for each day. The evidence is the saying of Ibn 'Abbas (may Allah be pleased with them both) about the verse <bdi dir=\"rtl\" lang=\"ar\">﴿وَعَلَى الَّذِينَ يُطِيقُونَهُ فِدْيَةٌ طَعَامُ مِسْكِينٍ﴾</bdi> (\"And upon those who are able [to fast, but with hardship] - a ransom [as substitute] of feeding a poor person\"): it is not abrogated; it refers to the old man and the old woman who cannot fast, so they feed one poor person in place of each day (Sahih al-Bukhari 4505).</p>\n<p>An important note: if the elderly person has lost awareness and the ability to discern, such as someone with severe dementia, they are no longer religiously accountable, so according to many scholars they owe neither fasting nor fidyah, because acts of worship depend on a sound mind.</p>\n\n<!--CTA:rafiq-->\n\n<h2>Pregnant and breastfeeding women: make-up or fidyah?</h2>\n<p>Pregnant and breastfeeding women may break the fast if they fear for themselves or for the child. If there is no fear and no hardship, they must fast. The evidence for the concession is the saying of the Prophet ﷺ:</p>\n<blockquote>\"Allah has relieved the traveller of half the prayer, and has relieved the pregnant and breastfeeding woman of fasting.\" (Sunan Abi Dawud 2408 with similar wording; graded hasan by Ibn Hajar and Shu'ayb al-Arna'ut)</blockquote>\n<p>Scholars differ about what they owe after breaking the fast. The majority say a make-up fast; the Shafi'is and Hanbalis add fidyah if the fear was for the child alone; the Malikis distinguish between the pregnant and the breastfeeding woman; and it is reported from Ibn 'Abbas and Ibn 'Umar (may Allah be pleased with them) that fidyah is due without a make-up fast. The four schools are explained with their evidence in our article on <a href=\"/en/blog/pregnant-breastfeeding-fasting/\">fasting while pregnant or breastfeeding</a>.</p>\n\n<h2>Menstruation and post-natal bleeding: breaking the fast is an obligation, not a concession</h2>\n<p>This case differs from everything above. A woman in menstruation (hayd) or post-natal bleeding (nifas) is not allowed to fast at all; if she fasts, her fast is not valid, and she is sinful if she does so deliberately. She must make up the days, by consensus of the scholars. The Prophet ﷺ said, when explaining the deficiency in a woman's religion:</p>\n<blockquote>\"Is it not the case that when she menstruates she does not pray or fast?\" (Sahih al-Bukhari 304)</blockquote>\n<p>And A'ishah (may Allah be pleased with her) said: \"That used to happen to us, and we were commanded to make up the fasts, but we were not commanded to make up the prayers.\" (Sahih Muslim 335)</p>\n<ul>\n<li>If menstruation starts, even a moment before sunset, that day's fast is broken and it must be made up.</li>\n<li>If her bleeding stops before dawn and she intends to fast, her fast is valid even if she delays the ritual bath (ghusl) until after dawn.</li>\n<li>If her bleeding stops during the day, she must make up that day, and scholars differ about whether she must refrain from eating for the rest of it.</li>\n</ul>\n\n<h2>Someone who fears death from extreme hunger or thirst</h2>\n<p>Someone who starts fasting and then becomes so hungry or thirsty that they fear death or serious harm, such as a person working under scorching sun who becomes severely exhausted, must break the fast as much as is needed to remove the harm, and then make up that day. This falls under the meaning of illness, and under the general meaning of the saying of Allah:</p>\n<blockquote><bdi dir=\"rtl\" lang=\"ar\">﴿وَلَا تَقْتُلُوا أَنْفُسَكُمْ ۚ إِنَّ اللَّهَ كَانَ بِكُمْ رَحِيمًا﴾</bdi> \"And do not kill yourselves [or one another]. Indeed, Allah is to you ever Merciful.\" (Surah An-Nisa 4:29, translation: Sahih International)</blockquote>\n<p>But it is important to distinguish between the normal hardship of fasting, such as bearable hunger and thirst, which does not allow breaking the fast, and a real danger to health. People with physically demanding jobs should intend to fast from the night before; if something happens during the day that makes them fear harm, they break the fast and make it up later. It is good for them to organise their work in Ramadan in a way that makes it lighter.</p>\n\n<h2>Someone who breaks the fast to rescue another person</h2>\n<p>Someone who needs to break the fast to save a person whose life is protected from death, such as rescuing someone drowning or pulling someone out of a fire, and who cannot do so without breaking the fast, may do so; in fact the jurists say they must, because preserving life comes first. They make up the day. The same applies to rescue workers and firefighters who have to drink during a demanding rescue. Routine work that does not reach this level does not by itself allow breaking the fast.</p>\n<!--IMG:3-->\n\n<h2>A complete table: who may break the fast, and what do they owe?</h2>\n<p>This table brings all the cases together according to the majority of scholars, noting the most important disagreement:</p>\n<table>\n<thead><tr><th>Case</th><th>Ruling on not fasting</th><th>Make-up</th><th>Fidyah</th><th>Note</th></tr></thead>\n<tbody>\n<tr><td>Sick, with recovery expected</td><td>Allowed, and may be obligatory if harm is feared</td><td>Yes</td><td>No</td><td>After recovery</td></tr>\n<tr><td>Chronically ill, no hope of recovery</td><td>Allowed</td><td>No</td><td>Yes</td><td>Based on a trustworthy doctor's report</td></tr>\n<tr><td>Traveller</td><td>Allowed</td><td>Yes</td><td>No</td><td>After leaving the town</td></tr>\n<tr><td>Elderly and unable to fast</td><td>Allowed</td><td>No</td><td>Yes</td><td>If still mentally aware</td></tr>\n<tr><td>Pregnant and breastfeeding women</td><td>Allowed when there is fear of harm</td><td>Yes, according to the majority</td><td>Disputed</td><td>See the detailed article</td></tr>\n<tr><td>Menstruation and post-natal bleeding</td><td>Obligatory; fasting is not valid</td><td>Yes, by consensus</td><td>No</td><td>Prayers are not made up</td></tr>\n<tr><td>Someone who fears death from hunger or thirst</td><td>Obligatory</td><td>Yes</td><td>No</td><td>Only as much as removes the harm</td></tr>\n<tr><td>Someone who broke the fast to rescue another</td><td>Allowed, and may be obligatory</td><td>Yes</td><td>No</td><td>Drowning, fire and the like</td></tr>\n</tbody>\n</table>\n<p>Added to this are those who do not have to fast at all: a child who has not reached puberty, and someone who is insane. They owe neither make-up nor fidyah, although training children to fast is recommended.</p>\n\n<h2>When must the days be made up, and how do I plan it?</h2>\n<p>For everyone who broke the fast for a temporary excuse, the time for making up is wide: from after Eid until the end of Sha'ban of the following year, and doing it sooner is better. According to the majority, the days do not have to be consecutive. Someone who delays making up without an excuse until another Ramadan arrives owes, along with the make-up, the feeding of one poor person for each day according to the majority, and only the make-up according to the Hanafis. Full details, with a table of days, are in our article on <a href=\"/en/blog/making-up-ramadan-fasts/\">making up missed Ramadan fasts</a>.</p>\n<p>A practical tip: write down the number of days you missed and the reason as soon as Ramadan ends, because many people forget the number after a few months. Ramadan 1448 AH is expected to begin around 8 February 2027 according to the Umm al-Qura calendar, and the actual date depends on the sighting of the new moon.</p>\n<!--IMG:4-->\n\n<h2>Common mistakes about the concessions to break the fast</h2>\n<ul>\n<li><strong>Breaking the fast for the slightest ailment:</strong> a mild headache or ordinary tiredness does not allow breaking the fast as long as fasting does no harm.</li>\n<li><strong>Insisting on fasting despite harm:</strong> a sick person whom a trustworthy doctor warns against fasting, and who fasts anyway, may be sinful, because the Shariah forbids harming oneself.</li>\n<li><strong>Paying fidyah instead of making up, when recovery is expected:</strong> fidyah only counts for someone whose excuse is permanent.</li>\n<li><strong>A menstruating woman fasting out of shyness:</strong> her fast is not valid, and abstaining in front of people does not change the ruling, so she must not fast and must make up the days.</li>\n<li><strong>Forgetting the number of days:</strong> then act on the safer side, that is, the larger number you think most likely.</li>\n</ul>\n<p><strong>Rafiq Al-Taa</strong>, our free ad-free Islamic app by Farhoon with an Arabic interface, has a section on simplified fiqh and fatwas where you can review the rulings of fasting, a Ramadan timetable and prayer times with an adhan that works even when the app is closed, and a Hijri calendar that shows where you are in the month. It is coming soon to Google Play, with no ads and no account needed. For a complete plan for the whole month, see our <a href=\"/en/blog/ramadan-guide/\">complete Ramadan guide</a>.</p>\n\n<h2>Summary</h2>\n<p>The concessions to break the fast in Ramadan are a mercy from Allah, and each concession is tied to its cause. The sick, the traveller, pregnant and breastfeeding women, and anyone who fears death or rescues another person break the fast and make up the days. The elderly person who cannot fast and the chronically ill feed one poor person for each day. Women in menstruation or post-natal bleeding must not fast and must make up the days. What we have presented is a summary of the majority view, so ask the people of knowledge in your country about your particular situation, and consult a trustworthy doctor about everything related to your health.</p>\n\n<!--CTA:rafiq-->",
+ "faq": [
+  {
+   "q": "Who are the people with excuses who may break the fast in Ramadan?",
+   "a": "They are: the sick person whom fasting harms or for whom it is very hard; the traveller whose journey reaches the distance for shortening prayers; the elderly person unable to fast; pregnant and breastfeeding women who fear for themselves or the child; someone who fears death from extreme hunger or thirst; and someone who needs to break the fast to rescue another. For women in menstruation or post-natal bleeding, not fasting is an obligation, not a concession."
+  },
+  {
+   "q": "Who owes a make-up fast and who owes fidyah?",
+   "a": "Everyone whose excuse is temporary and expected to end makes up the days, such as the sick person expected to recover, the traveller, women after menstruation or post-natal bleeding, and someone who broke the fast for fear of death. Someone whose excuse is permanent feeds one poor person for each day, such as the elderly person unable to fast and the chronically ill with no hope of recovery. Pregnant and breastfeeding women are a matter of disagreement; the majority say make-up."
+  },
+  {
+   "q": "Can I break my fast in Ramadan because of extreme thirst at work?",
+   "a": "The normal hardship of hunger and thirst does not allow breaking the fast. But if thirst becomes so severe that the fasting person fears death or serious harm, they must break the fast as much as is needed to remove the harm, and then make up that day. People with demanding jobs should intend to fast from the night before and arrange their work to make it lighter."
+  },
+  {
+   "q": "Is a menstruating woman's fast valid if she fasts?",
+   "a": "No. The fast of a woman in menstruation or post-natal bleeding is not valid, and fasting is forbidden for her. By consensus of the scholars she must make up the days she missed, but not the prayers, because of the hadith of A'ishah (may Allah be pleased with her): we were commanded to make up the fasts and not commanded to make up the prayers (Muslim)."
+  },
+  {
+   "q": "Does an elderly person who has lost awareness owe fidyah?",
+   "a": "Someone who has lost awareness and discernment because of severe dementia or the like is no longer religiously accountable, so according to many scholars they owe neither fasting nor fidyah, because acts of worship depend on a sound mind. An elderly person who is still aware but unable to fast must feed one poor person for each day. It is good to ask scholars about unclear cases."
+  },
+  {
+   "q": "Must someone who broke the fast to rescue a drowning person make up the day?",
+   "a": "Yes. Someone who broke the fast to save a protected life from death, such as a drowning person or someone trapped in a fire, and could only do so by breaking the fast, did what is permitted and in fact obligatory for them. They make up that day only, with no kaffarah and no sin."
+  }
+ ],
+ "internal_links": [
+  "ramadan-guide",
+  "fasting-sick-traveler",
+  "pregnant-breastfeeding-fasting",
+  "fasting-kaffarah-fidyah",
+  "making-up-ramadan-fasts"
+ ],
+ "sources": [
+  {
+   "title": "The Quran: Surah Al-Baqarah 2:184–185 - Quran.com",
+   "url": "https://quran.com/2/184-185"
+  },
+  {
+   "title": "Sahih al-Bukhari 4505: Ibn 'Abbas on the verse of fidyah - Sunnah.com",
+   "url": "https://sunnah.com/bukhari:4505"
+  },
+  {
+   "title": "Sahih al-Bukhari 1943: if you wish, fast, and if you wish, break your fast - Sunnah.com",
+   "url": "https://sunnah.com/bukhari:1943"
+  },
+  {
+   "title": "Sahih Muslim 335: menstruating women make up fasts, not prayers - Sunnah.com",
+   "url": "https://sunnah.com/muslim:335"
+  },
+  {
+   "title": "IslamQA: the illness that allows breaking the fast (Arabic)",
+   "url": "https://islamqa.info/ar/answers/12488"
+  },
+  {
+   "title": "IslamQA: ruling on pregnant and breastfeeding women who do not fast in Ramadan (Arabic)",
+   "url": "https://islamqa.info/ar/answers/49794"
+  },
+  {
+   "title": "IslamQA: when is it forbidden for a traveller to break the fast? (Arabic)",
+   "url": "https://islamqa.info/ar/answers/50758"
+  }
+ ]
+}

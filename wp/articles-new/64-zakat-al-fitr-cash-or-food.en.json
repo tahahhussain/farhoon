@@ -1,0 +1,184 @@
+{
+ "number": 64,
+ "slug": "zakat-al-fitr-cash-or-food",
+ "category": "Zakat",
+ "title": "Zakat al-Fitr in Cash or Food? The Scholars' Views, Their Evidence and Contemporary Fatwas",
+ "meta_title": "Zakat al-Fitr in Cash or Food? Scholars' Views | Farhoon",
+ "meta_description": "Can zakat al-fitr be paid in cash? Evidence of the majority and the Hanafis, fatwas of Dar al-Ifta and Ibn Baz, and how to work out the value step by step.",
+ "focus_keyword": "zakat al fitr in cash",
+ "keywords": [
+  {
+   "keyword": "zakat al fitr in cash",
+   "type": "primary",
+   "est_monthly_searches": "1,000–5,000, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium; IslamQA and charity sites rank, few compare all three views fairly (estimated)"
+  },
+  {
+   "keyword": "can zakat al fitr be paid in money",
+   "type": "question",
+   "est_monthly_searches": "500–2,000, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy to medium (estimated)"
+  },
+  {
+   "keyword": "zakat al fitr food or money",
+   "type": "secondary",
+   "est_monthly_searches": "500–2,000, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium (estimated)"
+  },
+  {
+   "keyword": "zakat al fitr hanafi cash",
+   "type": "long-tail",
+   "est_monthly_searches": "100–500, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy (estimated)"
+  },
+  {
+   "keyword": "how much is zakat al fitr in cash",
+   "type": "question",
+   "est_monthly_searches": "2,000–10,000, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium; charities and local councils publish yearly amounts (estimated)"
+  },
+  {
+   "keyword": "ibn taymiyyah zakat al fitr value",
+   "type": "long-tail",
+   "est_monthly_searches": "50–200 (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy (estimated)"
+  },
+  {
+   "keyword": "how to calculate zakat al fitr",
+   "type": "question",
+   "est_monthly_searches": "1,000–4,000, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium (estimated)"
+  },
+  {
+   "keyword": "sa' of food",
+   "type": "LSI",
+   "est_monthly_searches": "100–500 (estimated)",
+   "intent": "informational",
+   "kgr_note": "Supporting term (estimated)"
+  }
+ ],
+ "keyword_variations": [
+  "zakat al fitr in cash",
+  "zakat al fitr cash or food",
+  "zakat ul fitr money",
+  "zakat al fitr money",
+  "paying zakat al fitr in cash",
+  "fitrana in cash",
+  "fitrana money or food",
+  "sadaqat al fitr cash",
+  "zakat al fitr value",
+  "zakat al fitr hanafi",
+  "zakat al fitr ibn baz",
+  "zakat al fitr dar al ifta",
+  "zakat al fitr 2027 amount",
+  "زكاة الفطر نقدًا"
+ ],
+ "featured_snippet": {
+  "target_query": "can zakat al fitr be paid in cash",
+  "type": "paragraph",
+  "html": "<p>The majority of scholars, from the Maliki, Shafi'i and Hanbali schools, hold that zakat al-fitr is given as food from the staple food of the country, and that paying its value in cash does not count, because the Prophet ﷺ prescribed it as a sa' of food. The Hanafis and a group of the early generations allowed paying its value, and this is the fatwa of Egypt's Dar al-Ifta. Food is the more cautious choice, and cash is a recognised view when there is a need.</p>"
+ },
+ "excerpt": "A fair look at whether zakat al-fitr can be paid in cash or must be food: the evidence of the majority, the Hanafis and the middle view, the fatwas of Egypt's Dar al-Ifta and Ibn Baz, and how to work out the value in your currency.",
+ "reading_minutes": 10,
+ "featured_image": {
+  "headline": "Zakat al-Fitr in Cash or Food?",
+  "alt": "Zakat al-fitr in cash or food: the views of the scholars and their evidence"
+ },
+ "cta_text": "Calculate zakat al-fitr for your family in your country's currency with the zakat calculator in Rafiq Al-Taa, our free ad-free app (Arabic interface). Coming soon to Google Play.",
+ "images": [
+  {
+   "file": "zakat-al-fitr-cash-or-food-cover-en.webp",
+   "alt": "Cover image for the article on zakat al-fitr in cash or food on a Farhoon background",
+   "caption": "",
+   "type": "cover",
+   "spec": "Title: Zakat al-Fitr in Cash or Food? | Subtitle: The scholars' views and their evidence | A bag of rice and dates beside drawn coins"
+  },
+  {
+   "file": "zakat-al-fitr-cash-food-views-table-en.webp",
+   "alt": "Table comparing scholars' views on paying zakat al-fitr in cash or as food",
+   "caption": "Three well-known views",
+   "type": "table",
+   "spec": "Title: Cash or food? | Food only → the majority: Malikis, Shafi'is and Hanbalis | The value is allowed → the Hanafis and Egypt's Dar al-Ifta | The value when needed → Ibn Taymiyyah | Food is more cautious; cash is a recognised view"
+  },
+  {
+   "file": "zakat-al-fitr-cash-value-steps-en.webp",
+   "alt": "Steps to work out the cash value of zakat al-fitr in your currency",
+   "caption": "If no official authority has announced an amount",
+   "type": "steps",
+   "spec": "Title: Work out the value in five steps | Choose your country's staple food | Today's price per kilo | × 3 kg (a sa', to be safe) | × the number of people | Add a little as charity | Hypothetical example: 10 × 3 × 5 = 150"
+  },
+  {
+   "file": "zakat-al-fitr-cash-or-food-decision-en.webp",
+   "alt": "Diagram to help you decide whether to give zakat al-fitr as food or cash",
+   "caption": "",
+   "type": "diagram",
+   "spec": "Title: What should I do? | Can you find a poor person who accepts food? Yes → give food | You don't know any poor people → appoint a charity to buy food and distribute it before Eid | Your country officially adopts the value → you may follow it; the announced amount is a minimum"
+  }
+ ],
+ "content_html": "<p>Should I give zakat al-fitr as rice and dates, or pay its value in cash to the poor person? This question comes up at the end of every Ramadan, and sometimes the debate gets heated. In this article we present the question of <strong>zakat al-fitr in cash or food</strong> fairly: the evidence of the majority, the evidence of those who allowed paying the value, and the fatwas of contemporary bodies, followed by a practical way to work out the value if you follow that view. Who must pay zakat al-fitr, how much it is in kilograms and when to pay it are covered in detail in our article on <a href=\"/en/blog/zakat-al-fitr/\">the amount and time of zakat al-fitr</a>.</p>\n\n<h2>Can zakat al-fitr be paid in cash?</h2>\n<div class=\"f-snippet\"><p>The majority of scholars, from the Maliki, Shafi'i and Hanbali schools, hold that zakat al-fitr is given as food from the staple food of the country, and that paying its value in cash does not count, because the Prophet ﷺ prescribed it as a sa' of food. The Hanafis and a group of the early generations allowed paying its value, and this is the fatwa of Egypt's Dar al-Ifta. Food is the more cautious choice, and cash is a recognised view when there is a need.</p></div>\n<p>So this is a question that scholars have differed over since the earliest centuries; it is not a new issue. Each view has its evidence, so it should not become a cause of quarrels between people. Here is a brief look at the evidence of each side.</p>\n\n<h2>What is the majority's evidence for giving it as food?</h2>\n<p>The majority argue that the texts explicitly mention food. Among them is the hadith of 'Abdullah ibn 'Umar (may Allah be pleased with them both):</p>\n<blockquote>\"The Messenger of Allah ﷺ made zakat al-fitr obligatory as one sa' of dates or one sa' of barley, on the slave and the free, male and female, young and old among the Muslims.\" (al-Bukhari 1503 and Muslim 984)</blockquote>\n<p>And the hadith of Abu Sa'id al-Khudri (may Allah be pleased with him):</p>\n<blockquote>\"We used to give zakat al-fitr as one sa' of food, or one sa' of barley, or one sa' of dates, or one sa' of aqit (dried yoghurt), or one sa' of raisins.\" (al-Bukhari 1506 and Muslim 985)</blockquote>\n<p>Their reasoning from these texts:</p>\n<ul>\n<li><strong>The text specifies food:</strong> the Prophet ﷺ prescribed it as types of food, and in acts of worship the text is followed.</li>\n<li><strong>Money existed at the time:</strong> the dinar and the dirham were in circulation in his time ﷺ, yet he did not command that its value be paid, and it is not reported that the Companions paid it in cash.</li>\n<li><strong>The wisdom is to feed the poor:</strong> Ibn 'Abbas (may Allah be pleased with them both) said that the Messenger of Allah ﷺ made zakat al-fitr obligatory \"as a purification for the fasting person from idle talk and obscenity, and as food for the poor\" (Abu Dawud 1609 and Ibn Majah 1827; graded hasan by al-Albani).</li>\n<li><strong>The types and their values differ:</strong> the hadith mentions dates, barley and raisins, which have different values. If the value were what mattered, he would have set it by one thing.</li>\n</ul>\n\n<h2>What is the evidence of those who allowed paying the value in cash?</h2>\n<p>The Hanafis hold that paying the value is permissible. This is reported from a group of the Tabi'in (the generation after the Companions), including al-Hasan al-Basri and 'Umar ibn 'Abd al-'Aziz. Sufyan ath-Thawri held this view, and it is a narration from Imam Ahmad mentioned by al-Mardawi in <em>al-Insaf</em>. Their evidence includes:</p>\n<ul>\n<li><strong>The aim is to make the poor person self-sufficient:</strong> this is achieved with money just as it is with food, and money may even be more useful to them, since they can buy the food, clothing and medicine they need.</li>\n<li><strong>People's needs have changed:</strong> in cities today a poor person may end up with more rice than they need, and then sell it for less than its price to buy what they really need.</li>\n<li><strong>The ijtihad of some Companions on the amount:</strong> Mu'awiyah (may Allah be pleased with him) made half a sa' of Syrian wheat equal to a sa' of other foods, which shows that they took value into account.</li>\n</ul>\n<p>This is the view on which <a href=\"https://www.dar-alifta.org/ar/fatwa/details/13051\">Egypt's Dar al-Ifta gives its fatwa on paying zakat al-fitr in cash</a> (Arabic). The fatwa says this is \"because the purpose of zakat is to make the poor self-sufficient and meet their needs, and this is achieved with both food and cash\". It confirmed this in a more recent fatwa titled <a href=\"https://www.dar-alifta.org/ar/fatwa/details/21778\">the ruling on paying zakat al-fitr by its value in money</a> (Arabic), dated 13 March 2025, while stating that the basic position of the majority of jurists is to pay it from the main staple food of the country.</p>\n\n<h3>The middle view: the value when there is a need or benefit</h3>\n<p>Some scholars took a middle path between the two views, allowing the value only when there is a need or a clear benefit, and not allowing it otherwise. This is the view chosen by Shaykh al-Islam Ibn Taymiyyah. Dar al-Ifta quoted his words in <em>Majmu' al-Fatawa</em>: \"The most apparent view on this is that paying the value without a need or a clear benefit is not allowed.\" Examples of need include a poor person who is somewhere they cannot carry the food or sell it, or a payer who is in a country where they cannot find anyone who accepts food.</p>\n\n<h2>A quick comparison of the three views</h2>\n<table>\n<thead><tr><th>View</th><th>Ruling</th><th>Main evidence</th><th>Who holds it</th></tr></thead>\n<tbody>\n<tr><td>Food only</td><td>The value does not count</td><td>The hadith of Ibn 'Umar and Abu Sa'id, and no report of the Companions paying the value</td><td>The Malikis, Shafi'is and Hanbalis (the majority)</td></tr>\n<tr><td>The value is always allowed</td><td>The value counts</td><td>The aim is to make the poor self-sufficient, and money is sometimes more useful to them</td><td>The Hanafis, a group of the Tabi'in, and Egypt's Dar al-Ifta</td></tr>\n<tr><td>The value when needed</td><td>Food is the basis; the value is allowed for a need or benefit</td><td>Combining the apparent wording of the text with its purpose</td><td>Ibn Taymiyyah and a group of careful scholars</td></tr>\n</tbody>\n</table>\n<!--IMG:2-->\n\n<!--CTA:rafiq-->\n\n<h2>What do contemporary fatwas say about zakat al-fitr in cash?</h2>\n<h3>The scholars of Saudi Arabia: food</h3>\n<p>Shaykh 'Abd al-'Aziz ibn Baz (may Allah have mercy on him), who headed the Permanent Committee for Scholarly Research and Ifta, gave the fatwa that it is given as food. In his fatwa <a href=\"https://binbaz.org.sa/fatwas/13962/%D8%AD%D9%83%D9%85-%D8%A7%D8%AE%D8%B1%D8%A7%D8%AC-%D8%B2%D9%83%D8%A7%D8%A9-%D8%A7%D9%84%D9%81%D8%B7%D8%B1-%D9%86%D9%82%D9%88%D8%AF%D8%A7\">the ruling on paying zakat al-fitr in cash</a> (Arabic) he said: \"This is not permissible. What is correct is that he gives it as food, as was done in the time of the Prophet ﷺ.\" He described the view of paying cash as a weak view. The Permanent Committee is reported to have said that it is not permissible to pay zakat al-fitr in cash, because the Islamic evidence shows that it must be given as food. This view is what is practised in Saudi Arabia, where bags prepared for zakat al-fitr are sold near mosques and in markets.</p>\n<h3>Egypt's Dar al-Ifta: the value is allowed</h3>\n<p>Egypt's Dar al-Ifta allows it to be paid in cash and holds that the interests of our time call for this. Every year it announces a minimum value in Egyptian pounds, in coordination with the Islamic Research Academy of al-Azhar. Even so, it does not forbid giving it as food; in fact it states that food is the basis.</p>\n<h3>Other countries</h3>\n<p>In a number of countries, the fatwa bodies or ministries of religious endowments announce an estimated value for zakat al-fitr each year for those who follow the view of paying the value. If you are in a country whose official authority announces a specific value, refer to its announcement for this particular year, because prices change from one year to the next.</p>\n\n<h2>How can you work out the cash value of zakat al-fitr yourself?</h2>\n<p>If you follow the view that allows paying the value, and no official authority in your country has announced an amount, work it out with these steps:</p>\n<ol>\n<li><strong>Choose the main staple food in your country:</strong> such as rice, wheat or dates.</li>\n<li><strong>Find out today's price per kilogram:</strong> from the shop where you usually buy, for a medium-quality type, not the cheapest.</li>\n<li><strong>Multiply the price by the amount of a sa':</strong> about 2.5 to 3 kilograms, and 3 is the more cautious figure.</li>\n<li><strong>Multiply the result by the number of people</strong> you are paying for.</li>\n<li><strong>Add a little if you wish:</strong> anything extra is charity, and this way you avoid the difference of opinion over the weight of a sa'.</li>\n</ol>\n<!--IMG:3-->\n<p>An illustrative example with hypothetical figures: if a kilogram of rice costs 10 units of your country's currency, the value of a sa' (3 kg) is 30 units, and a family of five pays 150 units. These numbers are only for illustration, so calculate with today's price.</p>\n<p><strong>Rafiq Al-Taa</strong>, our free app with an Arabic interface, has a zakat calculator that includes zakat al-fitr and works in riyals, pounds, dollars or your own country's currency, so you can check your calculation before you pay. It is coming soon to Google Play, with no ads and no account.</p>\n\n<h2>What should I do if the official authority in my country sets an amount?</h2>\n<ul>\n<li><strong>The announced amount is a minimum:</strong> if the staple food you eat is more expensive, it is better to pay the value of what you eat.</li>\n<li><strong>You may still give food:</strong> announcing a value is a convenience for those who want it, and it does not prevent giving food, which is the basis according to the majority.</li>\n<li><strong>If you live abroad:</strong> what counts is the country where the zakat is paid and the staple food of its people. The details for people living abroad are in our <a href=\"/en/blog/zakat-al-fitr/\">article on zakat al-fitr</a>.</li>\n<li><strong>Do not rely on last year's figure:</strong> wait for this year's announcement or calculate with today's price.</li>\n</ul>\n\n<h2>A practical solution that combines both views</h2>\n<p>If you want to be cautious but do not personally know any poor people, appoint a trustworthy charity as your agent to buy food with your money and distribute it to those entitled to it before the Eid prayer. You pay the money as an agency arrangement, and the food reaches the poor person, so you have given it as food according to the view of the majority. The condition is that you make sure the charity distributes it on time, not after Eid. See also our article on <a href=\"/en/blog/iftar-saim-reward/\">the reward for giving iftar to a fasting person and Ramadan charity</a> for other kinds of good deeds in the month.</p>\n<!--IMG:4-->\n\n<h2>Common mistakes about zakat al-fitr in cash</h2>\n<ul>\n<li><strong>Calling the other side innovators or condemning them:</strong> this is an old question of ijtihad, and someone who follows either view by following a recognised scholar should not be condemned.</li>\n<li><strong>Confusing zakat al-fitr with general charity:</strong> zakat al-fitr has a set amount, time and recipients, and anything beyond it is charity.</li>\n<li><strong>Giving food that is of no use:</strong> whoever gives food should give a good, normal staple, not poor-quality food or something people do not eat.</li>\n<li><strong>Delaying it until after the Eid prayer:</strong> whether it is food or cash, its time ends with the Eid prayer, as explained in our article on <a href=\"/en/blog/zakat-al-fitr/\">zakat al-fitr</a>.</li>\n<li><strong>Confusing it with zakat on wealth:</strong> zakat al-mal has a nisab (minimum threshold) and a full year, and paying it in Ramadan is explained in our article on <a href=\"/en/blog/zakat-in-ramadan/\">paying zakat in Ramadan</a>.</li>\n</ul>\n<p>For more on the rulings of the month, see our <a href=\"/en/blog/ramadan-guide/\">complete Ramadan guide</a>.</p>\n\n<h2>Summary: zakat al-fitr in cash or food?</h2>\n<p>The basis, and the more cautious choice, is to give zakat al-fitr as food from the staple food of the country. This is the view of the majority of scholars and the apparent meaning of the Sunnah. It may be paid in cash according to the Hanafis and those who agree with them, which is the fatwa of Egypt's Dar al-Ifta, and Ibn Taymiyyah allowed it when there is a need or benefit. So if you are in a country that practises giving food, give it as food, and if you are in a country whose official authority adopts the value, you may follow that. What we have presented is a summary of the well-known views, so ask the people of knowledge in your country about your particular situation.</p>\n\n<!--CTA:rafiq-->\n",
+ "faq": [
+  {
+   "q": "Can zakat al-fitr be paid in cash?",
+   "a": "This is an old difference of opinion. The majority of scholars, from the Maliki, Shafi'i and Hanbali schools, hold that only food counts, because the Prophet ﷺ prescribed it as a sa' of food. The Hanafis and a group of the Tabi'in allowed paying the value, and this is the fatwa of Egypt's Dar al-Ifta. Food is more cautious, and the value is a recognised view."
+  },
+  {
+   "q": "What was Ibn Baz's view on paying zakat al-fitr in cash?",
+   "a": "Shaykh Ibn Baz (may Allah have mercy on him) gave the fatwa that it is not permissible to pay it in cash, and that what is correct is to give it as food as was done in the time of the Prophet ﷺ. He described the view of paying cash instead of food as weak. This is what is practised by the scholars of Saudi Arabia."
+  },
+  {
+   "q": "What is the view of Egypt's Dar al-Ifta on zakat al-fitr in cash?",
+   "a": "Egypt's Dar al-Ifta allows zakat al-fitr to be paid in cash, following the Hanafi school, because the purpose of zakat is to make the poor self-sufficient and meet their needs, which is achieved with money, and it holds that the interests of our time call for it. Each year it announces a minimum value in Egyptian pounds, while stating that the basis according to the majority is food."
+  },
+  {
+   "q": "How do I work out the cash value of zakat al-fitr?",
+   "a": "Find today's price for a kilogram of the main staple food in your country, such as medium-quality rice, then multiply it by three kilograms to be safe, and then by the number of people you are paying for. If the official authority in your country has announced a value for this year, rely on it, and anything extra is charity."
+  },
+  {
+   "q": "Can I give money to a charity so that it gives zakat al-fitr as food?",
+   "a": "Yes. You may appoint a trustworthy charity to buy food with your money and distribute it to the poor before the Eid prayer, and in this way you have given it as food according to the majority view. What matters is making sure it reaches them on time, and intending the money as zakat al-fitr for yourself and those you support."
+  },
+  {
+   "q": "Should someone who pays zakat al-fitr in cash be condemned?",
+   "a": "No. This is a question of ijtihad on which recognised imams have held each view since the time of the Tabi'in. Whoever follows a recognised scholar or fatwa body in their country is not at fault. It is better to explain the view you think is stronger gently, without calling others innovators or quarrelling."
+  }
+ ],
+ "internal_links": [
+  "zakat-al-fitr",
+  "ramadan-guide",
+  "iftar-saim-reward",
+  "zakat-in-ramadan"
+ ],
+ "sources": [
+  {
+   "title": "Sahih al-Bukhari 1503: zakat al-fitr made obligatory - Sunnah.com",
+   "url": "https://sunnah.com/bukhari:1503"
+  },
+  {
+   "title": "Sahih al-Bukhari 1506: zakat al-fitr as a sa' of food - Sunnah.com",
+   "url": "https://sunnah.com/bukhari:1506"
+  },
+  {
+   "title": "Sunan Abi Dawud 1609: zakat al-fitr as a purification for the fasting person - Sunnah.com",
+   "url": "https://sunnah.com/abudawud:1609"
+  },
+  {
+   "title": "Egypt's Dar al-Ifta: paying zakat al-fitr in cash (2118) (Arabic)",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/13051"
+  },
+  {
+   "title": "Egypt's Dar al-Ifta: paying zakat al-fitr by its value in money (2025) (Arabic)",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/21778"
+  },
+  {
+   "title": "Shaykh Ibn Baz: the ruling on paying zakat al-fitr in cash (Arabic)",
+   "url": "https://binbaz.org.sa/fatwas/13962/%D8%AD%D9%83%D9%85-%D8%A7%D8%AE%D8%B1%D8%A7%D8%AC-%D8%B2%D9%83%D8%A7%D8%A9-%D8%A7%D9%84%D9%81%D8%B7%D8%B1-%D9%86%D9%82%D9%88%D8%AF%D8%A7"
+  }
+ ]
+}

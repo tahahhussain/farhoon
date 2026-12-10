@@ -1,0 +1,197 @@
+{
+ "number": 45,
+ "slug": "fasting-invalidators",
+ "category": "Fasting",
+ "title": "Things That Break Your Fast: The Complete List, What Needs a Make-Up and What Needs Kaffarah",
+ "meta_title": "Things That Break Your Fast: Qada and Kaffarah | Farhoon",
+ "meta_description": "The seven things that break your fast in one table: what scholars agree and differ on, when a make-up or kaffarah is due, and if you forgot or were forced.",
+ "focus_keyword": "things that break your fast",
+ "keywords": [
+  {
+   "keyword": "things that break your fast",
+   "type": "primary",
+   "est_monthly_searches": "10,000–30,000 seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium to hard; many lists, but few separate what needs a make-up from what needs kaffarah, with the schools' differences (estimated)"
+  },
+  {
+   "keyword": "what breaks your fast in ramadan",
+   "type": "secondary",
+   "est_monthly_searches": "10,000–30,000 seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium to hard (estimated)"
+  },
+  {
+   "keyword": "what invalidates fasting",
+   "type": "secondary",
+   "est_monthly_searches": "1,000–4,000 seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium (estimated)"
+  },
+  {
+   "keyword": "does vomiting break your fast",
+   "type": "question",
+   "est_monthly_searches": "5,000–15,000 seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium (estimated)"
+  },
+  {
+   "keyword": "i ate while fasting by mistake",
+   "type": "question",
+   "est_monthly_searches": "2,000–6,000 seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy to medium (estimated)"
+  },
+  {
+   "keyword": "kaffarah for breaking fast",
+   "type": "long-tail",
+   "est_monthly_searches": "2,000–6,000 seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium; we link to the kaffarah article (estimated)"
+  },
+  {
+   "keyword": "does kissing break your fast",
+   "type": "question",
+   "est_monthly_searches": "2,000–8,000 seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium (estimated)"
+  },
+  {
+   "keyword": "qada vs kaffarah",
+   "type": "LSI",
+   "est_monthly_searches": "200–800 (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy (estimated)"
+  }
+ ],
+ "keyword_variations": [
+  "what breaks the fast",
+  "what breaks your fast",
+  "what invalidates the fast",
+  "invalidators of fasting",
+  "things that invalidate fasting",
+  "does eating by mistake break fast",
+  "forgot and ate while fasting",
+  "does masturbation break your fast",
+  "does cupping break your fast",
+  "does intention to break fast break it",
+  "make up fast vs kaffarah",
+  "breaking fast intentionally in ramadan",
+  "roza todne wali cheezein",
+  "nullifiers of fasting"
+ ],
+ "featured_snippet": {
+  "target_query": "what are the things that break the fast",
+  "type": "list",
+  "html": "<ol><li><strong>Sexual intercourse</strong> during the day in Ramadan: a make-up fast and the major expiation (kaffarah).</li><li><strong>Deliberate eating and drinking</strong>: a make-up fast; the Hanafis and Malikis add the kaffarah.</li><li><strong>What counts as eating</strong>, such as a nutritional IV drip or a blood transfusion: a make-up fast.</li><li><strong>Ejaculation by choice</strong>: a make-up fast according to the majority.</li><li><strong>Deliberate vomiting</strong>: a make-up fast.</li><li><strong>Menstruation and post-natal bleeding</strong>: a make-up fast by consensus.</li><li><strong>A firm intention to break the fast</strong>: a make-up fast according to the Malikis and Hanbalis.</li></ol>"
+ },
+ "excerpt": "The things that break the fast in one table: what scholars agree and differ on, what requires only a make-up fast and what requires the kaffarah, and the ruling on someone who breaks the fast out of forgetfulness, ignorance or coercion.",
+ "reading_minutes": 10,
+ "featured_image": {
+  "headline": "Things That Break Your Fast",
+  "alt": "Things that break your fast: the complete list and what requires a make-up fast or kaffarah"
+ },
+ "cta_text": "The Ramadan imsakiya, prayer times with the adhan, and a simplified fiqh and fatwa section for fasting rulings, in Rafiq Al-Taa, our free ad-free app (Arabic interface). Coming soon to Google Play.",
+ "images": [
+  {
+   "file": "fasting-invalidators-cover-en.webp",
+   "alt": "Cover image for the article on the things that break your fast, on the Farhoon background",
+   "caption": "",
+   "type": "cover",
+   "spec": "Title: Things That Break Your Fast | Subtitle: What needs a make-up fast and what needs kaffarah | Crescent and a glass of water with a cross mark"
+  },
+  {
+   "file": "fasting-invalidators-table-en.webp",
+   "alt": "Table of the things that break the fast and what each requires: a make-up fast or kaffarah",
+   "caption": "According to the majority of scholars",
+   "type": "table",
+   "spec": "Title: Things that break the fast | Intercourse → make-up + kaffarah | Deliberate eating and drinking → make-up | Nutritional drips and blood transfusion → make-up | Ejaculation by choice → make-up | Deliberate vomiting → make-up | Menstruation and post-natal bleeding → make-up | Intention to break the fast → make-up"
+  },
+  {
+   "file": "fasting-invalidators-three-conditions-en.webp",
+   "alt": "The three conditions for the fast to be broken: knowledge, remembering and choice",
+   "caption": "Except menstruation and post-natal bleeding",
+   "type": "diagram",
+   "spec": "Title: The fast is only broken if the person is | Knowing the ruling and the time | Remembering, not forgetting | Choosing, not forced | Whoever forgets completes his fast (al-Bukhari 1933 and Muslim 1155)"
+  },
+  {
+   "file": "fasting-qada-vs-kaffara-en.webp",
+   "alt": "When only a make-up fast is required and when kaffarah is required in fasting",
+   "caption": "",
+   "type": "infographic",
+   "spec": "Make-up only: deliberate eating and drinking, deliberate vomiting, ejaculation, menstruation and post-natal bleeding, illness and travel | Make-up + kaffarah: intercourse during the day in Ramadan | Nothing: the one who forgets or is forced | The Hanafis and Malikis also require kaffarah for deliberate eating"
+  }
+ ],
+ "content_html": "<p>The <strong>things that break your fast</strong> are seven, the best known being: sexual intercourse, deliberate eating and drinking, what counts as eating and drinking, ejaculation by choice, deliberate vomiting, menstruation and post-natal bleeding, and the intention to break the fast. None of them spoils the fast unless the fasting person does it knowingly, remembering that he is fasting, and by his own choice. In this article you will find the complete list, what scholars agree on and where they differ, and what requires only a make-up fast (<em>qada'</em>) and what requires the expiation (<em>kaffarah</em>).</p>\n\n<h2>What are the things that break the fast?</h2>\n<div class=\"f-snippet\"><ol><li><strong>Sexual intercourse</strong> during the day in Ramadan: a make-up fast and the major expiation (kaffarah).</li><li><strong>Deliberate eating and drinking</strong>: a make-up fast; the Hanafis and Malikis add the kaffarah.</li><li><strong>What counts as eating</strong>, such as a nutritional IV drip or a blood transfusion: a make-up fast.</li><li><strong>Ejaculation by choice</strong>: a make-up fast according to the majority.</li><li><strong>Deliberate vomiting</strong>: a make-up fast.</li><li><strong>Menstruation and post-natal bleeding</strong>: a make-up fast by consensus.</li><li><strong>A firm intention to break the fast</strong>: a make-up fast according to the Malikis and Hanbalis.</li></ol></div>\n<p>The basis of this topic is Allah's word in the verse on fasting:</p>\n<blockquote><bdi dir=\"rtl\" lang=\"ar\">﴿وَكُلُوا وَاشْرَبُوا حَتَّىٰ يَتَبَيَّنَ لَكُمُ الْخَيْطُ الْأَبْيَضُ مِنَ الْخَيْطِ الْأَسْوَدِ مِنَ الْفَجْرِ ۖ ثُمَّ أَتِمُّوا الصِّيَامَ إِلَى اللَّيْلِ﴾</bdi><p>\"And eat and drink until the white thread of dawn becomes distinct to you from the black thread [of night]. Then complete the fast until the night [i.e., sunset].\" (Surah Al-Baqarah 2:187, translation: Sahih International)</p></blockquote>\n<p>So fasting is abstaining from food, drink and intercourse from the rise of the second (true) dawn until sunset, and the other invalidators that scholars mention go back to these three essentials or are attached to them by evidence from the Sunnah. This summary follows the established books of fiqh; for a detailed list see the fatwa on <a href=\"https://islamqa.info/en/answers/38023\">things that break the fast</a> on IslamQA. For the full picture of the rulings of the month, see our <a href=\"/en/blog/ramadan-guide/\">complete Ramadan guide</a>.</p>\n\n<h2>Table of fast invalidators: what does each one require?</h2>\n<p>This table gathers the well-known invalidators and what is required of someone who breaks the fast with them deliberately during the day in Ramadan, according to the majority of scholars, with the main differences noted:</p>\n<table>\n<thead><tr><th>Invalidator</th><th>Make-up fast</th><th>Major expiation (kaffarah)</th><th>Note</th></tr></thead>\n<tbody>\n<tr><td>Intercourse during the day in Ramadan</td><td>Yes</td><td>Yes, by agreement of the four schools</td><td>Along with repentance; it is the gravest invalidator</td></tr>\n<tr><td>Deliberate eating and drinking</td><td>Yes</td><td>No, according to the Shafi'is and Hanbalis</td><td>The Hanafis and Malikis also require the kaffarah</td></tr>\n<tr><td>What counts as eating (nutritional IV drip, blood transfusion)</td><td>Yes</td><td>No</td><td>Because it takes the place of food and drink</td></tr>\n<tr><td>Ejaculation by choice (masturbation or foreplay)</td><td>Yes</td><td>No, according to the majority</td><td>The Malikis require the kaffarah if it was deliberate</td></tr>\n<tr><td>Deliberate vomiting</td><td>Yes</td><td>No</td><td>If vomiting overcomes you, your fast is valid</td></tr>\n<tr><td>Menstruation and post-natal bleeding</td><td>Yes</td><td>No</td><td>By consensus, even if the bleeding starts a moment before sunset</td></tr>\n<tr><td>A firm intention to break the fast</td><td>Yes, according to the Malikis and Hanbalis</td><td>No</td><td>In their well-known positions, the Hanafis and Shafi'is do not consider the intention alone to break the fast</td></tr>\n<tr><td>Cupping (<em>hijamah</em>)</td><td>Only according to the Hanbalis</td><td>No</td><td>The majority hold that it does not break the fast</td></tr>\n</tbody>\n</table>\n<!--IMG:2-->\n\n<h2>The invalidators scholars agree on</h2>\n<h3>1) Sexual intercourse</h3>\n<p>This is the most sinful of the invalidators. Whoever has intercourse deliberately during the day in Ramadan spoils his fast and must make it up, repent, and pay the major expiation. The evidence is the hadith of Abu Hurayrah (may Allah be pleased with him) about the man who came to the Prophet ﷺ and said: I am ruined, I had intercourse with my wife while fasting. The Prophet ﷺ directed him to free a slave; if he could not, to fast two consecutive months; and if he was unable, to feed sixty poor people (Al-Bukhari 1936 and Muslim 1111). The details of this expiation, who must pay it and how much food to give are in our article on <a href=\"/en/blog/fasting-kaffarah-fidyah/\">kaffarah and fidyah in fasting</a>.</p>\n<h3>2) Deliberate eating and drinking</h3>\n<p>This is stated in the verse itself, and it includes anything that reaches the stomach through the mouth or nose, whether food, drink or swallowed medicine. Contemporary scholars also include smoking, because smoke is a substance that reaches the inside of the body and is taken intentionally. Whoever eats or drinks deliberately without an excuse has committed a major sin, and must repent and make up the day according to the majority.</p>\n<h3>3) Menstruation and post-natal bleeding</h3>\n<p>If menstrual or post-natal bleeding begins while a woman is fasting, her fast is spoiled even if it happens a moment before sunset, and she must make up that day by the consensus of scholars. If she becomes pure before dawn and intends to fast, her fast is valid even if she does not take the ritual bath (<em>ghusl</em>) until after dawn.</p>\n\n<h2>Invalidators with details or disagreement</h2>\n<h3>4) What counts as eating and drinking</h3>\n<p>Such as nutritional injections that replace food, and blood transfusions given to a fasting person. These break the fast because they take the place of nourishment. Non-nutritional medical injections, drops and inhalers have their own detailed rulings.</p>\n<h3>5) Ejaculation by choice</h3>\n<p>Whoever masturbates, or touches or kisses his wife and ejaculates, spoils his fast and must make it up according to the majority of scholars; the Malikis also require the kaffarah if it was deliberate. A wet dream during the day does not break the fast, because it happens without choice, and according to many scholars neither does ejaculation from thoughts alone without any action.</p>\n<h3>6) Deliberate vomiting</h3>\n<p>The Prophet ﷺ said:</p>\n<blockquote><p>«مَنْ ذَرَعَهُ الْقَيْءُ فَلَيْسَ عَلَيْهِ قَضَاءٌ، وَمَنِ اسْتَقَاءَ عَمْدًا فَلْيَقْضِ»</p><p>\"Whoever is overcome by vomiting does not have to make up the fast, and whoever makes himself vomit deliberately must make it up.\" (Abu Dawud 2380; graded sahih by al-Albani)</p></blockquote>\n<p>The word <em>dhara'ahu</em> means it overcame him and came out without his choice. Some hadith masters considered it a defect that this hadith is attributed to the Prophet ﷺ, but most jurists act upon it: whoever vomits deliberately makes up the day, and whoever is overcome by vomiting has a valid fast.</p>\n<h3>7) The intention to break the fast</h3>\n<p>If someone firmly resolves to end his fast while fasting, then according to the Malikis and Hanbalis, and one view among the Shafi'is, his fast is void even if he does not eat, because the intention is a pillar that must continue. The Hanafis, and the more correct view among the Shafi'is, hold that he does not break his fast by intention alone until he takes something that breaks it. According to all of them, passing hesitation or stray thoughts do no harm.</p>\n<h3>8) Cupping: an invalidator according to the Hanbalis only</h3>\n<p>The Hanbalis hold that cupping breaks the fast of both the one who performs it and the one who receives it. The majority (the Hanafis, Malikis and Shafi'is) hold that it does not, because al-Bukhari narrated that the Prophet ﷺ had cupping while he was fasting. The evidence is detailed in our article on what does not break the fast.</p>\n\n<!--CTA:rafiq-->\n\n<h2>When does the fast stay valid even if you did something that breaks it?</h2>\n<p>Most scholars agree that the invalidators, apart from menstruation and post-natal bleeding, only spoil the fast under three conditions:</p>\n<ul>\n<li><strong>Knowledge:</strong> the person knows the ruling and the time.</li>\n<li><strong>Remembering:</strong> he remembers that he is fasting and has not forgotten.</li>\n<li><strong>Choice:</strong> he does it by his own choice and is not forced.</li>\n</ul>\n<p>The general evidence is Allah's word: <bdi dir=\"rtl\" lang=\"ar\">﴿رَبَّنَا لَا تُؤَاخِذْنَا إِن نَّسِينَا أَوْ أَخْطَأْنَا﴾</bdi> \"Our Lord, do not impose blame upon us if we have forgotten or erred.\" (Surah Al-Baqarah 2:286, translation: Sahih International), and His word: <bdi dir=\"rtl\" lang=\"ar\">﴿وَلَيْسَ عَلَيْكُمْ جُنَاحٌ فِيمَا أَخْطَأْتُم بِهِ وَلَٰكِن مَّا تَعَمَّدَتْ قُلُوبُكُمْ﴾</bdi> \"And there is no blame upon you for that in which you have erred but [only for] what your hearts intended.\" (Surah Al-Ahzab 33:5, translation: Sahih International). And the hadith: «إِنَّ اللَّهَ وَضَعَ عَنْ أُمَّتِي الْخَطَأَ وَالنِّسْيَانَ وَمَا اسْتُكْرِهُوا عَلَيْهِ» \"Allah has pardoned my Ummah for mistakes, forgetfulness and what they are forced to do.\" (Ibn Majah 2045; graded sahih by al-Albani; some hadith scholars criticised its chain, but it has many supporting narrations)</p>\n<!--IMG:3-->\n\n<h3>Eating or drinking out of forgetfulness</h3>\n<p>The Prophet ﷺ said:</p>\n<blockquote><p>«مَنْ نَسِيَ وَهُوَ صَائِمٌ فَأَكَلَ أَوْ شَرِبَ، فَلْيُتِمَّ صَوْمَهُ، فَإِنَّمَا أَطْعَمَهُ اللَّهُ وَسَقَاهُ»</p><p>\"Whoever forgets while fasting and eats or drinks, let him complete his fast, for it is only Allah who fed him and gave him drink.\" (Al-Bukhari 1933 and Muslim 1155)</p></blockquote>\n<p>So whoever eats out of forgetfulness has a valid fast and does not have to make it up, according to the majority. When he remembers, he must spit out what is in his mouth and stop. The Malikis differed and required a make-up fast for someone who eats out of forgetfulness in an obligatory fast, but not a voluntary one. If you see a fasting person eating out of forgetfulness, it is better to remind him.</p>\n<h3>Not knowing the ruling or the time</h3>\n<p>If someone eats thinking that dawn has not yet risen, or that the sun has set, and then learns otherwise, scholars differ. The evidence is the hadith of Asma' bint Abi Bakr (may Allah be pleased with them both), who said: «أفطرنا على عهد النبي صلى الله عليه وسلم يوم غيم ثم طلعت الشمس» \"We broke our fast in the time of the Prophet ﷺ on a cloudy day, then the sun came out.\" (Al-Bukhari 1959). Hisham, the narrator of the hadith, was asked: were they ordered to make it up? He said: a make-up is unavoidable. So the majority say the day must be made up, while Shaykh al-Islam Ibn Taymiyyah and those who agree with him hold that there is no make-up because the person is excused for his mistake. Making it up is safer and clears one's obligation with more certainty. Eating at or just before the adhan has detailed rulings in our article on <a href=\"/en/blog/imsak-before-fajr/\">imsak before Fajr</a>.</p>\n<p>As for someone who did not know that an act breaks the fast, such as a new Muslim or someone who grew up far from religious knowledge, many scholars excuse him and require nothing of him, unlike the negligent person who could ask but does not.</p>\n<h3>Coercion</h3>\n<p>Whoever is truly forced to eat, drink or have intercourse in a way he cannot resist, or has water poured down his throat while asleep or restrained, commits no sin, and his fast is valid according to the Shafi'is and Hanbalis; the Hanafis and Malikis require a make-up fast but no kaffarah. A wife forced into intercourse by her husband owes no kaffarah by agreement, and her fast is valid according to many scholars.</p>\n\n<h2>What requires only a make-up fast, and what requires the kaffarah?</h2>\n<table>\n<thead><tr><th>Situation</th><th>What is required</th></tr></thead>\n<tbody>\n<tr><td>Deliberate intercourse during the day in Ramadan</td><td>A make-up fast, the major expiation and repentance</td></tr>\n<tr><td>Deliberate eating and drinking without an excuse</td><td>A make-up fast and repentance (and the kaffarah according to the Hanafis and Malikis)</td></tr>\n<tr><td>Deliberate vomiting, ejaculation by choice, and a firm intention to break the fast</td><td>A make-up fast only (the intention is disputed)</td></tr>\n<tr><td>Menstruation, post-natal bleeding, and breaking the fast due to illness or travel</td><td>A make-up fast only, with no sin</td></tr>\n<tr><td>Eating out of forgetfulness or under coercion</td><td>Nothing; the fast is valid according to the majority</td></tr>\n<tr><td>Intercourse on a make-up or voluntary fast day</td><td>A make-up fast without kaffarah, because the kaffarah is specific to the days of Ramadan</td></tr>\n</tbody>\n</table>\n<p>According to the majority, the major expiation in fasting is only required for intercourse during a day of Ramadan itself; breaking a make-up fast carries no kaffarah. How to make up missed days, when, and the ruling on delaying them are explained in our article on <a href=\"/en/blog/making-up-ramadan-fasts/\">making up Ramadan fasts</a>.</p>\n<!--IMG:4-->\n\n<h2>What is not among the things that break the fast</h2>\n<p>Many questions today concern modern medical matters, such as medical injections, eye and ear drops, asthma inhalers, blood tests, the miswak and toothpaste. The International Islamic Fiqh Academy studied them in two resolutions and concluded that most of them do not break the fast as long as one avoids swallowing what reaches the throat, with the exception of nutritional drips, blood transfusions and kidney dialysis. We have gathered all these issues, with the text of the resolution, in our article on <a href=\"/en/blog/things-that-dont-break-fast/\">things that do not break the fast</a>.</p>\n<p>Things that do not break the fast by agreement include: swallowing saliva, bathing or cooling off with water, rinsing the mouth without exaggeration, a wet dream, and dawn arriving while one is in a state of major impurity (<em>janabah</em>) before taking a bath.</p>\n\n<h2>What should someone do who broke the fast deliberately in Ramadan?</h2>\n<ol>\n<li><strong>Sincere repentance:</strong> with regret and a resolve not to return, because breaking the fast without an excuse is a major sin.</li>\n<li><strong>Abstaining for the rest of the day:</strong> he may not carry on eating because he has spoiled his fast; rather he abstains out of respect for the month.</li>\n<li><strong>A make-up fast:</strong> he fasts a day in its place, according to the majority of scholars.</li>\n<li><strong>The kaffarah if the fast was broken by intercourse:</strong> in the order mentioned in the hadith.</li>\n<li><strong>Doing more good deeds:</strong> such as charity and seeking forgiveness, for good deeds wipe out bad deeds.</li>\n</ol>\n<p>The <strong>Rafiq Al-Taa</strong> app, our free Islamic app at Farhoon (Arabic interface), helps you keep track of imsak and iftar times with its Ramadan imsakiya and prayer times with the adhan, and it has a section on simplified fiqh and fatwas where you can review the rulings of fasting in brief. It is coming soon to Google Play, with no ads and no account.</p>\n\n<h2>Summary: the things that break the fast</h2>\n<p>The invalidators scholars agree on are intercourse, deliberate eating and drinking, and menstruation and post-natal bleeding. Attached to them are what counts as eating, deliberate vomiting, ejaculation by choice and the intention to break the fast, with disagreement about cupping. The fast is only broken when the person acts knowingly, remembering, and by choice. According to the majority, the major expiation is specific to intercourse during the day in Ramadan, and everything else requires a make-up fast. What we have mentioned is a summary of the well-known views, so ask the scholars in your country about your own situation, and consult your doctor about anything related to treatment and medicine.</p>\n\n<!--CTA:rafiq-->",
+ "faq": [
+  {
+   "q": "What are the seven things that break the fast?",
+   "a": "They are intercourse; deliberate eating and drinking; what counts as eating and drinking, such as a nutritional IV drip and blood transfusion; ejaculation by choice; deliberate vomiting; menstruation and post-natal bleeding; and a firm intention to break the fast. The Hanbalis add cupping, while the majority say it does not break the fast. None of them spoils the fast except with knowledge, remembering and choice, apart from menstruation and post-natal bleeding."
+  },
+  {
+   "q": "I ate by mistake while fasting. Is my fast broken?",
+   "a": "No. Your fast is valid and you do not have to make it up, according to the majority of scholars, because the Prophet ﷺ said: whoever forgets while fasting and eats or drinks, let him complete his fast, for it is only Allah who fed him and gave him drink (al-Bukhari and Muslim). Spit out what is in your mouth as soon as you remember. The Malikis require a make-up for an obligatory fast."
+  },
+  {
+   "q": "Does vomiting break your fast?",
+   "a": "If vomiting overcomes you and comes out without your choice, your fast is valid and you do not have to make it up. If you make yourself vomit deliberately, you must make up that day, because of the hadith: whoever is overcome by vomiting does not have to make up the fast, and whoever vomits deliberately must make it up, narrated by Abu Dawud and graded sahih by al-Albani."
+  },
+  {
+   "q": "What requires kaffarah in Ramadan?",
+   "a": "According to the Shafi'is and Hanbalis, the major expiation is only required for deliberate intercourse during the day in Ramadan: freeing a slave; if that is not possible, fasting two consecutive months; and if one is unable, feeding sixty poor people. The Hanafis and Malikis also require it for someone who eats or drinks deliberately without an excuse."
+  },
+  {
+   "q": "I broke my fast thinking the sun had set, then found it had not. What should I do?",
+   "a": "Stop eating at once for the rest of the day. The majority of scholars say you must make up that day, because of the hadith of Asma' in al-Bukhari and Hisham's words: a make-up is unavoidable. Some scholars, such as Ibn Taymiyyah, hold that someone who errs has no make-up to do, but making it up is safer."
+  },
+  {
+   "q": "Does intending to break the fast break it without eating?",
+   "a": "If a fasting person firmly resolves to end his fast, his fast is void according to the Malikis and Hanbalis and one view among the Shafi'is, and he must make it up, because the intention must continue. Passing hesitation and stray thoughts do no harm. The Hanafis and the well-known Shafi'i view hold that he does not break his fast by intention alone."
+  },
+  {
+   "q": "Does kissing between spouses break the fast?",
+   "a": "Kissing alone does not break the fast according to the majority of scholars, because of the hadith of 'A'ishah (may Allah be pleased with her): the Prophet ﷺ used to kiss and embrace while fasting, and he was the most in control of his desire among you (agreed upon). But it is disliked for someone whose desire is stirred and who does not trust himself, and forbidden if he thinks it likely he will ejaculate. If he ejaculates because of it, his fast is spoiled and he must make it up; if intercourse happens, he owes a make-up fast and the kaffarah."
+  },
+  {
+   "q": "Does removing hair break the fast?",
+   "a": "No. Removing hair does not break the fast, whether by shaving, plucking, trimming or laser, because it is not eating or drinking or anything like them, and nothing enters the body through it. The Egyptian Dar al-Ifta ruled that a fasting person removing hair from the head or body does not invalidate the fast, and that laser hair-removal sessions do not affect fasting. So fasting men and women may do it during the day in Ramadan."
+  }
+ ],
+ "internal_links": [
+  "ramadan-guide",
+  "fasting-kaffarah-fidyah",
+  "imsak-before-fajr",
+  "making-up-ramadan-fasts",
+  "things-that-dont-break-fast"
+ ],
+ "sources": [
+  {
+   "title": "The Quran: Surah Al-Baqarah 2:187",
+   "url": "https://quran.com/2/187"
+  },
+  {
+   "title": "Sahih al-Bukhari 1933: whoever eats or drinks out of forgetfulness (Sunnah.com)",
+   "url": "https://sunnah.com/bukhari:1933"
+  },
+  {
+   "title": "Sahih al-Bukhari 1936: the expiation for intercourse in Ramadan (Sunnah.com)",
+   "url": "https://sunnah.com/bukhari:1936"
+  },
+  {
+   "title": "Sahih al-Bukhari 1959: breaking the fast on a cloudy day (Sunnah.com)",
+   "url": "https://sunnah.com/bukhari:1959"
+  },
+  {
+   "title": "Dorar: explanation of the hadith on being overcome by vomiting (Arabic)",
+   "url": "https://dorar.net/hadith/sharh/28212"
+  },
+  {
+   "title": "IslamQA: things that break the fast",
+   "url": "https://islamqa.info/en/answers/38023"
+  },
+  {
+   "title": "Encyclopedia of Translated Prophetic Hadiths: whoever forgets while fasting",
+   "url": "https://hadeethenc.com/en/browse/hadith/4525"
+  }
+ ]
+}

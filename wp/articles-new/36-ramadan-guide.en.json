@@ -1,0 +1,217 @@
+{
+ "number": 36,
+ "slug": "ramadan-guide",
+ "category": "Fasting",
+ "title": "The Complete Ramadan Guide 1448: Rulings and Worship from Preparation to Eid",
+ "meta_title": "Ramadan Guide 2027 (1448): Rulings & Worship | Farhoon",
+ "meta_description": "A complete Ramadan guide for 1448/2027: expected dates, fasting rulings, Taraweeh, Quran, du'as, children, zakat, the last ten nights and Eid. Start here.",
+ "focus_keyword": "ramadan guide",
+ "keywords": [
+  {
+   "keyword": "ramadan guide",
+   "type": "primary",
+   "est_monthly_searches": "1,000–5,000, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy to medium; few pages organise the whole month with links to detailed answers (estimated)"
+  },
+  {
+   "keyword": "fasting rules in ramadan",
+   "type": "secondary",
+   "est_monthly_searches": "5,000–20,000, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Hard; large fatwa sites rank, a hub page wins through internal links (estimated)"
+  },
+  {
+   "keyword": "ramadan 2027",
+   "type": "secondary",
+   "est_monthly_searches": "10,000–50,000, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium to hard; news and calendar sites (estimated)"
+  },
+  {
+   "keyword": "when does ramadan start 2027",
+   "type": "question",
+   "est_monthly_searches": "10,000–40,000, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium; quick intent served by the dates table (estimated)"
+  },
+  {
+   "keyword": "everything about ramadan",
+   "type": "long-tail",
+   "est_monthly_searches": "500–2,000, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy (estimated)"
+  },
+  {
+   "keyword": "ramadan fasting rules summary",
+   "type": "long-tail",
+   "est_monthly_searches": "500–2,000, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium (estimated)"
+  },
+  {
+   "keyword": "last 10 nights of ramadan 2027",
+   "type": "LSI",
+   "est_monthly_searches": "2,000–8,000, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium (estimated)"
+  },
+  {
+   "keyword": "ramadan worship",
+   "type": "LSI",
+   "est_monthly_searches": "500–2,000, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium (estimated)"
+  }
+ ],
+ "keyword_variations": [
+  "ramadan guide",
+  "complete ramadan guide",
+  "ramadan guide for muslims",
+  "guide to ramadan",
+  "ramadan rules",
+  "fasting rules",
+  "fiqh of fasting",
+  "ramadan 1448",
+  "ramadan 2027",
+  "ramadan 2027 start date",
+  "first day of ramadan 2027",
+  "eid al fitr 2027",
+  "ramadan checklist",
+  "how to fast in ramadan"
+ ],
+ "featured_snippet": {
+  "target_query": "what are the main rules of ramadan",
+  "type": "list",
+  "html": "<ul>\n<li><strong>When:</strong> Ramadan 1448 AH is expected to begin on 8 February 2027; what counts is the sighting of the new moon.</li>\n<li><strong>Fasting:</strong> a pillar of Islam, with an intention made at night, from true dawn (Fajr) until sunset.</li>\n<li><strong>Concessions:</strong> the sick, travellers and menstruating women break the fast and make it up later; someone permanently unable to fast feeds a poor person instead.</li>\n<li><strong>The nights:</strong> Taraweeh is an emphasised sunnah, and whoever prays with the imam until he finishes is recorded as having prayed the whole night.</li>\n<li><strong>The Quran:</strong> Ramadan is the month of the Quran, so set yourself a daily portion and aim for a full reading (khatma).</li>\n<li><strong>The last ten nights:</strong> they contain Laylat al-Qadr, which is sought in the odd nights.</li>\n<li><strong>Zakat al-Fitr:</strong> paid before the Eid prayer for every member of the household.</li>\n</ul>"
+ },
+ "excerpt": "One page that organises Ramadan 1448 AH into nine stages, from preparation in Sha'ban to Eid, with a summary of each ruling and a link to its detailed article.",
+ "reading_minutes": 13,
+ "featured_image": {
+  "headline": "The Complete Ramadan Guide",
+  "alt": "The complete Ramadan guide 1448 AH: rulings and worship from preparation to Eid"
+ },
+ "cta_text": "Rafiq Al-Taa, our free ad-free app (Arabic interface), has a Ramadan timetable and prayer times for your city with an adhan that works when the app is closed. Coming soon to Google Play.",
+ "images": [
+  {
+   "file": "ramadan-guide-cover-en.webp",
+   "alt": "Cover of the complete Ramadan guide 1448 AH on a Farhoon background",
+   "caption": "",
+   "type": "cover",
+   "spec": "Title: The Complete Ramadan Guide | From preparation to Eid, 1448 AH"
+  },
+  {
+   "file": "ramadan-1448-key-dates-en.webp",
+   "alt": "Table of the expected Ramadan 1448 AH dates from Sha'ban to Eid al-Fitr",
+   "caption": "According to the Umm al-Qura calendar; what counts is the moon sighting",
+   "type": "table",
+   "spec": "Title: Expected Ramadan 1448 AH dates | First of Sha'ban → 9 January 2027 | First Taraweeh → evening of 7 February | First of Ramadan → Monday 8 February | Night 21 → evening of 27 February | Night 27 → evening of 5 March | Eid al-Fitr → around 9 March"
+  },
+  {
+   "file": "ramadan-nine-stages-map-en.webp",
+   "alt": "Diagram of the nine stages of the Ramadan guide from preparation to Eid",
+   "caption": "",
+   "type": "diagram",
+   "spec": "Title: Ramadan in 9 stages | Stage 1: Before Ramadan | Stage 2: Rulings of fasting | Stage 3: Nights and prayer | Stage 4: The Quran | Stage 5: Du'as | Stage 6: Family and children | Stage 7: Zakat and charity | Stage 8: The last ten nights | Stage 9: Eid"
+  },
+  {
+   "file": "ramadan-faq-where-to-find-en.webp",
+   "alt": "Table of common Ramadan questions and where to find the answer in the guide",
+   "caption": "",
+   "type": "infographic",
+   "spec": "Title: Your question → where to find the answer | Intention every night? → The intention for fasting | Ate during the adhan? → Imsak before Fajr | Does an injection break the fast? → What does not break the fast | Travelling? → Fasting while travelling | How many rak'ahs of Taraweeh? → Taraweeh | Zakat al-Fitr in cash? → Cash or food"
+  }
+ ],
+ "content_html": "<p>This is Farhoon's <strong>complete Ramadan guide</strong>: one page that sets out the whole month stage by stage, from getting ready in Sha'ban to the morning of Eid. Each section gives a short summary and a link to a detailed article with the evidence and the views of scholars.</p>\n<p>Ramadan 1448 AH is expected to begin on Monday 8 February 2027 according to the Umm al-Qura calendar. The actual start depends on the sighting of the new moon and the announcement of the official authority in your country.</p>\n\n<h2>What are the most important things to know about Ramadan?</h2>\n<div class=\"f-snippet\"><ul>\n<li><strong>When:</strong> Ramadan 1448 AH is expected to begin on 8 February 2027; what counts is the sighting of the new moon.</li>\n<li><strong>Fasting:</strong> a pillar of Islam, with an intention made at night, from true dawn (Fajr) until sunset.</li>\n<li><strong>Concessions:</strong> the sick, travellers and menstruating women break the fast and make it up later; someone permanently unable to fast feeds a poor person instead.</li>\n<li><strong>The nights:</strong> Taraweeh is an emphasised sunnah, and whoever prays with the imam until he finishes is recorded as having prayed the whole night.</li>\n<li><strong>The Quran:</strong> Ramadan is the month of the Quran, so set yourself a daily portion and aim for a full reading (khatma).</li>\n<li><strong>The last ten nights:</strong> they contain Laylat al-Qadr, which is sought in the odd nights.</li>\n<li><strong>Zakat al-Fitr:</strong> paid before the Eid prayer for every member of the household.</li>\n</ul></div>\n<p>The basis for the obligation of fasting is the words of Allah:</p>\n<blockquote><bdi dir=\"rtl\" lang=\"ar\">﴿يَا أَيُّهَا الَّذِينَ آمَنُوا كُتِبَ عَلَيْكُمُ الصِّيَامُ كَمَا كُتِبَ عَلَى الَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ﴾</bdi> [Surah Al-Baqarah 2:183]<br>\"O you who have believed, decreed upon you is fasting as it was decreed upon those before you that you may become righteous.\" (Surah Al-Baqarah 2:183, translation: Sahih International)</blockquote>\n<p>And on its virtue, the Prophet ﷺ said: \"Whoever fasts Ramadan out of faith and in hope of reward will be forgiven his previous sins.\" (Sahih al-Bukhari 38; Sahih Muslim 760)</p>\n\n<h2>Expected dates for Ramadan 1448</h2>\n<p>These dates are calculated on the Umm al-Qura calendar and may differ by a day depending on the moon sighting in your country:</p>\n<table>\n<thead><tr><th>Occasion</th><th>Expected Gregorian date</th></tr></thead>\n<tbody>\n<tr><td>First of Sha'ban 1448 AH</td><td>Saturday 9 January 2027</td></tr>\n<tr><td>First night of Taraweeh</td><td>Evening of Sunday 7 February 2027</td></tr>\n<tr><td>First day of Ramadan</td><td>Monday 8 February 2027</td></tr>\n<tr><td>First of the last ten nights (night of the 21st)</td><td>Evening of Saturday 27 February 2027</td></tr>\n<tr><td>Night of the 27th of Ramadan</td><td>Evening of Friday 5 March 2027</td></tr>\n<tr><td>Eid al-Fitr</td><td>Around Tuesday 9 March 2027</td></tr>\n</tbody>\n</table>\n<!--IMG:2-->\n<p>For suhoor and iftar times in your city day by day, see our <a href=\"/ramadan-imsakiya/\">Ramadan imsakiya page</a> (Arabic). How the month is established, astronomical calculation and differing moon sightings are explained in our article on <a href=\"/en/blog/ramadan-moon-sighting/\">sighting the Ramadan moon</a>. The basis is the Prophet's ﷺ instruction: \"Fast when you see it (the new moon) and break your fast when you see it, and if it is hidden from you, complete Sha'ban as thirty days.\" (Sahih al-Bukhari 1909; Sahih Muslim 1081)</p>\n\n<h2>Stage one: before Ramadan</h2>\n<p>The best Ramadan is the one you start preparing for in Sha'ban. These are the articles for this stage:</p>\n<ul>\n<li><strong><a href=\"/en/blog/prepare-for-ramadan/\">How to prepare for Ramadan</a>:</strong> a practical plan from mid-Sha'ban, with a two-week schedule and a first-night checklist.</li>\n<li><strong><a href=\"/en/blog/ramadan-virtues/\">The virtues of Ramadan and its fasting</a>:</strong> what is authentic, with hadith numbers and gradings, and famous sayings that are not, such as \"its beginning is mercy, its middle is forgiveness\" and \"fast and you will be healthy\".</li>\n<li><strong><a href=\"/en/blog/fasting-shaban/\">Fasting in Sha'ban</a>:</strong> why the Prophet ﷺ fasted so much in it, the ruling on fasting after its middle, and the prohibition on fasting a day or two before Ramadan.</li>\n<li><strong><a href=\"/en/blog/making-up-ramadan-fasts/\">Making up missed Ramadan fasts</a>:</strong> the deadline before the new Ramadan, delaying them, fidyah (compensation) and whether the days must be consecutive.</li>\n<li><strong><a href=\"/en/blog/ramadan-moon-sighting/\">Sighting the Ramadan moon</a>:</strong> how the month is confirmed, the testimony of a single witness, astronomical calculation and differing moon sightings.</li>\n</ul>\n\n<h2>Stage two: the rulings of fasting</h2>\n<p>Fasting means abstaining, with intention, from everything that breaks the fast, from true dawn (al-fajr as-sadiq) until sunset. Its rulings are spread across these articles:</p>\n<h3>Intention, suhoor and iftar</h3>\n<ul>\n<li><strong><a href=\"/en/blog/fasting-intention/\">The intention for fasting</a>:</strong> according to most scholars, the Ramadan fast needs an intention before Fajr, and its place is the heart. Also: is one intention enough for the month, as the Malikis hold?</li>\n<li><strong><a href=\"/en/blog/suhoor-virtue-time/\">Suhoor: its virtue and time</a>:</strong> the Prophet ﷺ said: \"Take suhoor, for in suhoor there is blessing.\" (Sahih al-Bukhari 1923; Sahih Muslim 1095) The sunnah is to delay it, and the article covers the best time for it and what food is recommended.</li>\n<li><strong><a href=\"/en/blog/imsak-before-fajr/\">Imsak before Fajr</a>:</strong> the ruling on stopping eating ten minutes early, as some timetables show, eating during the adhan, and the difference between a precaution and an obligation.</li>\n<li><strong>Hastening to break the fast:</strong> the Prophet ﷺ said: \"The people will remain upon goodness as long as they hasten to break the fast.\" (Sahih al-Bukhari 1957; Sahih Muslim 1098) The du'as for iftar are in the du'a section below.</li>\n</ul>\n<h3>What breaks the fast, what does not, and expiations</h3>\n<ul>\n<li><strong><a href=\"/en/blog/fasting-invalidators/\">Things that break the fast</a>:</strong> eating, drinking, intercourse, deliberate vomiting and menstruation, and which require only a make-up fast and which also require an expiation (kaffarah).</li>\n<li><strong><a href=\"/en/blog/things-that-dont-break-fast/\">Things that do not break the fast</a>:</strong> modern questions such as injections, eye drops, asthma inhalers, the miswak and blood tests, with the views of contemporary scholars.</li>\n<li><strong><a href=\"/en/blog/fasting-kaffarah-fidyah/\">Kaffarah and fidyah in fasting</a>:</strong> the difference between them, how much food is given to a poor person, and who must pay each one.</li>\n</ul>\n<h3>People with valid excuses</h3>\n<p>Allah says: <bdi dir=\"rtl\" lang=\"ar\">﴿فَمَن كَانَ مِنكُم مَّرِيضًا أَوْ عَلَىٰ سَفَرٍ فَعِدَّةٌ مِّنْ أَيَّامٍ أُخَرَ﴾</bdi> [Surah Al-Baqarah 2:184], \"So whoever among you is ill or on a journey [during them] - then an equal number of other days [are to be made up].\" (Surah Al-Baqarah 2:184, translation: Sahih International)</p>\n<ul>\n<li><strong><a href=\"/en/blog/who-can-break-fast-ramadan/\">Who is allowed not to fast in Ramadan</a>:</strong> an overview of every valid excuse and what each person must do afterwards, whether a make-up fast or fidyah.</li>\n<li><strong><a href=\"/en/blog/fasting-sick-traveler/\">Fasting for the sick and the traveller</a>:</strong> when breaking the fast is allowed, the travel distance according to scholars, and the ruling for people with chronic illnesses.</li>\n<li><strong><a href=\"/en/blog/pregnant-breastfeeding-fasting/\">Fasting while pregnant or breastfeeding</a>:</strong> whether they must make up the days, pay fidyah or both, and the views of the schools of law.</li>\n</ul>\n<p>These are summaries; the details and evidence are in each article. Among the most useful references are <a href=\"https://islamqa.info/ar/answers/92748\">IslamQA</a> (Arabic) and <a href=\"https://www.dar-alifta.org/ar/fatwa/details/18377\">Egypt's Dar al-Ifta</a> (Arabic). For your own situation, ask the people of knowledge in your country.</p>\n\n<!--CTA:rafiq-->\n\n<h2>Stage three: the nights of Ramadan and prayer</h2>\n<p>The Prophet ﷺ said: \"Whoever stands (in prayer) in Ramadan out of faith and in hope of reward will be forgiven his previous sins.\" (Sahih al-Bukhari 37; Sahih Muslim 759) And he said: \"Whoever prays with the imam until he leaves, it is recorded for him as though he prayed the whole night.\" (Jami' at-Tirmidhi 806, who said: hasan sahih; graded sahih by al-Albani)</p>\n<ul>\n<li><strong><a href=\"/en/blog/taraweeh-rakaat/\">Taraweeh prayer</a>:</strong> how many rak'ahs (units of prayer), eleven or twenty or more, the flexibility in this, and praying it at home or in the mosque.</li>\n<li><strong><a href=\"/en/blog/witr-qunut-dua/\">The qunut du'a in Witr</a>:</strong> the wording established from the Prophet ﷺ, whether qunut comes before or after bowing, and its ruling.</li>\n<li><strong><a href=\"/en/blog/ramadan-daily-routine/\">A daily Ramadan routine</a>:</strong> your day planned hour by hour between suhoor, Fajr, work, Quran, iftar and Taraweeh, with your worship tracked in \"My Worship\".</li>\n</ul>\n\n<h2>Stage four: the Quran in Ramadan</h2>\n<p>Ramadan is the month of the Quran. Allah says:</p>\n<blockquote><bdi dir=\"rtl\" lang=\"ar\">﴿شَهْرُ رَمَضَانَ الَّذِي أُنزِلَ فِيهِ الْقُرْآنُ هُدًى لِّلنَّاسِ وَبَيِّنَاتٍ مِّنَ الْهُدَىٰ وَالْفُرْقَانِ﴾</bdi> [Surah Al-Baqarah 2:185]<br>\"The month of Ramadan [is that] in which was revealed the Qur'an, a guidance for the people and clear proofs of guidance and criterion.\" (Surah Al-Baqarah 2:185, translation: Sahih International)</blockquote>\n<p>Jibril (Gabriel, peace be upon him) used to meet the Prophet ﷺ every night of Ramadan and study the Quran with him (Sahih al-Bukhari 6).</p>\n<ul>\n<li><strong><a href=\"/en/blog/quran-khatma-ramadan-schedule/\">Ramadan Quran completion schedule</a>:</strong> pages per day and plans for finishing in 30, 15 and 10 days.</li>\n<li><strong><a href=\"/en/blog/quran-tadabbur-ramadan/\">Reflecting on the Quran in Ramadan</a>:</strong> practical steps to move from fast reading to understanding, using a short tafsir (commentary) and simple questions for each passage.</li>\n<li><strong><a href=\"/en/blog/khatm-quran-dua/\">The du'a for completing the Quran</a>:</strong> what is reported from the early Muslims (the salaf) about making du'a on completing the Quran, and the ruling on the popular du'as printed at the end of some copies of the mushaf.</li>\n<li><strong><a href=\"/en/blog/family-quran-khatma/\">Completing the Quran as a family</a>:</strong> how to organise a shared khatma at home: dividing the portions, involving the children, and the day of completion.</li>\n<li><strong><a href=\"/en/blog/menstruating-woman-quran/\">Reading the Quran during menstruation</a>:</strong> the difference between the schools and the evidence for each view, the ruling on touching the mushaf, and reading from a phone.</li>\n</ul>\n\n<h2>Stage five: Ramadan du'as</h2>\n<p>In the middle of the verses on fasting, Allah says: <bdi dir=\"rtl\" lang=\"ar\">﴿وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ الدَّاعِ إِذَا دَعَانِ﴾</bdi> [Surah Al-Baqarah 2:186], \"And when My servants ask you, [O Muhammad], concerning Me - indeed I am near. I respond to the invocation of the supplicant when he calls upon Me.\" (Surah Al-Baqarah 2:186, translation: Sahih International) So Ramadan is a season of du'a.</p>\n<ul>\n<li><strong><a href=\"/en/blog/iftar-dua/\">The du'a for breaking the fast</a>:</strong> what is established is that the Prophet ﷺ said when he broke his fast: «ذَهَبَ الظَّمَأُ، وَابْتَلَّتِ الْعُرُوقُ، وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ» (<em>Dhahaba adh-dhama'u wabtallatil-'uruqu wa thabatal-ajru in sha' Allah</em>), \"The thirst is gone, the veins are moistened, and the reward is confirmed, if Allah wills.\" (Sunan Abi Dawud 2357; graded hasan by al-Albani) The article also covers the popular wordings that are weak.</li>\n<li><strong><a href=\"/en/blog/ramadan-duas/\">Ramadan du'as from the Quran and Sunnah</a>:</strong> a collection of comprehensive, established du'as with their sources, suitable while fasting, after Taraweeh and in the hours before dawn.</li>\n<li><strong><a href=\"/en/blog/laylat-al-qadr-dua/\">The du'a for Laylat al-Qadr</a>:</strong> the Prophet ﷺ taught A'ishah (may Allah be pleased with her) to say: «اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي» (<em>Allahumma innaka 'afuwwun tuhibbul-'afwa fa'fu 'anni</em>), \"O Allah, You are Most Forgiving and You love forgiveness, so forgive me.\" (Jami' at-Tirmidhi 3513, who said: hasan sahih; graded sahih by al-Albani) The article explains its meaning and when to say it.</li>\n</ul>\n<!--IMG:3-->\n\n<h2>Stage six: the family and children</h2>\n<p>Ramadan is a chance to make children love worship. The Companions used to have their young children fast and would make them toys of wool to play with until it was time to break the fast (Sahih al-Bukhari 1960; Sahih Muslim 1136, about the fast of 'Ashura).</p>\n<ul>\n<li><strong><a href=\"/en/blog/children-fasting/\">Children and fasting</a>:</strong> when to start, training gradually from half a day to a full day, and the signs of exhaustion that mean they should break the fast.</li>\n<li><strong><a href=\"/en/blog/ramadan-activities-kids/\">Ramadan activities for kids</a>:</strong> decorating the home, a good-deeds chart, stories, competitions and helping to give iftar.</li>\n<li><strong>The family khatma:</strong> how to involve children in a shared Quran completion is explained in the article on completing the Quran as a family above.</li>\n</ul>\n\n<h2>Stage seven: zakat and charity</h2>\n<p>The Prophet ﷺ was the most generous of people, and he was at his most generous in Ramadan (Sahih al-Bukhari 6). Among the doors of generosity in this month:</p>\n<ul>\n<li><strong><a href=\"/en/blog/iftar-saim-reward/\">The reward for giving iftar and Ramadan charity</a>:</strong> the Prophet ﷺ said: \"Whoever gives iftar to a fasting person will have a reward like his, without anything being taken away from the reward of the fasting person.\" (Jami' at-Tirmidhi 807, who said: hasan sahih; graded sahih by al-Albani)</li>\n<li><strong><a href=\"/en/blog/zakat-al-fitr/\">Zakat al-Fitr</a>:</strong> the Prophet ﷺ made it obligatory as a sa' (a traditional measure of volume) of dates or a sa' of barley for every Muslim, and he ordered that it be paid before the people go out to the prayer (Sahih al-Bukhari 1503; Sahih Muslim 984). The article explains who must pay it, how much and when.</li>\n<li><strong><a href=\"/en/blog/zakat-al-fitr-cash-or-food/\">Zakat al-Fitr in cash or food?</a>:</strong> the majority view that it is given as food, the Hanafi view that its value may be given, and the evidence of each side.</li>\n<li><strong><a href=\"/en/blog/zakat-in-ramadan/\">Paying zakat on wealth in Ramadan</a>:</strong> whether zakat may be paid early or delayed so that it falls in Ramadan, and the conditions for doing so.</li>\n</ul>\n\n<h2>Stage eight: the last ten nights and Laylat al-Qadr</h2>\n<p>A'ishah (may Allah be pleased with her) said: \"When the last ten nights began, the Prophet ﷺ would tighten his waist-wrapper, spend the night in worship and wake his family.\" (Sahih al-Bukhari 2024; Sahih Muslim 1174) And he ﷺ said: \"Seek Laylat al-Qadr in the odd nights of the last ten of Ramadan.\" (Sahih al-Bukhari 2017)</p>\n<blockquote><bdi dir=\"rtl\" lang=\"ar\">﴿لَيْلَةُ الْقَدْرِ خَيْرٌ مِّنْ أَلْفِ شَهْرٍ﴾</bdi> [Surah Al-Qadr 97:3]<br>\"The Night of Decree is better than a thousand months.\" (Surah Al-Qadr 97:3, translation: Sahih International)</blockquote>\n<ul>\n<li><strong><a href=\"/en/blog/laylat-al-qadr-signs/\">Signs of Laylat al-Qadr</a>:</strong> the signs established in authentic hadith, the popular signs that have no evidence, and the nights most likely to be Laylat al-Qadr.</li>\n<li><strong><a href=\"/en/blog/last-ten-nights-itikaf/\">The last ten nights and i'tikaf</a>:</strong> the Prophet ﷺ used to observe i'tikaf (spiritual retreat in the mosque) in the last ten nights until Allah took his soul (Sahih al-Bukhari 2026; Sahih Muslim 1172). The article covers the rulings of i'tikaf and a suggested programme for the ten nights.</li>\n<li><strong>The du'a for Laylat al-Qadr:</strong> see the article on it in the du'a section.</li>\n</ul>\n<p>If Ramadan begins on 8 February 2027 as expected, the first of the ten nights is the night of the 21st, on the evening of Saturday 27 February, and the odd nights are the nights of the 21st, 23rd, 25th, 27th and 29th. Check the announcement in your country, because a difference of one day changes how the nights are counted.</p>\n\n<h2>Stage nine: farewell to Ramadan and Eid</h2>\n<ul>\n<li><strong>Zakat al-Fitr before the prayer:</strong> it may also be paid a day or two before Eid. The details are in the article on Zakat al-Fitr.</li>\n<li><strong>Takbir:</strong> Allah says: <bdi dir=\"rtl\" lang=\"ar\">﴿وَلِتُكْمِلُوا الْعِدَّةَ وَلِتُكَبِّرُوا اللَّهَ عَلَىٰ مَا هَدَاكُمْ وَلَعَلَّكُمْ تَشْكُرُونَ﴾</bdi> [Surah Al-Baqarah 2:185], \"and [wants] for you to complete the period and to glorify Allah for that [to] which He has guided you; and perhaps you will be grateful.\" (Surah Al-Baqarah 2:185, translation: Sahih International) So takbir (saying Allahu akbar) is said from the night of Eid until the prayer.</li>\n<li><strong>Eating before the prayer:</strong> the Prophet ﷺ would not go out on the morning of Eid al-Fitr until he had eaten some dates, and he ate an odd number of them (Sahih al-Bukhari 953).</li>\n<li><strong>Six days of Shawwal:</strong> the Prophet ﷺ said: \"Whoever fasts Ramadan and then follows it with six days of Shawwal, it is as if he fasted for a lifetime.\" (Sahih Muslim 1164)</li>\n<li><strong>Make-up fasts:</strong> whoever missed days for a valid reason should write down how many and start making them up early, as explained in the article on making up missed Ramadan fasts.</li>\n</ul>\n\n<h2>Where can you find the answer to your question?</h2>\n<p>The questions people ask most often:</p>\n<table>\n<thead><tr><th>Your question</th><th>Article</th></tr></thead>\n<tbody>\n<tr><td>Do I need to make an intention every night?</td><td><a href=\"/en/blog/fasting-intention/\">The intention for fasting</a></td></tr>\n<tr><td>I ate during the Fajr adhan. Is my fast valid?</td><td><a href=\"/en/blog/imsak-before-fajr/\">Imsak before Fajr</a></td></tr>\n<tr><td>Does an injection or an inhaler break the fast?</td><td><a href=\"/en/blog/things-that-dont-break-fast/\">Things that do not break the fast</a></td></tr>\n<tr><td>I broke a fast without an excuse. What must I do?</td><td><a href=\"/en/blog/fasting-invalidators/\">Things that break the fast</a></td></tr>\n<tr><td>How much is the fidyah?</td><td><a href=\"/en/blog/fasting-kaffarah-fidyah/\">Kaffarah and fidyah</a></td></tr>\n<tr><td>I am travelling. Can I break my fast?</td><td><a href=\"/en/blog/fasting-sick-traveler/\">Fasting for the sick and the traveller</a></td></tr>\n<tr><td>How many rak'ahs is Taraweeh?</td><td><a href=\"/en/blog/taraweeh-rakaat/\">Taraweeh prayer</a></td></tr>\n<tr><td>When should my child fast?</td><td><a href=\"/en/blog/children-fasting/\">Children and fasting</a></td></tr>\n<tr><td>Can I give Zakat al-Fitr in money?</td><td><a href=\"/en/blog/zakat-al-fitr-cash-or-food/\">Zakat al-Fitr in cash or food</a></td></tr>\n<tr><td>What are the signs of Laylat al-Qadr?</td><td><a href=\"/en/blog/laylat-al-qadr-signs/\">Signs of Laylat al-Qadr</a></td></tr>\n</tbody>\n</table>\n<!--IMG:4-->\n\n<h2>Rafiq Al-Taa: your Ramadan tools in one app</h2>\n<p>In <strong>Rafiq Al-Taa</strong>, our free Islamic app with an Arabic interface, you will find a Ramadan timetable and prayer times calculated on your phone for your city, with an adhan that works even when the app is closed; a Hijri calendar; the Madinah mushaf with the tafsirs of al-Muyassar and as-Sa'di, offline; adhkar, Hisn al-Muslim and du'as; simplified fiqh and fatwas; \"My Worship\" to track your prayers, adhkar, reading and du'a with a streak counter; a zakat calculator including Zakat al-Fitr; and stories and games for children. The app does not have a khatma planner or fasting reminders. It is coming soon to Google Play, with no ads and no account, and your data stays on your phone.</p>\n\n<h2>Ramadan guide summary</h2>\n<p>Ramadan is a journey in nine stages: preparation in Sha'ban; a valid fast with intention, suhoor and a prompt iftar; nights of Taraweeh; time with the Quran; du'a; a family learning alongside you; charity and zakat; extra effort in the last ten nights; and then Eid with takbir and Zakat al-Fitr. Save this page and come back to it whenever you need a ruling or a reminder, and ask the people of knowledge in your country about your own situation. May Allah accept it from us and from you.</p>\n\n<!--CTA:rafiq-->\n",
+ "faq": [
+  {
+   "q": "When does Ramadan 1448 begin and when is Eid?",
+   "a": "Ramadan 1448 AH is expected to begin on Monday 8 February 2027 according to the Umm al-Qura calendar, with Eid al-Fitr around Tuesday 9 March 2027. What counts is the moon sighting and the announcement of the official authority in your country, so the date may differ by a day."
+  },
+  {
+   "q": "Who must fast in Ramadan?",
+   "a": "Fasting is obligatory on every Muslim who is adult, sane, able and not travelling, and a woman must be free of menstruation and post-natal bleeding. It is not obligatory on children, though they are trained in it. The sick and travellers may break the fast and make it up, and someone permanently unable to fast feeds a poor person for each day."
+  },
+  {
+   "q": "When do the last ten nights of Ramadan 2027 begin?",
+   "a": "If Ramadan begins on 8 February 2027, the first of the last ten nights is the night of the 21st, starting on the evening of Saturday 27 February. The odd nights in which Laylat al-Qadr is sought are the 21st, 23rd, 25th, 27th and 29th, subject to the announcement in your country."
+  },
+  {
+   "q": "What is the difference between the imsak time and Fajr?",
+   "a": "Some timetables set an imsak time about ten minutes before Fajr as a precaution, but what is obligatory is to stop eating when true dawn begins, because Allah says to eat and drink until the white thread of dawn becomes distinct from the black thread. So eating is allowed until Fajr."
+  },
+  {
+   "q": "When is Zakat al-Fitr paid?",
+   "a": "The best time is on the morning of Eid before the Eid prayer, because of the hadith of Ibn 'Umar (may Allah be pleased with them both) in al-Bukhari and Muslim that it should be paid before the people go out to the prayer. Most scholars allow paying it a day or two before Eid, and it may not be delayed until after the prayer without an excuse."
+  },
+  {
+   "q": "What is the evidence that a menstruating woman breaks her fast in Ramadan and makes it up?",
+   "a": "The evidence is the authentic Sunnah and the consensus of scholars. A'ishah (may Allah be pleased with her) was asked why a menstruating woman makes up fasts but not prayers, and she said: \"That used to happen to us, and we were commanded to make up the fasts but we were not commanded to make up the prayers\" (Sahih Muslim 335). Scholars report consensus that her fast is neither valid nor allowed, and that she must make up the days of Ramadan she missed but not the prayers, because prayers recur and making them up would be a hardship."
+  }
+ ],
+ "internal_links": [
+  "prepare-for-ramadan",
+  "ramadan-virtues",
+  "fasting-intention",
+  "suhoor-virtue-time",
+  "imsak-before-fajr",
+  "iftar-dua",
+  "ramadan-duas",
+  "laylat-al-qadr-dua",
+  "fasting-invalidators",
+  "things-that-dont-break-fast",
+  "fasting-kaffarah-fidyah",
+  "who-can-break-fast-ramadan",
+  "fasting-sick-traveler",
+  "pregnant-breastfeeding-fasting",
+  "taraweeh-rakaat",
+  "witr-qunut-dua",
+  "laylat-al-qadr-signs",
+  "last-ten-nights-itikaf",
+  "quran-tadabbur-ramadan",
+  "khatm-quran-dua",
+  "family-quran-khatma",
+  "menstruating-woman-quran",
+  "ramadan-daily-routine",
+  "children-fasting",
+  "ramadan-activities-kids",
+  "iftar-saim-reward",
+  "ramadan-moon-sighting",
+  "zakat-al-fitr-cash-or-food",
+  "zakat-in-ramadan",
+  "quran-khatma-ramadan-schedule",
+  "fasting-shaban",
+  "making-up-ramadan-fasts",
+  "zakat-al-fitr"
+ ],
+ "sources": [
+  {
+   "title": "The Quran: Surah Al-Baqarah 2:183–187 - Quran.com",
+   "url": "https://quran.com/2/183-187"
+  },
+  {
+   "title": "The Quran: Surah Al-Qadr - Quran.com",
+   "url": "https://quran.com/97"
+  },
+  {
+   "title": "Dorar: hadith encyclopedia (Arabic)",
+   "url": "https://dorar.net/hadith"
+  },
+  {
+   "title": "Sahih al-Bukhari 1909: fast when you see the new moon - Sunnah.com",
+   "url": "https://sunnah.com/bukhari:1909"
+  },
+  {
+   "title": "Sahih al-Bukhari 2017: seek Laylat al-Qadr in the odd nights - Sunnah.com",
+   "url": "https://sunnah.com/bukhari:2017"
+  },
+  {
+   "title": "IslamQA: preparing for Ramadan (Arabic)",
+   "url": "https://islamqa.info/ar/answers/92748"
+  },
+  {
+   "title": "Egypt's Dar al-Ifta: fidyah for delaying make-up fasts (Arabic)",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/18377"
+  }
+ ]
+}

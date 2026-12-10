@@ -1,0 +1,190 @@
+{
+ "number": 41,
+ "slug": "imsak-before-fajr",
+ "category": "Fasting",
+ "title": "Imsak Before Fajr: The 10-Minute Timetable Ruling and Eating During the Adhan",
+ "meta_title": "Imsak Before Fajr and Eating During the Adhan | Farhoon",
+ "meta_description": "When must you stop eating in Ramadan? The ruling on imsak 10 minutes before Fajr, eating during the Fajr adhan, and how to read a Ramadan timetable.",
+ "focus_keyword": "imsak before fajr",
+ "keywords": [
+  {
+   "keyword": "imsak before fajr",
+   "type": "primary",
+   "est_monthly_searches": "1,000–3,000 seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium; fatwas answer parts of it, but few pages combine the timetable ruling, the adhan question and how to read the table (estimated)"
+  },
+  {
+   "keyword": "can i eat during fajr adhan",
+   "type": "question",
+   "est_monthly_searches": "1,000–4,000 seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium (estimated)"
+  },
+  {
+   "keyword": "imsak time ramadan",
+   "type": "secondary",
+   "est_monthly_searches": "10,000–40,000 seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Hard because of timetable pages, but the ruling-question intent is easier (estimated)"
+  },
+  {
+   "keyword": "can i eat after imsak",
+   "type": "question",
+   "est_monthly_searches": "500–2,000 seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy to medium (estimated)"
+  },
+  {
+   "keyword": "hadith vessel in hand adhan",
+   "type": "long-tail",
+   "est_monthly_searches": "100–500 (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy (estimated)"
+  },
+  {
+   "keyword": "difference between imsak and fajr",
+   "type": "long-tail",
+   "est_monthly_searches": "500–1,500 seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy (estimated)"
+  },
+  {
+   "keyword": "ramadan timetable imsak",
+   "type": "LSI",
+   "est_monthly_searches": "5,000+ seasonal (estimated)",
+   "intent": "navigational",
+   "kgr_note": "Hard; we link it to the imsakiya page (estimated)"
+  }
+ ],
+ "keyword_variations": [
+  "imsak time",
+  "imsak meaning",
+  "what is imsak",
+  "imsak vs fajr",
+  "when to stop eating suhoor",
+  "stop eating 10 minutes before fajr",
+  "eating during fajr adhan",
+  "drinking water during fajr adhan",
+  "ate during fajr adhan",
+  "is imsak at fajr adhan",
+  "when does fasting start",
+  "imsakiya",
+  "ramadan imsakiya",
+  "sehri end time",
+  "suhoor end time"
+ ],
+ "featured_snippet": {
+  "target_query": "when do you have to stop eating in ramadan",
+  "type": "paragraph",
+  "html": "<p>A fasting person must stop eating and drinking at the true dawn (<em>al-fajr as-sadiq</em>), that is, at a Fajr adhan that is called on time. The \"imsak\" time printed in Ramadan timetables 10 or 15 minutes before Fajr is a precautionary reminder: according to most scholars you may still eat and drink in it until the adhan, although it is safest to finish suhoor before the adhan.</p>"
+ },
+ "excerpt": "When you must stop eating in Ramadan, with the evidence; the ruling on the precautionary imsak before Fajr in timetables; the scholars' views on the hadith of the vessel in the hand at the adhan; and how to read an imsakiya.",
+ "reading_minutes": 9,
+ "featured_image": {
+  "headline": "Imsak Before Fajr",
+  "alt": "Imsak before Fajr: the ruling on the 10-minute imsak in timetables and on eating during the adhan"
+ },
+ "cta_text": "The Ramadan imsakiya in Rafiq Al-Taa, our free ad-free app (Arabic interface), calculates imsak, Fajr and Maghrib for your city, adjustable to match your mosque. Coming soon to Google Play.",
+ "images": [
+  {
+   "file": "imsak-before-fajr-cover-en.webp",
+   "alt": "Cover image for the article on imsak before Fajr, on the Farhoon background",
+   "caption": "",
+   "type": "cover",
+   "spec": "Title: Imsak Before Fajr | Subtitle: The timetable ruling and eating during the adhan | Dawn horizon and crescent"
+  },
+  {
+   "file": "imsak-vs-fajr-timeline-en.webp",
+   "alt": "The difference between the imsak time in the timetable and the Fajr time at which stopping is obligatory",
+   "caption": "The Shari'ah limit is the true dawn",
+   "type": "diagram",
+   "spec": "Before imsak → eating is allowed | Imsak (10 minutes before Fajr) → a reminder; eating is allowed, best to finish suhoor | True dawn (the adhan) → you must stop eating"
+  },
+  {
+   "file": "vessel-hadith-scholars-views-en.webp",
+   "alt": "Scholars' views on the hadith of the vessel in the hand when hearing the adhan",
+   "caption": "Abu Dawud 2350; al-Albani: hasan sahih",
+   "type": "table",
+   "spec": "Title: The vessel-in-hand hadith: 3 understandings | View one: the adhan before dawn → the majority | View two: when unsure of the time → Ibn Baz and others | View three: a concession for what is in the hand only → some Salaf, Ibn Hazm and Ibn 'Uthaymin | Safest: finish suhoor before the adhan"
+  },
+  {
+   "file": "how-to-read-imsakiya-steps-en.webp",
+   "alt": "Steps for reading a Ramadan imsakiya timetable correctly",
+   "caption": "",
+   "type": "steps",
+   "spec": "Title: How to read the imsakiya | Step 1: Check the city | Step 2: Check the Hijri date | Step 3: Work out the gap between imsak and Fajr | Step 4: The Fajr column is the limit | Step 5: Match it with your mosque's adhan"
+  }
+ ],
+ "content_html": "<p>Many fasting Muslims ask: do I have to stop eating at the <strong>imsak before Fajr</strong>, ten minutes early, as the Ramadan timetable says? The short answer is no. The limit set by the Shari'ah for stopping (<em>imsak</em>) is the rise of the true dawn, and the time printed before it is a reminder and a precaution. In this article we explain, with the evidence, when you must stop eating, the ruling on the \"precautionary imsak\" in timetables (<em>imsakiyas</em>), the ruling on eating and drinking during the Fajr adhan, and how to read an imsakiya correctly.</p>\n\n<h2>When must you stop eating and drinking in Ramadan?</h2>\n<div class=\"f-snippet\"><p>A fasting person must stop eating and drinking at the true dawn (<em>al-fajr as-sadiq</em>), that is, at a Fajr adhan that is called on time. The \"imsak\" time printed in Ramadan timetables 10 or 15 minutes before Fajr is a precautionary reminder: according to most scholars you may still eat and drink in it until the adhan, although it is safest to finish suhoor before the adhan.</p></div>\n<p>The basis for this is the word of Allah:</p>\n<blockquote><bdi dir=\"rtl\" lang=\"ar\">﴿وَكُلُوا وَاشْرَبُوا حَتَّىٰ يَتَبَيَّنَ لَكُمُ الْخَيْطُ الْأَبْيَضُ مِنَ الْخَيْطِ الْأَسْوَدِ مِنَ الْفَجْرِ ۖ ثُمَّ أَتِمُّوا الصِّيَامَ إِلَى اللَّيْلِ﴾</bdi><p>\"And eat and drink until the white thread of dawn becomes distinct to you from the black thread [of night]. Then complete the fast until the night [i.e., sunset].\" (Surah Al-Baqarah 2:187, translation: Sahih International)</p></blockquote>\n<p>Allah allowed eating and drinking \"until it becomes distinct\", so as long as dawn has not appeared, eating is permitted. Some Companions at first took the verse literally, as two threads. 'Adi ibn Hatim (may Allah be pleased with him) put a black cord and a white cord under his pillow and kept looking at them during the night, but could not tell them apart. He mentioned this to the Prophet ﷺ, who said: «إِنَّمَا ذَلِكَ سَوَادُ اللَّيْلِ وَبَيَاضُ النَّهَارِ» \"That is only the blackness of the night and the whiteness of the day.\" (Al-Bukhari 1916 and Muslim 1090). In the hadith of Sahl ibn Sa'd (may Allah be pleased with him), the words <bdi dir=\"rtl\" lang=\"ar\">﴿مِنَ الْفَجْرِ﴾</bdi> \"of dawn\" were revealed after that, and the Companions understood that night and day were meant (Al-Bukhari 1917).</p>\n\n<h2>Which dawn makes stopping obligatory?</h2>\n<p>There are two dawns. The <strong>false dawn</strong> (<em>al-fajr al-kadhib</em>) is a vertical band of light rising into the sky like a pillar, followed by darkness again; it does not forbid food and Fajr prayer does not begin with it. The <strong>true dawn</strong> (<em>al-fajr as-sadiq</em>) is a whiteness that spreads sideways across the eastern horizon and keeps growing until sunrise. That is the dawn at which you must stop eating, and with it the time of Fajr prayer begins. The Prophet ﷺ said:</p>\n<blockquote><p>«لَا يَغُرَّنَّكُمْ مِنْ سَحُورِكُمْ أَذَانُ بِلَالٍ، وَلَا بَيَاضُ الْأُفُقِ الْمُسْتَطِيلُ هَكَذَا، حَتَّى يَسْتَطِيرَ هَكَذَا»</p><p>\"Do not let the adhan of Bilal, nor this vertical whiteness of the horizon, deceive you about your suhoor, until it spreads out like this.\" (Muslim 1094)</p></blockquote>\n<p>Ibn Khuzaymah and al-Hakim narrated from Ibn 'Abbas (may Allah be pleased with them both), attributed to the Prophet ﷺ: «الفجر فجران: فجر يحرم فيه الطعام وتحل فيه الصلاة، وفجر تحرم فيه الصلاة ويحل فيه الطعام» \"Dawn is of two kinds: a dawn in which food becomes forbidden and prayer becomes permitted, and a dawn in which prayer is forbidden and food is permitted.\" Ibn Khuzaymah and al-Hakim graded it sahih, and al-Albani graded it sahih through its supporting narrations, while some hadith scholars considered it more likely to be the words of Ibn 'Abbas himself. The difference between the two dawns and the length of Fajr time are explained in our article on <a href=\"/en/blog/fajr-prayer-time/\">Fajr prayer time</a>.</p>\n<h3>The two adhans in the time of the Prophet ﷺ</h3>\n<p>Fajr had two adhans: Bilal's adhan late in the night, and Ibn Umm Maktum's adhan at the rise of dawn. The Prophet ﷺ said: «إِنَّ بِلَالًا يُؤَذِّنُ بِلَيْلٍ، فَكُلُوا وَاشْرَبُوا حَتَّى يُؤَذِّنَ ابْنُ أُمِّ مَكْتُومٍ» \"Bilal calls the adhan while it is still night, so eat and drink until Ibn Umm Maktum calls the adhan.\" (Agreed upon; Muslim 1092). So he made the limit the adhan that is given at the rise of dawn, not anything before it.</p>\n\n<h2>What is the ruling on \"imsak\" ten minutes before Fajr in timetables?</h2>\n<p>Most Ramadan timetables print a column called \"Imsak\" about ten minutes before Fajr; some put it a quarter of an hour or twenty minutes before. Scholars rule on it as follows:</p>\n<ul>\n<li><strong>It is not a Shari'ah limit for the fast:</strong> you do not have to stop at it, and you may eat and drink until dawn rises.</li>\n<li><strong>As a reminder to get ready, there is nothing wrong with it:</strong> it is as if it says: only a few minutes are left before Fajr, so finish your suhoor.</li>\n<li><strong>Believing it is obligatory is a mistake:</strong> because that adds a restriction to what Allah has allowed.</li>\n</ul>\n<p>Shaykh Ibn Baz (may Allah have mercy on him), answering about timetables that set imsak a quarter of an hour before the adhan, said he knew of no basis for this, and that the Quran and Sunnah show that imsak is at the rise of dawn (<a href=\"https://binbaz.org.sa/fatwas/11916/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%A7%D9%85%D8%B3%D8%A7%D9%83%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%8A-%D8%AA%D9%88%D8%B2%D8%B9-%D9%81%D9%8A-%D8%B4%D9%87%D8%B1-%D8%B1%D9%85%D8%B6%D8%A7%D9%86\">the ruling on the imsakiyas distributed in Ramadan, Arabic</a>). Shaykh Ibn 'Uthaymin considered making it obligatory to stop a quarter of an hour before Fajr an innovation with no basis in the Sunnah, and al-Hafiz Ibn Hajar mentioned in <em>Fath al-Bari</em> that calling the second adhan about a third of an hour before dawn as a precaution is among the reprehensible innovations, as quoted in the <a href=\"https://islamqa.info/en/answers/12602\">IslamQA fatwa on the meaning of imsak</a>. The <a href=\"https://www.dar-alifta.org/ar/Fatwa/Details/18350/\">Egyptian Dar al-Ifta (Arabic)</a> also ruled that the obligatory imsak is at the Fajr adhan, not at the cannon or the warning signal that comes before it.</p>\n<h3>So why is \"imsak\" printed at all?</h3>\n<p>Usually it is meant as a reminder. Most people today cannot see the dawn with their own eyes because of city lights, so they rely on the calendar. The imsak time reminds them to finish their suhoor, drink some water and get ready for prayer. That is a good intention, as long as people know that eating after it is allowed until the adhan.</p>\n<!--IMG:2-->\n\n<!--CTA:rafiq-->\n\n<h2>What is the ruling on eating and drinking during the Fajr adhan?</h2>\n<p>This is the point people disagree on most. Its basis is the hadith of Abu Hurayrah (may Allah be pleased with him) that the Prophet ﷺ said:</p>\n<blockquote><p>«إِذَا سَمِعَ أَحَدُكُمُ النِّدَاءَ وَالْإِنَاءُ عَلَى يَدِهِ، فَلَا يَضَعْهُ حَتَّى يَقْضِيَ حَاجَتَهُ مِنْهُ»</p><p>\"When one of you hears the call while the vessel is in his hand, let him not put it down until he has finished what he needs from it.\" (Abu Dawud 2350 and Ahmad; al-Albani said in <em>Sahih Abi Dawud</em>: hasan sahih)</p></blockquote>\n<p>Al-Hakim also graded it sahih and adh-Dhahabi agreed, and 'Abd al-Haqq al-Ishbili indicated that its chain is sound. So the hadith is established according to many hadith scholars, but scholars differed in how to understand it:</p>\n<table>\n<thead><tr><th>View</th><th>What it means</th><th>Who held it</th></tr></thead>\n<tbody>\n<tr><td>It refers to the adhan before dawn</td><td>The \"call\" here is Bilal's adhan, which was given at night, so it does not show that one may eat after dawn has risen</td><td>The majority of scholars</td></tr>\n<tr><td>It refers to doubt about the time</td><td>If the listener is not sure the muezzin called the adhan exactly at dawn, he may finish what is in his hand</td><td>Ibn Baz and other contemporary scholars</td></tr>\n<tr><td>A concession taken literally</td><td>Whoever has the vessel in his hand at the adhan may finish what he needs from it, without starting to eat anew</td><td>Some of the early generations (Salaf) and Ibn Hazm; Ibn 'Uthaymin chose it for the vessel already in the hand</td></tr>\n</tbody>\n</table>\n<!--IMG:3-->\n<h3>The practical conclusion on eating during the adhan</h3>\n<ul>\n<li><strong>If you are certain dawn has risen</strong>, by seeing it or by the adhan of a reliable muezzin who calls exactly on time, you must stop at once, and if there is food in your mouth, spit it out. If you swallow it deliberately after becoming certain, your fast is invalid according to scholars.</li>\n<li><strong>If you are unsure</strong> whether the adhan is on time, there is nothing wrong with finishing the drink of water in your hand. Shaykh Ibn Baz said: «فلا بأس أن يشرب وهو يؤذن أو يأكل لقمة في يده وهو يؤذن» \"there is no harm in him drinking while the adhan is being called, or eating a morsel in his hand while it is being called\", as long as he does not know that dawn has risen (<a href=\"https://binbaz.org.sa/fatwas/4674/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%A7%D9%83%D9%84-%D9%88%D8%A7%D9%84%D8%B4%D8%B1%D8%A8-%D8%A7%D8%AB%D9%86%D8%A7%D8%A1-%D8%A7%D8%B0%D8%A7%D9%86-%D8%A7%D9%84%D9%81%D8%AC%D8%B1-%D9%85%D9%86-%D8%B1%D9%85%D8%B6%D8%A7%D9%86%C2%A0\">the ruling on eating and drinking during the Fajr adhan in Ramadan, Arabic</a>).</li>\n<li><strong>The safest and best course</strong> is to finish your suhoor before the adhan. Ibn Baz said in the same fatwa: «فينبغي للمؤمن أن يحتاط وينتهي من سحوره قبل الفجر، قبل الأذان حتى لا يقع في شبهة» \"the believer should be careful and finish his suhoor before dawn, before the adhan, so that he does not fall into doubt.\" See also the fatwa on <a href=\"https://islamqa.info/ar/answers/124608\">someone who has the vessel in his hand when he hears the adhan (Arabic)</a>.</li>\n</ul>\n<h3>If you ate thinking it was still night, then learned dawn had risen</h3>\n<p>For example, someone wakes up late and eats suhoor thinking it is still night, then learns that dawn had already risen. The majority of scholars hold that he must stop eating for the rest of that day and make up that day later. A group of the Salaf held, and Ibn Taymiyyah chose, that he does not have to make it up, because he is excused for his mistake. If this happens to you, ask the scholars in your country.</p>\n\n<h2>How do I read an imsakiya correctly?</h2>\n<p>An imsakiya is a table of the prayer times for each day of Ramadan. For a fasting person its three most important columns are \"Imsak\", \"Fajr\" and \"Maghrib\". Here is a hypothetical example for one day in one city (the times are for illustration only):</p>\n<table>\n<thead><tr><th>Column</th><th>Example</th><th>What it means for you</th></tr></thead>\n<tbody>\n<tr><td>Imsak</td><td>4:50</td><td>A reminder: about ten minutes are left, so finish your suhoor and drink water</td></tr>\n<tr><td>Fajr</td><td>5:00</td><td>The rise of the true dawn: you must stop eating, and Fajr prayer time begins</td></tr>\n<tr><td>Sunrise</td><td>6:20</td><td>The time for Fajr prayer ends</td></tr>\n<tr><td>Maghrib</td><td>5:50 pm</td><td>Sunset: time to break the fast</td></tr>\n</tbody>\n</table>\n<h3>Steps for reading the imsakiya</h3>\n<ol>\n<li><strong>Check the city:</strong> two cities in the same country can differ by many minutes.</li>\n<li><strong>Check the Hijri date:</strong> the first day in a timetable is based on the expected start of the month; what counts is the official moon-sighting announcement in your country.</li>\n<li><strong>Know the gap between imsak and Fajr:</strong> subtract the imsak time from the Fajr time to see how many minutes of precaution the timetable has added (10, 15 or 20).</li>\n<li><strong>Treat the Fajr column as the limit:</strong> that is where stopping becomes obligatory, not the imsak column.</li>\n<li><strong>Match the imsakiya with your mosque's adhan:</strong> if they differ, follow your country's official calendar, which the mosques use for the adhan.</li>\n</ol>\n<!--IMG:4-->\n<p>Fajr time differs between calendars because they use different angles of the sun below the horizon in their calculations; we explain this in our article on <a href=\"/en/blog/prayer-times-calculation-methods/\">prayer times calculation methods</a>. You can also see the <a href=\"/ramadan-imsakiya/\">Ramadan 1448 AH imsakiya (Arabic)</a> on our site. The month is expected to begin around 8 February 2027 according to the Umm al-Qura calendar, and what counts is the confirmed sighting of the moon.</p>\n<p>In the <strong>Rafiq Al-Taa</strong> app there is a Ramadan imsakiya calculated on your phone for your city, with columns for imsak, Fajr, Dhuhr, 'Asr, Maghrib and 'Isha'. The calculation method is chosen automatically according to your country (Umm al-Qura in Saudi Arabia, the Egyptian General Authority of Survey in Egypt, and others), and you can change it and adjust each prayer by minutes to match your mosque. The app has an Arabic interface and is coming soon to Google Play, with no ads and no account.</p>\n\n<h2>Practical tips so the adhan does not catch you out</h2>\n<ul>\n<li><strong>Make the imsak time your appointment for the last bite:</strong> and use the minutes after it for water and getting ready, so you combine the Sunnah with caution.</li>\n<li><strong>Do not start new food at the adhan:</strong> the concession, for those scholars who accept it, covers only what is already in your hand.</li>\n<li><strong>Do not wake up too late:</strong> whoever wakes only a few minutes before Fajr ends up rushing, or eating while in doubt.</li>\n<li><strong>Learn the best time for suhoor and the sunnah of delaying it:</strong> we cover its virtue and time in detail in our article on <a href=\"/en/blog/suhoor-virtue-time/\">the virtue and time of suhoor</a>.</li>\n</ul>\n<p>For the rest of the rulings of the month and a full programme for it, see our <a href=\"/en/blog/ramadan-guide/\">complete Ramadan guide</a>.</p>\n\n<h2>Summary of the rulings on imsak before Fajr</h2>\n<p>You must stop everything that breaks the fast at the rise of the true dawn, which is the time of a Fajr adhan called on time. The \"imsak\" printed in timetables ten minutes or more before Fajr is a reminder: you may eat during it until the adhan, and it is not permissible to believe it is obligatory. Scholars differ about finishing the vessel in your hand at the adhan; the safest course is to finish suhoor before the adhan, and whoever is certain that dawn has risen must stop immediately. What we have mentioned is a summary of scholars' views, so ask the scholars in your country about your own situation.</p>\n\n<!--CTA:rafiq-->",
+ "faq": [
+  {
+   "q": "Can I eat after the imsak time and before the Fajr adhan?",
+   "a": "Yes. You may eat and drink after the imsak time printed in the timetable until the true dawn rises at a Fajr adhan called on time, because Allah says: eat and drink until the white thread of dawn becomes distinct to you from the black thread. The imsak time in timetables is a reminder and a precaution, not a Shari'ah limit."
+  },
+  {
+   "q": "I drank water during the Fajr adhan. Is my fast valid?",
+   "a": "If you did not know that dawn had actually risen, for example because the muezzin calls by the calendar, Shaykh Ibn Baz ruled that there is no blame on you, because of the hadith of the vessel in the hand narrated by Abu Dawud and graded hasan sahih by al-Albani. Whoever is certain dawn has risen and then drinks deliberately must make up the day. The safest course is to finish suhoor before the adhan."
+  },
+  {
+   "q": "How authentic is the hadith: when one of you hears the call while the vessel is in his hand?",
+   "a": "Abu Dawud narrated it (2350), as did Ahmad; al-Albani said hasan sahih, and al-Hakim graded it sahih with adh-Dhahabi agreeing. But scholars differed in how to understand it: the majority applied it to the adhan before dawn, some applied it to doubt about the time, and others took it literally as a concession for what is already in the hand only."
+  },
+  {
+   "q": "Why do timetables put imsak ten minutes before Fajr?",
+   "a": "Usually as a reminder and a precaution, because people cannot see the dawn due to city lights, so they are reminded to finish suhoor. There is nothing wrong with this if people know that eating is allowed until the adhan. As for believing it is obligatory to stop at it, Ibn Baz and Ibn 'Uthaymin said this has no basis in the Shari'ah."
+  },
+  {
+   "q": "What is the difference between the false dawn and the true dawn for fasting?",
+   "a": "The false dawn is a vertical band of light rising into the sky like a pillar, followed by darkness; it does not forbid eating. The true dawn is a whiteness that spreads sideways across the horizon and grows until sunrise; at it you must stop eating and Fajr prayer begins, according to the hadith in Muslim: do not let the adhan of Bilal nor the vertical whiteness of the horizon deceive you about your suhoor until it spreads out."
+  },
+  {
+   "q": "I ate suhoor thinking it was still night, then found out dawn had risen. What should I do?",
+   "a": "Stop eating as soon as you know dawn has risen. The majority of scholars say you should make up that day, while some of the Salaf held, and Ibn Taymiyyah chose, that someone who errs about the time does not have to make it up because he is excused. Making it up is the safer course, and ask the scholars in your country about your situation."
+  }
+ ],
+ "internal_links": [
+  "ramadan-guide",
+  "fajr-prayer-time",
+  "suhoor-virtue-time",
+  "prayer-times-calculation-methods"
+ ],
+ "sources": [
+  {
+   "title": "The Quran: Surah Al-Baqarah 2:187",
+   "url": "https://quran.com/2/187"
+  },
+  {
+   "title": "Sahih al-Bukhari 1916: the hadith of 'Adi ibn Hatim on the white and black threads (Sunnah.com)",
+   "url": "https://sunnah.com/bukhari:1916"
+  },
+  {
+   "title": "Sahih Muslim 1094: do not let the adhan of Bilal deceive you about your suhoor (Sunnah.com)",
+   "url": "https://sunnah.com/muslim:1094"
+  },
+  {
+   "title": "Sunan Abi Dawud 2350: when one of you hears the call while the vessel is in his hand (Sunnah.com)",
+   "url": "https://sunnah.com/abudawud:2350"
+  },
+  {
+   "title": "Shaykh Ibn Baz: the ruling on the imsakiyas distributed in Ramadan (Arabic)",
+   "url": "https://binbaz.org.sa/fatwas/11916/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%A7%D9%85%D8%B3%D8%A7%D9%83%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%8A-%D8%AA%D9%88%D8%B2%D8%B9-%D9%81%D9%8A-%D8%B4%D9%87%D8%B1-%D8%B1%D9%85%D8%B6%D8%A7%D9%86"
+  },
+  {
+   "title": "Shaykh Ibn Baz: eating and drinking during the Fajr adhan in Ramadan (Arabic)",
+   "url": "https://binbaz.org.sa/fatwas/4674/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%A7%D9%83%D9%84-%D9%88%D8%A7%D9%84%D8%B4%D8%B1%D8%A8-%D8%A7%D8%AB%D9%86%D8%A7%D8%A1-%D8%A7%D8%B0%D8%A7%D9%86-%D8%A7%D9%84%D9%81%D8%AC%D8%B1-%D9%85%D9%86-%D8%B1%D9%85%D8%B6%D8%A7%D9%86%C2%A0"
+  },
+  {
+   "title": "IslamQA: the meaning of imsak and its time",
+   "url": "https://islamqa.info/en/answers/12602"
+  },
+  {
+   "title": "IslamQA: someone who has the vessel in his hand when he hears the adhan (Arabic)",
+   "url": "https://islamqa.info/ar/answers/124608"
+  },
+  {
+   "title": "Egyptian Dar al-Ifta: the time of imsak for the fasting person in Ramadan (Arabic)",
+   "url": "https://www.dar-alifta.org/ar/Fatwa/Details/18350/"
+  }
+ ]
+}

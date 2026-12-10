@@ -1,0 +1,186 @@
+{
+ "number": 52,
+ "slug": "witr-qunut-dua",
+ "category": "Adhkar and Du'a",
+ "title": "Dua Qunoot in Witr: The Authentic Text, Where to Say It and the Rulings of the Schools",
+ "meta_title": "Dua Qunoot in Witr: Authentic Text & Rulings | Farhoon",
+ "meta_description": "Dua qunoot in witr in its authentic wording, \"Allahumma-hdini fiman hadayt\", with transliteration, before or after ruku', raising hands and the schools.",
+ "focus_keyword": "dua qunoot in witr",
+ "keywords": [
+  {
+   "keyword": "dua qunoot in witr",
+   "type": "primary",
+   "est_monthly_searches": "5,000–20,000 (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium; many pages give the text, few give its source, grading and the schools' rulings together (estimated)"
+  },
+  {
+   "keyword": "dua qunoot",
+   "type": "secondary",
+   "est_monthly_searches": "10,000–40,000 (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium to hard; includes the Hanafi wording searches (estimated)"
+  },
+  {
+   "keyword": "allahumma ihdini fiman hadayt",
+   "type": "long-tail",
+   "est_monthly_searches": "1,000–5,000 (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy to medium (estimated)"
+  },
+  {
+   "keyword": "is qunoot before or after ruku",
+   "type": "question",
+   "est_monthly_searches": "500–2,000 (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy (estimated)"
+  },
+  {
+   "keyword": "is dua qunoot wajib in witr",
+   "type": "question",
+   "est_monthly_searches": "500–2,000 (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy to medium (estimated)"
+  },
+  {
+   "keyword": "raising hands in qunoot",
+   "type": "long-tail",
+   "est_monthly_searches": "200–800 (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy (estimated)"
+  },
+  {
+   "keyword": "witr prayer dua",
+   "type": "LSI",
+   "est_monthly_searches": "2,000–8,000, higher in Ramadan (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium (estimated)"
+  }
+ ],
+ "keyword_variations": [
+  "dua qunoot in witr",
+  "dua qunoot",
+  "dua e qunoot",
+  "qunut dua",
+  "dua qunut witr",
+  "witr dua",
+  "qunoot in witr",
+  "allahumma ihdini fiman hadayt",
+  "allahummahdina fiman hadayt",
+  "dua qunoot transliteration",
+  "qunoot before or after ruku",
+  "is qunoot wajib",
+  "how to do qunoot in witr",
+  "qunoot for imam",
+  "dua qunoot in english"
+ ],
+ "featured_snippet": {
+  "target_query": "what is the authentic dua qunoot in witr",
+  "type": "paragraph",
+  "html": "<p>The authentic qunut du'a in witr is the one the Prophet ﷺ taught to al-Hasan ibn 'Ali (may Allah be pleased with them both): «اللهم اهدني فيمن هديت، وعافني فيمن عافيت، وتولني فيمن توليت، وبارك لي فيما أعطيت، وقني شر ما قضيت، فإنك تقضي ولا يُقضى عليك، وإنه لا يذل من واليت، تباركت ربنا وتعاليت» <em>Allahumma-hdini fiman hadayt, wa 'afini fiman 'afayt, wa tawallani fiman tawallayt, wa barik li fima a'tayt, wa qini sharra ma qadayt, fa innaka taqdi wa la yuqda 'alayk, wa innahu la yadhillu man walayt, tabarakta Rabbana wa ta'alayt.</em> Meaning: \"O Allah, guide me among those You have guided, grant me well-being among those You have granted well-being, take me into Your care among those You have taken into Your care, bless me in what You have given, and protect me from the evil of what You have decreed. For You decree and none can decree against You, and the one whom You befriend is never humiliated. Blessed are You, our Lord, and Exalted.\" It is narrated by Abu Dawud, at-Tirmidhi, an-Nasa'i and Ibn Majah, and graded sahih by al-Albani.</p>"
+ },
+ "excerpt": "The authentic wording of the qunut du'a in witr with its source, grading, transliteration and meaning; whether it comes before or after ruku', raising the hands, long du'as, and the ruling on qunut in the four schools.",
+ "reading_minutes": 10,
+ "featured_image": {
+  "headline": "Dua Qunoot in Witr",
+  "alt": "Dua qunoot in witr in its authentic wording, Allahumma-hdini fiman hadayt"
+ },
+ "cta_text": "Memorise the qunut du'a and the du'as of prayer from Hisn al-Muslim and the du'a section in Rafiq Al-Taa, our free ad-free app (Arabic interface) that works offline. Coming soon to Google Play.",
+ "images": [
+  {
+   "file": "witr-qunut-dua-cover-en.webp",
+   "alt": "Cover image for the article on dua qunoot in witr, on the Farhoon background",
+   "caption": "",
+   "type": "cover",
+   "spec": "Title: Dua qunoot in witr | Subtitle: The authentic text, where to say it and the rulings | Abstract ornamental hands raised in du'a"
+  },
+  {
+   "file": "witr-qunut-authentic-text-en.webp",
+   "alt": "The authentic text of dua qunoot from al-Hasan ibn 'Ali with its source",
+   "caption": "Narrated by Abu Dawud, at-Tirmidhi, an-Nasa'i and Ibn Majah; graded sahih by al-Albani",
+   "type": "infographic",
+   "spec": "Title: The authentic qunut du'a | Allahumma-hdini fiman hadayt, wa 'afini fiman 'afayt, wa tawallani fiman tawallayt, wa barik li fima a'tayt, wa qini sharra ma qadayt, fa innaka taqdi wa la yuqda 'alayk, wa innahu la yadhillu man walayt, tabarakta Rabbana wa ta'alayt | Abu Dawud 1425 – at-Tirmidhi 464"
+  },
+  {
+   "file": "witr-qunut-madhhabs-table-en.webp",
+   "alt": "Table of the ruling on qunut in witr and its place in the four schools",
+   "caption": "",
+   "type": "table",
+   "spec": "Title: Qunut in witr in the four schools | Hanafi: obligatory all year, before ruku' | Maliki: the well-known view is that it is not prescribed in witr | Shafi'i: sunnah in the second half of Ramadan, after ruku' | Hanbali: sunnah all year, after ruku', and it may be before"
+  },
+  {
+   "file": "witr-qunut-steps-en.webp",
+   "alt": "Steps for making qunut in the last rakat of witr",
+   "caption": "",
+   "type": "steps",
+   "spec": "Title: How do I make qunut in witr? | In the last rakat | After rising from ruku' (or before it) | Raise your hands to your chest | Say the du'a of al-Hasan | Add what you wish, briefly | Prostrate and complete the prayer | After salam: Subhanal-Malikil-Quddus three times"
+  }
+ ],
+ "content_html": "<p>The <strong>dua qunoot in witr</strong> has an authentic wording that the Prophet ﷺ taught to his grandson al-Hasan ibn 'Ali (may Allah be pleased with them both), and it is the first du'a to memorise and use. Qunut is a du'a made while standing in the last rakat of witr, the odd-numbered prayer that closes the night prayer. In this article we give its authentic text with its source and grading, a transliteration and meaning, whether qunut comes before or after bowing (ruku'), the ruling on raising the hands, the ruling on the long du'as some imams recite, and the position of the four schools of law.</p>\n\n<h2>What is the authentic qunut du'a in witr?</h2>\n<div class=\"f-snippet\"><p>The authentic qunut du'a in witr is the one the Prophet ﷺ taught to al-Hasan ibn 'Ali (may Allah be pleased with them both): «اللهم اهدني فيمن هديت، وعافني فيمن عافيت، وتولني فيمن توليت، وبارك لي فيما أعطيت، وقني شر ما قضيت، فإنك تقضي ولا يُقضى عليك، وإنه لا يذل من واليت، تباركت ربنا وتعاليت» <em>Allahumma-hdini fiman hadayt, wa 'afini fiman 'afayt, wa tawallani fiman tawallayt, wa barik li fima a'tayt, wa qini sharra ma qadayt, fa innaka taqdi wa la yuqda 'alayk, wa innahu la yadhillu man walayt, tabarakta Rabbana wa ta'alayt.</em> Meaning: \"O Allah, guide me among those You have guided, grant me well-being among those You have granted well-being, take me into Your care among those You have taken into Your care, bless me in what You have given, and protect me from the evil of what You have decreed. For You decree and none can decree against You, and the one whom You befriend is never humiliated. Blessed are You, our Lord, and Exalted.\" It is narrated by Abu Dawud, at-Tirmidhi, an-Nasa'i and Ibn Majah, and graded sahih by al-Albani.</p></div>\n<p>Al-Hasan ibn 'Ali (may Allah be pleased with them both) said: The Messenger of Allah ﷺ taught me words to say in witr:</p>\n<blockquote>«اللَّهُمَّ اهْدِنِي فِيمَنْ هَدَيْتَ، وَعَافِنِي فِيمَنْ عَافَيْتَ، وَتَوَلَّنِي فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لِي فِيمَا أَعْطَيْتَ، وَقِنِي شَرَّ مَا قَضَيْتَ، فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ» <em>Allahumma-hdini fiman hadayt, wa 'afini fiman 'afayt, wa tawallani fiman tawallayt, wa barik li fima a'tayt, wa qini sharra ma qadayt, fa innaka taqdi wa la yuqda 'alayk, wa innahu la yadhillu man walayt, tabarakta Rabbana wa ta'alayt.</em> \"O Allah, guide me among those You have guided, grant me well-being among those You have granted well-being, take me into Your care among those You have taken into Your care, bless me in what You have given, and protect me from the evil of what You have decreed. For You decree and none can decree against You, and the one whom You befriend is never humiliated. Blessed are You, our Lord, and Exalted.\" (Sunan Abi Dawud 1425; Jami' at-Tirmidhi 464, who graded it hasan; Sunan an-Nasa'i 1745; Sunan Ibn Majah 1178; graded sahih by al-Albani in Sahih Abi Dawud)</blockquote>\n<p>Some narrations add «وَلَا يَعِزُّ مَنْ عَادَيْتَ» <em>wa la ya'izzu man 'adayt</em> (\"and the one whom You take as an enemy is never honoured\") after \"the one whom You befriend is never humiliated\", and add «لَا مَنْجَا مِنْكَ إِلَّا إِلَيْكَ» <em>la manja minka illa ilayk</em> (\"there is no escape from You except to You\") at the end. Al-Albani graded this last addition hasan in Irwa' al-Ghalil. There is no harm in saying them.</p>\n<!--IMG:2-->\n\n<h3>The meaning of the du'a in brief</h3>\n<table>\n<thead><tr><th>Phrase</th><th>Meaning</th></tr></thead>\n<tbody>\n<tr><td>Ihdini fiman hadayt</td><td>Make me one of those You have guided to the truth and kept firm upon it</td></tr>\n<tr><td>Wa 'afini fiman 'afayt</td><td>Well-being in religion and body, from illness and trials</td></tr>\n<tr><td>Wa tawallani fiman tawallayt</td><td>Take charge of my affairs with protection, help and success</td></tr>\n<tr><td>Wa barik li fima a'tayt</td><td>Send blessing into my wealth, children, life and knowledge</td></tr>\n<tr><td>Wa qini sharra ma qadayt</td><td>Protect me from the harm of what You have decreed, while I accept Your decree</td></tr>\n<tr><td>Fa innaka taqdi wa la yuqda 'alayk</td><td>You are the One who judges, and none judges over You</td></tr>\n<tr><td>La yadhillu man walayt</td><td>Whoever has You as his protector is honoured and never humiliated</td></tr>\n</tbody>\n</table>\n\n<h3>Should the imam say \"ihdini\" (guide me) or \"ihdina\" (guide us)?</h3>\n<p>The narration is in the singular, because al-Hasan learned it for himself. Many scholars recommended that the imam say it in the plural, \"Allahumma-hdina fiman hadayt...\" (O Allah, guide us...), because he is making du'a while the people behind him say amin, so he should not single himself out.</p>\n\n<h2>Another authentic du'a at the end of witr</h2>\n<p>'Ali ibn Abi Talib (may Allah be pleased with him) reported that the Prophet ﷺ used to say at the end of his witr:</p>\n<blockquote>«اللَّهُمَّ إِنِّي أَعُوذُ بِرِضَاكَ مِنْ سَخَطِكَ، وَبِمُعَافَاتِكَ مِنْ عُقُوبَتِكَ، وَأَعُوذُ بِكَ مِنْكَ، لَا أُحْصِي ثَنَاءً عَلَيْكَ، أَنْتَ كَمَا أَثْنَيْتَ عَلَى نَفْسِكَ» <em>Allahumma inni a'udhu bi-ridaka min sakhatik, wa bi-mu'afatika min 'uqubatik, wa a'udhu bika mink, la uhsi thana'an 'alayk, anta kama athnayta 'ala nafsik.</em> \"O Allah, I seek refuge in Your pleasure from Your anger, and in Your pardon from Your punishment, and I seek refuge in You from You. I cannot count Your praises; You are as You have praised Yourself.\" (Sunan Abi Dawud 1427; Jami' at-Tirmidhi 3566; Sunan an-Nasa'i 1747; graded sahih by al-Albani)</blockquote>\n<p>Scholars differed about where to say it: some placed it in the qunut, others in prostration, or before or after the closing salam, and there is room in this. After finishing witr with salam, it is sunnah to say «سُبْحَانَ الْمَلِكِ الْقُدُّوسِ» <em>Subhanal-Malikil-Quddus</em> (\"Glory be to the King, the Most Holy\") three times, raising the voice on the third, as in the hadith of Ubayy ibn Ka'b (may Allah be pleased with him) (Sunan an-Nasa'i 1699; graded sahih by al-Albani).</p>\n\n<h2>Is qunut before or after ruku'?</h2>\n<p>Both are permissible, because the Sunnah contains evidence for each. Most scholars chose to make it after rising from ruku', and it may also be made before ruku', after finishing the recitation. Among the evidence for qunut before ruku' is the hadith of Ubayy ibn Ka'b (may Allah be pleased with him):</p>\n<blockquote>\"The Messenger of Allah ﷺ used to pray witr and make qunut before ruku'.\" (Sunan Ibn Majah 1182; Sunan an-Nasa'i 1699; graded sahih by al-Albani)</blockquote>\n<p>Some hadith scholars questioned the words \"before ruku'\" in this hadith, but qunut after ruku' is also established, in the qunut made at times of calamity (qunut an-nawazil), from the hadith of Anas (may Allah be pleased with him) in al-Bukhari and Muslim. This is why Shaykh al-Islam Ibn Taymiyyah reported that the scholars of hadith allowed both, since the Sunnah establishes both. For more detail see the IslamQA answer <a href=\"https://islamqa.info/en/answers/14093\">on the qunut du'a in witr</a>.</p>\n\n<h2>Raising the hands in qunut</h2>\n<p>Most scholars consider it recommended to raise the hands in the qunut of witr. This is authentically reported from 'Umar ibn al-Khattab (may Allah be pleased with him), as narrated by al-Bayhaqi in as-Sunan al-Kubra, and it is also reported from other Companions. How to raise them:</p>\n<ul>\n<li>Raise your hands to the level of your chest, without exaggeration.</li>\n<li>Turn your palms towards the sky, like someone asking for something.</li>\n<li>Keep the hands together or close to each other.</li>\n</ul>\n<p>As for wiping the face with the hands after the du'a, the hadith reported about it were graded weak by many hadith scholars. For this reason a number of scholars did not recommend it, especially inside the prayer. See the IslamQA answer <a href=\"https://islamqa.info/ar/answers/156400\">on raising the hands in the qunut of witr</a> (Arabic).</p>\n\n<!--CTA:rafiq-->\n\n<h2>The long du'as some imams recite: what is the ruling?</h2>\n<p>In Ramadan many imams add other du'as to the du'a of al-Hasan, for the Muslims, the sick, the dead and the Ummah. Most scholars consider this permissible in general, because qunut is a place for du'a, and it is reported that some Companions, in the qunut of Ramadan, made du'a against the disbelievers, made du'a for the believers and sent blessings on the Prophet ﷺ. But some guidelines should be observed:</p>\n<ul>\n<li><strong>Begin with what is authentic:</strong> the imam should start with the du'a of al-Hasan and then add what he wishes.</li>\n<li><strong>Keep it brief and comprehensive:</strong> the Prophet ﷺ liked comprehensive du'as and left aside anything else (narrated by Abu Dawud). Lengthening qunut until it becomes hard for the weak and the elderly goes against the Sunnah.</li>\n<li><strong>Avoid transgression in du'a:</strong> such as tedious detail, forced rhyming, or asking for what is not allowed. Allah the Exalted says: <bdi dir=\"rtl\" lang=\"ar\">﴿ادْعُوا رَبَّكُمْ تَضَرُّعًا وَخُفْيَةً ۚ إِنَّهُ لَا يُحِبُّ الْمُعْتَدِينَ﴾</bdi> \"Call upon your Lord in humility and privately; indeed, He does not like transgressors.\" (Surah Al-A'raf 7:55, translation: Sahih International)</li>\n<li><strong>Avoid singing melodies:</strong> du'a is humble pleading, not a vocal performance resembling the recitation of the Quran.</li>\n<li><strong>Not making a long qunut every single night:</strong> some scholars held that it is better not to make qunut every night all year round, but to make it sometimes and leave it sometimes, while others held that it should be made every night in Ramadan.</li>\n</ul>\n<h3>What does the person praying behind the imam do during his du'a?</h3>\n<p>He says \"amin\" to the du'a. When the imam praises Allah the Exalted, as in \"for You decree and none can decree against You\", the follower stays silent or quietly repeats similar praise. He raises his hands with the imam. For more comprehensive du'as from the Quran and Sunnah, see <a href=\"/en/blog/ramadan-duas/\">Ramadan du'as from the Quran and Sunnah</a>, and for the du'a of the last ten nights see our article on <a href=\"/en/blog/laylat-al-qadr-dua/\">the du'a for Laylat al-Qadr</a>.</p>\n\n<p>Common mistakes in qunut include forced, loud weeping; reciting the du'a with melodies that resemble those of the Quran; long praise and rhyming at the expense of comprehensive du'a; and the follower not following his imam in making or leaving qunut. Moderation in all of this is closer to the Sunnah and more likely to bring humility.</p>\n\n<h2>The ruling on qunut in witr in the four schools</h2>\n<p>Scholars agree that witr is prescribed, but they differ on the ruling on qunut in it and on when it is made:</p>\n<table>\n<thead><tr><th>School</th><th>Ruling</th><th>When</th><th>Where in the rakat</th></tr></thead>\n<tbody>\n<tr><td>Hanafi</td><td>Obligatory (wajib) according to Abu Hanifah</td><td>All year</td><td>Before ruku', after the recitation, with a takbir and raising the hands before it</td></tr>\n<tr><td>Maliki</td><td>The well-known view is that it is not prescribed in witr; one narration says it is prescribed in the last half of Ramadan</td><td>-</td><td>-</td></tr>\n<tr><td>Shafi'i</td><td>Sunnah</td><td>In the witr of the second half of Ramadan</td><td>After rising from ruku'</td></tr>\n<tr><td>Hanbali</td><td>Sunnah</td><td>All year</td><td>After ruku', and it may be before</td></tr>\n</tbody>\n</table>\n<!--IMG:3-->\n<p>See the fatwa of Egypt's Dar al-Ifta <a href=\"https://www.dar-alifta.org/ar/fatwa/details/15984\">on the jurists' views on qunut in witr and in the Fajr prayer</a> (Arabic). In short, qunut in witr is prescribed according to the majority: whoever makes it has done well, and whoever leaves it sometimes is not blameworthy, and his prayer is valid. Whoever prays behind an imam who makes qunut, or who does not, should follow him and not differ from him.</p>\n\n<h2>How do I make qunut in witr, step by step?</h2>\n<ol>\n<li><strong>In the last rakat:</strong> whether you pray witr as one rakat or three.</li>\n<li><strong>After rising from ruku':</strong> say \"Sami'Allahu liman hamidah, Rabbana wa lakal-hamd\" (Allah hears whoever praises Him; our Lord, to You be praise), then begin the qunut. You may also make qunut before ruku', after the recitation.</li>\n<li><strong>Raise your hands</strong> to your chest with your palms open.</li>\n<li><strong>Say the du'a of al-Hasan</strong> in full, then add whatever comprehensive du'as you wish, briefly.</li>\n<li><strong>Send blessings on the Prophet ﷺ</strong> at the end if you wish; a number of scholars recommended it.</li>\n<li><strong>Say \"Allahu akbar\" and prostrate</strong>, then complete your prayer.</li>\n<li><strong>After the salam:</strong> say \"Subhanal-Malikil-Quddus\" three times, raising your voice on the third.</li>\n</ol>\n<!--IMG:4-->\n<p>If you forget the qunut, your prayer is valid according to the majority, because it is sunnah; the Shafi'is make up for it with the prostration of forgetfulness (sujud as-sahw) where they consider it sunnah. To know how many rakats of night prayer come before witr, see our article on <a href=\"/en/blog/taraweeh-rakaat/\">how many rakats is taraweeh</a>, and for all the rulings of the month see our <a href=\"/en/blog/ramadan-guide/\">complete Ramadan guide</a>.</p>\n<p><strong>Rafiq Al-Taa</strong>, Farhoon's free, ad-free Islamic app with an Arabic interface, includes Hisn al-Muslim (Fortress of the Muslim) and a du'a section that help you memorise and review the du'as of the prayer offline, plus a \"My Worship\" section to log your prayers and daily du'a. It is coming soon to Google Play, with no ads and no account needed.</p>\n\n<h2>Summary of the rulings on the qunut du'a in witr</h2>\n<p>The authentic wording of the qunut du'a is \"Allahumma-hdini fiman hadayt...\" from the hadith of al-Hasan ibn 'Ali, graded sahih by al-Albani. Qunut may be made before or after ruku', most scholars prefer after, and raising the hands is recommended. Adding comprehensive du'as is permissible in moderation, without excessive length or artificiality. It is obligatory according to the Hanafis, sunnah according to the Shafi'is and Hanbalis with details about its timing, and not prescribed according to the well-known Maliki view. What we have presented is a summary of the well-known positions of scholars, so ask the people of knowledge in your country about your particular situation.</p>\n\n<!--CTA:rafiq-->",
+ "faq": [
+  {
+   "q": "What is the correct qunut du'a in witr?",
+   "a": "It is what the Prophet ﷺ taught al-Hasan ibn 'Ali: \"Allahumma-hdini fiman hadayt, wa 'afini fiman 'afayt, wa tawallani fiman tawallayt, wa barik li fima a'tayt, wa qini sharra ma qadayt, fa innaka taqdi wa la yuqda 'alayk, wa innahu la yadhillu man walayt, tabarakta Rabbana wa ta'alayt.\" It is narrated by Abu Dawud, at-Tirmidhi, an-Nasa'i and Ibn Majah, and graded sahih by al-Albani."
+  },
+  {
+   "q": "Is dua qunoot before or after ruku'?",
+   "a": "Both are permissible, because the Sunnah establishes both, and most scholars make it after rising from ruku' in the last rakat of witr. The Hanafis make it before ruku', after the recitation. Whoever makes qunut before or after ruku' has a valid prayer. What matters most is that it is in the last rakat of witr, and that the follower does as his imam does."
+  },
+  {
+   "q": "Is dua qunoot obligatory in witr?",
+   "a": "According to the majority of scholars qunut is sunnah, not obligatory, so whoever leaves it still has a valid prayer. Abu Hanifah held that it is obligatory in witr all year round. The well-known Maliki view is that it is not prescribed in witr, and the Shafi'is limit it to the second half of Ramadan. There is room in this, so follow your imam and do not differ from him in making or leaving qunut."
+  },
+  {
+   "q": "Should I raise my hands in qunut?",
+   "a": "Yes, most scholars consider raising the hands recommended in the qunut of witr, and this is authentically reported from 'Umar ibn al-Khattab (may Allah be pleased with him), as narrated by al-Bayhaqi. Raise them to your chest with the palms open towards the sky, like someone asking, without exaggeration. Many scholars did not recommend wiping the face after qunut, because what is reported about it is weak."
+  },
+  {
+   "q": "Can I make other du'as in qunut besides the du'a of al-Hasan?",
+   "a": "Yes, you may ask for whatever you wish of the good of this world and the next, after the du'a of al-Hasan or along with it, because qunut is a place for du'a. It is best to begin with the authentic du'a, choose comprehensive du'as from the Quran and Sunnah, and keep it short without forced rhyming or melodies. Avoid transgression in du'a and lengthening it in a way that is hard on those praying."
+  },
+  {
+   "q": "What does the follower say when the imam makes qunut?",
+   "a": "The follower says \"amin\" to the imam's du'a. When the imam praises Allah the Exalted, as in \"for You decree and none can decree against You\", the follower stays silent or quietly says similar praise. He raises his hands with the imam and follows him in making or leaving qunut, and does not raise his voice with the du'a so as not to disturb others."
+  },
+  {
+   "q": "Can I make qunut in witr with \"Allahumma inna nasta'inuka wa nastaghfiruk\"?",
+   "a": "Yes, you may use it in witr, because according to the majority of scholars no fixed wording is required for qunut. This du'a, \"Allahumma inna nasta'inuka wa nastaghfiruk\" (O Allah, we seek Your help and Your forgiveness), is authentically reported from 'Umar ibn al-Khattab (may Allah be pleased with him) as his own practice in the qunut of Fajr, narrated by 'Abd ar-Razzaq and al-Bayhaqi; it is not a hadith of the Prophet ﷺ. The Hanafis choose it for the qunut of witr. It is better to begin with the authentic du'a of al-Hasan, then add what you wish without lengthening it in a way that burdens those praying."
+  }
+ ],
+ "internal_links": [
+  "ramadan-guide",
+  "taraweeh-rakaat",
+  "ramadan-duas",
+  "laylat-al-qadr-dua"
+ ],
+ "sources": [
+  {
+   "title": "Sunan Abi Dawud 1425: the qunut du'a in witr (hadith of al-Hasan ibn 'Ali) - Sunnah.com",
+   "url": "https://sunnah.com/abudawud:1425"
+  },
+  {
+   "title": "Jami' at-Tirmidhi 464: qunut in witr - Sunnah.com",
+   "url": "https://sunnah.com/tirmidhi:464"
+  },
+  {
+   "title": "Sunan Abi Dawud 1427: the du'a of 'Ali at the end of witr - Sunnah.com",
+   "url": "https://sunnah.com/abudawud:1427"
+  },
+  {
+   "title": "Sunan Ibn Majah 1182: qunut before ruku' - Sunnah.com",
+   "url": "https://sunnah.com/ibnmajah:1182"
+  },
+  {
+   "title": "IslamQA: the qunut du'a in witr",
+   "url": "https://islamqa.info/en/answers/14093"
+  },
+  {
+   "title": "IslamQA: raising the hands in the qunut of witr (Arabic)",
+   "url": "https://islamqa.info/ar/answers/156400"
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah: the jurists' views on qunut in witr and Fajr (Arabic)",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/15984"
+  }
+ ]
+}

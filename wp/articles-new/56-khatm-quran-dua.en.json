@@ -1,0 +1,175 @@
+{
+ "number": 56,
+ "slug": "khatm-quran-dua",
+ "category": "Quran & Tajweed",
+ "title": "Dua After Completing the Quran: What Is Authentic, What Is Not, and Du'as to Make",
+ "meta_title": "Dua After Completing the Quran: What's Authentic | Farhoon",
+ "meta_description": "Is there a dua after completing the Quran? The report of Anas, the du'a attributed to Ibn Taymiyyah, the ruling in taraweeh, and authentic du'as to make.",
+ "focus_keyword": "dua after completing the quran",
+ "keywords": [
+  {
+   "keyword": "dua after completing quran",
+   "type": "primary",
+   "est_monthly_searches": "2,000–8,000, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium; IslamQA and fatwa sites rank, many other pages publish the printed text without checking it (estimated)"
+  },
+  {
+   "keyword": "khatm quran dua",
+   "type": "secondary",
+   "est_monthly_searches": "1,000–5,000, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium; mostly the printed du'a as an image or PDF (estimated)"
+  },
+  {
+   "keyword": "is dua khatm al quran bidah",
+   "type": "question",
+   "est_monthly_searches": "100–500, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy to medium; scattered fatwas that rarely gather the views (estimated)"
+  },
+  {
+   "keyword": "khatm quran dua ibn taymiyyah",
+   "type": "long-tail",
+   "est_monthly_searches": "100–500 (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy (estimated)"
+  },
+  {
+   "keyword": "dua khatm quran in taraweeh",
+   "type": "question",
+   "est_monthly_searches": "100–500, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy to medium (estimated)"
+  },
+  {
+   "keyword": "what to say after finishing the quran",
+   "type": "question",
+   "est_monthly_searches": "200–1,000 (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy to medium; suits a featured snippet (estimated)"
+  },
+  {
+   "keyword": "anas ibn malik khatm quran",
+   "type": "LSI",
+   "est_monthly_searches": "50–200 (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy (estimated)"
+  }
+ ],
+ "keyword_variations": [
+  "dua after completing quran",
+  "dua after finishing quran",
+  "dua for completing the quran",
+  "khatm quran dua",
+  "khatam quran dua",
+  "dua khatam al quran",
+  "khatm al quran dua",
+  "dua after khatam",
+  "khatam dua",
+  "dua after completing quran in ramadan",
+  "khatm dua ibn taymiyyah",
+  "dua khatm in taraweeh",
+  "is khatm dua bidah",
+  "what to say after finishing the quran",
+  "doa khatam quran"
+ ],
+ "featured_snippet": {
+  "target_query": "is there a specific dua for completing the quran",
+  "type": "paragraph",
+  "html": "<p>No specific du'a with a fixed wording for completing the Quran is authentically reported from the Prophet ﷺ; the hadith attributed to him on this are either weak or fabricated. What is authentically reported is that the Companion Anas ibn Malik (may Allah be pleased with him) would gather his family and children when he completed the Quran and make du'a for them. So you may make du'a after completing the Quran with any authentic supplications, without committing to a set formula or attributing one to the Sunnah.</p>"
+ },
+ "excerpt": "Is there a fixed dua after completing the Quran? The report of Anas (may Allah be pleased with him), the truth about the du'a attributed to Ibn Taymiyyah, the ruling on the khatm du'a in taraweeh, and authentic du'as to make.",
+ "reading_minutes": 9,
+ "featured_image": {
+  "headline": "Dua After Completing the Quran",
+  "alt": "Dua after completing the Quran: what is authentic, what is not, and authentic du'as"
+ },
+ "cta_text": "Read your khatm in the Madinah mushaf offline, then make du'a from the du'a and Hisn al-Muslim sections of Rafiq Al-Taa, our free ad-free app (Arabic interface). Coming soon to Google Play.",
+ "images": [
+  {
+   "file": "khatm-quran-dua-cover-en.webp",
+   "alt": "Cover image for the article on the dua after completing the Quran, on a Farhoon background",
+   "caption": "",
+   "type": "cover",
+   "spec": "Title: Dua After Completing the Quran | Subtitle: What is authentic and what is not | Simple closed mushaf and hands raised in du'a"
+  },
+  {
+   "file": "khatm-dua-authentic-vs-not-en.webp",
+   "alt": "Table of what is authentic and what is not about the dua after completing the Quran",
+   "caption": "A summary of what scholars have said",
+   "type": "table",
+   "spec": "Title: The khatm du'a: authentic or not? | Du'a at the completion in general → established from Anas and the Tabi'un | Gathering the family and making du'a for them → established as Anas's own practice (mawquf) | A fixed wording from the Prophet ﷺ → not established | The printed du'a attributed to Ibn Taymiyyah → attribution not established | The du'a inside taraweeh → scholars differ"
+  },
+  {
+   "file": "khatm-dua-etiquette-steps-en.webp",
+   "alt": "Etiquette of making dua after completing the Quran in six steps",
+   "caption": "",
+   "type": "steps",
+   "spec": "Title: Etiquette of the khatm du'a | Step 1: Gather your family | Step 2: Praise Allah and send blessings on the Prophet ﷺ | Step 3: Choose comprehensive du'as | Step 4: Make du'a with a present heart | Step 5: Don't hold to one wording as if it were sunnah | Step 6: Pray for yourself, your parents and the Muslims"
+  },
+  {
+   "file": "khatm-authentic-duas-en.webp",
+   "alt": "Authentic du'as from the Quran and Sunnah to make after completing the Quran",
+   "caption": "",
+   "type": "infographic",
+   "spec": "Title: Du'as to make at your khatm | Rabbana taqabbal minna innaka antas-Sami'ul-'Alim (Al-Baqarah 2:127) | Rabbana atina fid-dunya hasanah... (Al-Baqarah 2:201) | Rabbana la tuzigh qulubana... (Al Imran 3:8) | An taj'alal-Qur'ana rabi'a qalbi (Ahmad) | Allahumma inni as'alukal-huda wat-tuqa wal-'afafa wal-ghina (Muslim)"
+  }
+ ],
+ "content_html": "<p>As Ramadan draws on and people approach the end of their Quran reading, many search for a <strong>dua after completing the Quran</strong> (du'a khatm al-Quran). Is there a fixed wording from the Prophet ﷺ? What is the long du'a printed at the back of many copies of the mushaf (the printed Quran)? And may an imam recite a completion du'a inside taraweeh prayer? In this article we separate what is authentic from what is not, summarise what scholars have said, and then gather authentic du'as from the Quran and Sunnah that you can use when you finish your own khatm (complete reading of the Quran).</p>\n\n<h2>Is there a specific du'a for completing the Quran?</h2>\n<div class=\"f-snippet\"><p>No specific du'a with a fixed wording for completing the Quran is authentically reported from the Prophet ﷺ; the hadith attributed to him on this are either weak or fabricated. What is authentically reported is that the Companion Anas ibn Malik (may Allah be pleased with him) would gather his family and children when he completed the Quran and make du'a for them. So you may make du'a after completing the Quran with any authentic supplications, without committing to a set formula or attributing one to the Sunnah.</p></div>\n<p>There are two separate issues here that are often mixed up. The first is <strong>making du'a at the completion in general</strong>, which is established from the practice of the Companion Anas (may Allah be pleased with him), and a group of the Tabi'un (the generation after the Companions) followed him in it. The second is <strong>a particular wording attributed to the Prophet ﷺ or to a scholar</strong>, which is not established.</p>\n\n<h2>What is authentic about making du'a after completing the Quran?</h2>\n<h3>The report about Anas ibn Malik (may Allah be pleased with him)</h3>\n<p>Ad-Darimi narrated in his Sunan from Thabit al-Bunani, who said:</p>\n<blockquote>«كَانَ أَنَسٌ إِذَا خَتَمَ الْقُرْآنَ جَمَعَ وَلَدَهُ وَأَهْلَ بَيْتِهِ فَدَعَا لَهُمْ»<br>\"When Anas completed the Quran, he would gather his children and his household and make du'a for them.\" (Narrated by ad-Darimi 3517; its editor Husayn Salim Asad said: its chain is sahih, and it is mawquf, i.e. a report of Anas's own practice)</blockquote>\n<p><em>Mawquf</em> means that the report stops at the Companion: it describes what a Companion did, not something the Prophet ﷺ said. This is why Shaykh Bakr Abu Zayd (may Allah have mercy on him), in his treatise <em>Marwiyyat Du'a Khatm al-Quran</em> (\"The Narrations on the Du'a for Completing the Quran\"), as quoted by <a href=\"https://islamqa.info/en/answers/65581\">IslamQA</a>, concluded that making du'a at the completion is authentically reported from the practice of Anas, and that a group of the Tabi'un followed him in it, while everything narrated on this from the Prophet ﷺ is either fabricated or weak in a way that cannot be strengthened.</p>\n<h3>The general encouragement to ask Allah through the Quran</h3>\n<p>'Imran ibn Husayn (may Allah be pleased with him) passed by a reciter who was reciting and then asking people for money. He said \"inna lillahi wa inna ilayhi raji'un\" (expressing dismay), and then said: I heard the Messenger of Allah ﷺ say:</p>\n<blockquote>«مَنْ قَرَأَ الْقُرْآنَ فَلْيَسْأَلِ اللَّهَ بِهِ، فَإِنَّهُ سَيَجِيءُ أَقْوَامٌ يَقْرَءُونَ الْقُرْآنَ يَسْأَلُونَ بِهِ النَّاسَ»<br>\"Whoever recites the Quran, let him ask Allah by it, for there will come people who recite the Quran and ask people by it.\" (Narrated by at-Tirmidhi 2917; graded hasan by al-Albani)</blockquote>\n<p>Some commentators explained this as meaning that the reciter should ask his Lord for his needs after his recitation, or seek nearness to Allah through the good deed of reciting. It is a general encouragement to make du'a after reciting, and it does not set any wording for completing the Quran.</p>\n\n<h2>What is not authentic about the khatm du'a?</h2>\n<h3>Hadith attributed to the Prophet ﷺ about the completion du'a</h3>\n<p>Some narrations claim that completing the Quran brings an answered du'a, or mention a specific du'a that the Prophet ﷺ is said to have made when he completed it. Shaykh Bakr Abu Zayd gathered and studied these narrations and, as mentioned above, concluded that none of them is authentically established from the Prophet ﷺ. So it is not permissible to say of any wording: \"This is the du'a for completing the Quran reported from the Prophet ﷺ.\"</p>\n<h3>The du'a printed at the back of the mushaf and attributed to Ibn Taymiyyah</h3>\n<p>A long du'a titled \"Du'a Khatm al-Quran\" is printed at the end of many copies of the mushaf and is attributed to Shaykh al-Islam Ibn Taymiyyah (may Allah have mercy on him). Senior scholars were asked about it:</p>\n<ul>\n<li><strong>Shaykh Ibn Baz (may Allah have mercy on him):</strong> he said it is a good du'a and there is nothing wrong with it, but its attribution to Ibn Taymiyyah is questionable and he had not found any basis for it. He had not found it in any of Ibn Taymiyyah's books, though his own teachers commonly held it to be his. He advised that a person make du'a at the completion with whatever is easy, without restricting himself to what is attributed to Ibn Taymiyyah or anyone else. See his fatwa <a href=\"https://binbaz.org.sa/fatwas/2432/%D9%87%D9%84-%D9%8A%D8%B5%D8%AF-%D8%AF%D8%B9%D8%A7%D8%A1-%D8%AE%D8%AA%D9%85-%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D9%86%D8%B3%D9%88%D8%A8-%D9%84%D8%A7%D8%A8%D9%86-%D8%AA%D9%8A%D9%85%D9%8A%D8%A9\">\"Is the khatm du'a attributed to Ibn Taymiyyah authentic?\"</a> (Arabic).</li>\n<li><strong>Shaykh Ibn 'Uthaymin (may Allah have mercy on him):</strong> he said that this du'a written at the end of many copies of the mushaf has no basis from Ibn Taymiyyah, as IslamQA quotes from his fatwas.</li>\n</ul>\n<p>In short: the meanings of this du'a are good on the whole, so there is no harm if someone uses some of its phrases. But its attribution to Ibn Taymiyyah is not sound, and it should not be believed to be sunnah, or that a khatm is incomplete without it.</p>\n<table>\n<thead><tr><th>Issue</th><th>Ruling</th></tr></thead>\n<tbody>\n<tr><td>Making du'a at the completion of the Quran in general</td><td>Established from the practice of Anas (may Allah be pleased with him) and a group of the Tabi'un</td></tr>\n<tr><td>Gathering one's family at the completion and making du'a for them</td><td>Established from Anas with a sahih chain, as his own practice (mawquf)</td></tr>\n<tr><td>A du'a with a fixed wording from the Prophet ﷺ</td><td>Not established; the narrations on it are weak or fabricated</td></tr>\n<tr><td>The du'a printed at the back of the mushaf</td><td>Its attribution to Ibn Taymiyyah is not established; its meanings are good</td></tr>\n<tr><td>The completion du'a inside taraweeh prayer</td><td>A matter of scholarly disagreement (see the details below)</td></tr>\n</tbody>\n</table>\n<!--IMG:2-->\n\n<!--CTA:rafiq-->\n\n<h2>What is the ruling on the khatm du'a in taraweeh prayer?</h2>\n<p>Many mosques have the custom of the imam completing the Quran in taraweeh or night prayer and then making the completion du'a inside the prayer. There are two well-known positions:</p>\n<h3>The first view: it is prescribed in the prayer</h3>\n<p>This is the known position of the Hanbali school. Hanbali scholars transmitted several reports from Imam Ahmad, including those of Hanbal, al-Fadl ibn Ziyad and al-Harbi, that when the imam finishes the end of the Quran in taraweeh he makes the completion du'a before going into ruku' (bowing). Shaykh Ibn Baz (may Allah have mercy on him) chose this view: he held that it is better for the imam to make the completion du'a in the prayer, and said he did not know of any of the early generations (the Salaf) who objected to it, whether inside or outside the prayer. He cautioned that the imam should not make it long for the worshippers and should choose comprehensive du'as. See his fatwa <a href=\"https://binbaz.org.sa/fatwas/20341/%D8%AD%D9%83%D9%85-%D8%AF%D8%B9%D8%A7%D8%A1-%D8%AE%D8%AA%D9%85-%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9\">\"The ruling on the khatm du'a in prayer\"</a> (Arabic).</p>\n<h3>The second view: it has no basis inside the prayer</h3>\n<p>This is the view of the Malikis and some Hanafis, and among contemporary scholars Shaykh Bakr Abu Zayd chose it. In his treatise he concluded that nothing is reported from the Prophet ﷺ or the Companions indicating that du'a after the completion is prescribed inside the prayer, whether for an imam or someone praying alone, and that the chains of the reports from Imam Ahmad mentioned above are not known. Shaykh Ibn 'Uthaymin said that he did not know of any sunnah from the Prophet ﷺ regarding completing the Quran in the night prayers of Ramadan.</p>\n<h3>What should the person praying behind the imam do?</h3>\n<p>This is a matter of ijtihad (scholarly reasoning) in which disagreement is acceptable, so it should not become a cause of dispute or a reason to leave the congregation. If you pray behind an imam who makes the completion du'a, say \"Amin\" to his du'a and finish the prayer with him. If you are an imam, keep to a short, comprehensive du'a, and avoid making it long and burdensome or straining after rhyme and melodic delivery. You will find the rulings on taraweeh and its number of rak'ahs in our article <a href=\"/en/blog/taraweeh-rakaat/\">Taraweeh prayer: how many rak'ahs and how to pray it</a>. Ask the people of knowledge in your country about what suits your situation and your mosque.</p>\n\n<h2>Etiquette of making du'a when you complete the Quran</h2>\n<ol>\n<li><strong>Gather your family if you can:</strong> following the example of Anas (may Allah be pleased with him), so they witness the completion and say \"Amin\" to the du'a. You will find ideas for organising a family khatm in our article <a href=\"/en/blog/family-quran-khatma/\">Completing the Quran as a family in Ramadan</a>.</li>\n<li><strong>Begin by praising Allah, glorifying Him and sending blessings on the Prophet ﷺ</strong>, then ask for whatever you wish.</li>\n<li><strong>Choose comprehensive du'as:</strong> such as the du'as of the Quran and the authentic du'as of the Prophet ﷺ, which gather the most good and are furthest from error.</li>\n<li><strong>Make du'a with a present heart and certainty:</strong> the point is not to read a printed sheet but to ask Allah for what you need.</li>\n<li><strong>Do not hold to one wording as if it were sunnah:</strong> and do not attribute a du'a to the Prophet ﷺ or to a scholar without proof.</li>\n<li><strong>Pray for yourself, your parents and the Muslims:</strong> and give the Quran a share of your du'a, asking Allah to grant you understanding of it and the ability to act on it.</li>\n</ol>\n<!--IMG:3-->\n\n<h2>Authentic du'as to make when you complete the Quran</h2>\n<p>A selection from the Quran and authentic Sunnah that suits the completion; choose whichever you like:</p>\n<h3>From the Noble Quran</h3>\n<ul>\n<li><bdi dir=\"rtl\" lang=\"ar\">﴿رَبَّنَا تَقَبَّلْ مِنَّا ۖ إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ﴾</bdi> <em>Rabbana taqabbal minna, innaka antas-Sami'ul-'Alim.</em> \"Our Lord, accept [this] from us. Indeed, You are the Hearing, the Knowing.\" (Surah Al-Baqarah 2:127, translation: Sahih International). This is the du'a of Ibrahim and Isma'il (peace be upon them) after a great righteous deed, so it suits the moment you finish a khatm.</li>\n<li><bdi dir=\"rtl\" lang=\"ar\">﴿رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ﴾</bdi> <em>Rabbana atina fid-dunya hasanatan wa fil-akhirati hasanatan wa qina 'adhaban-nar.</em> \"Our Lord, give us in this world [that which is] good and in the Hereafter [that which is] good and protect us from the punishment of the Fire.\" (Surah Al-Baqarah 2:201, translation: Sahih International)</li>\n<li><bdi dir=\"rtl\" lang=\"ar\">﴿رَبَّنَا لَا تُؤَاخِذْنَا إِن نَّسِينَا أَوْ أَخْطَأْنَا﴾</bdi> <em>Rabbana la tu'akhidhna in nasina aw akhta'na.</em> \"Our Lord, do not impose blame upon us if we have forgotten or erred.\" (Surah Al-Baqarah 2:286, translation: Sahih International)</li>\n<li><bdi dir=\"rtl\" lang=\"ar\">﴿رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً ۚ إِنَّكَ أَنتَ الْوَهَّابُ﴾</bdi> <em>Rabbana la tuzigh qulubana ba'da idh hadaytana wa hab lana min ladunka rahmah, innaka antal-Wahhab.</em> \"Our Lord, let not our hearts deviate after You have guided us and grant us from Yourself mercy. Indeed, You are the Bestower.\" (Surah Al Imran 3:8, translation: Sahih International)</li>\n<li><bdi dir=\"rtl\" lang=\"ar\">﴿رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا﴾</bdi> <em>Rabbana hab lana min azwajina wa dhurriyyatina qurrata a'yunin waj'alna lil-muttaqina imama.</em> \"Our Lord, grant us from among our wives and offspring comfort to our eyes and make us a leader [i.e., example] for the righteous.\" (Surah Al-Furqan 25:74, translation: Sahih International). It suits a family khatm.</li>\n</ul>\n<h3>From the Sunnah of the Prophet ﷺ</h3>\n<ul>\n<li>«اللَّهُمَّ إِنِّي عَبْدُكَ، ابْنُ عَبْدِكَ، ابْنُ أَمَتِكَ، نَاصِيَتِي بِيَدِكَ، مَاضٍ فِيَّ حُكْمُكَ، عَدْلٌ فِيَّ قَضَاؤُكَ، أَسْأَلُكَ بِكُلِّ اسْمٍ هُوَ لَكَ سَمَّيْتَ بِهِ نَفْسَكَ، أَوْ أَنْزَلْتَهُ فِي كِتَابِكَ، أَوْ عَلَّمْتَهُ أَحَدًا مِنْ خَلْقِكَ، أَوِ اسْتَأْثَرْتَ بِهِ فِي عِلْمِ الْغَيْبِ عِنْدَكَ، أَنْ تَجْعَلَ الْقُرْآنَ رَبِيعَ قَلْبِي، وَنُورَ صَدْرِي، وَجِلَاءَ حُزْنِي، وَذَهَابَ هَمِّي» <em>Allahumma inni 'abduka, ibnu 'abdika, ibnu amatika, nasiyati biyadika, madin fiyya hukmuka, 'adlun fiyya qada'uka, as'aluka bikulli ismin huwa laka sammayta bihi nafsaka, aw anzaltahu fi kitabika, aw 'allamtahu ahadan min khalqika, aw ista'tharta bihi fi 'ilmil-ghaybi 'indaka, an taj'alal-Qur'ana rabi'a qalbi, wa nura sadri, wa jala'a huzni, wa dhahaba hammi.</em> Meaning: \"O Allah, I am Your servant, son of Your servant, son of Your maidservant. My forelock is in Your hand; Your judgement over me is carried out, and Your decree concerning me is just. I ask You by every name that is Yours, by which You have named Yourself, or revealed in Your Book, or taught to any of Your creation, or kept to Yourself in the knowledge of the unseen with You, to make the Quran the spring of my heart, the light of my chest, the remover of my sadness and the reliever of my worry.\" (Narrated by Ahmad 3712; graded sahih by al-Albani in <em>as-Silsilah as-Sahihah</em> 199). It is one of the most fitting du'as for a khatm, because it asks Allah to make the Quran the life of the heart.</li>\n<li>«اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتُّقَى، وَالْعَفَافَ وَالْغِنَى» <em>Allahumma inni as'alukal-huda wat-tuqa wal-'afafa wal-ghina.</em> \"O Allah, I ask You for guidance, piety, chastity and self-sufficiency.\" (Narrated by Muslim 2721)</li>\n<li>«اللَّهُمَّ أَصْلِحْ لِي دِينِيَ الَّذِي هُوَ عِصْمَةُ أَمْرِي، وَأَصْلِحْ لِي دُنْيَايَ الَّتِي فِيهَا مَعَاشِي، وَأَصْلِحْ لِي آخِرَتِي الَّتِي فِيهَا مَعَادِي، وَاجْعَلِ الْحَيَاةَ زِيَادَةً لِي فِي كُلِّ خَيْرٍ، وَاجْعَلِ الْمَوْتَ رَاحَةً لِي مِنْ كُلِّ شَرٍّ» <em>Allahumma aslih li diniyal-ladhi huwa 'ismatu amri, wa aslih li dunyayal-lati fiha ma'ashi, wa aslih li akhiratiyal-lati fiha ma'adi, waj'alil-hayata ziyadatan li fi kulli khayr, waj'alil-mawta rahatan li min kulli sharr.</em> Meaning: \"O Allah, set right for me my religion, which is the safeguard of my affairs; set right for me my worldly life, in which is my livelihood; set right for me my Hereafter, to which is my return; make life an increase for me in every good, and make death a relief for me from every evil.\" (Narrated by Muslim 2720)</li>\n<li>If your completion falls in the last ten nights, say often «اللهم إنك عفو تحب العفو فاعف عني» <em>Allahumma innaka 'afuwwun tuhibbul-'afwa fa'fu 'anni</em> (\"O Allah, You are Pardoning and love to pardon, so pardon me\"). It is one of the best-known du'as of Laylat al-Qadr.</li>\n</ul>\n<!--IMG:4-->\n<p>For more authentic du'as suited to the days of the month, see our article <a href=\"/en/blog/ramadan-duas/\">Ramadan du'as from the Quran and Sunnah</a>. The <strong>Rafiq Al-Taa</strong> app has a du'a section and Hisn al-Muslim (Fortress of the Muslim), along with the complete Madinah mushaf, which works offline and shows Tafsir al-Muyassar and as-Sa'di when you tap a verse. The app has an Arabic interface and is coming soon to Google Play, with no ads and no account needed.</p>\n\n<h2>Common mistakes about the khatm du'a</h2>\n<ul>\n<li><strong>Attributing a particular du'a to the Prophet ﷺ</strong> and circulating it in messages as \"the reported du'a\". This is not permissible without proof.</li>\n<li><strong>Believing that a khatm is not accepted or not complete without the completion du'a.</strong> The correct view is that completing the Quran is a full act of worship in itself, and making du'a after it is recommended in general.</li>\n<li><strong>Making the du'a so long in prayer that it becomes hard on people</strong>, or straining after rhyme and melodic delivery.</li>\n<li><strong>Arguing and condemning harshly over a matter of scholarly disagreement</strong>, or leaving the congregation because of it.</li>\n<li><strong>Being so occupied with the printed du'a that you neglect what your heart needs</strong>, and forget to ask Allah for what matters to you.</li>\n</ul>\n<p>If you have not yet decided how many pages to read each day to finish within the month, see our <a href=\"/en/blog/quran-khatma-ramadan-schedule/\">Ramadan Quran completion schedule</a>, and for all the rulings of the month, our <a href=\"/en/blog/ramadan-guide/\">complete Ramadan guide</a>.</p>\n\n<h2>Summary: the khatm du'a, between the authentic and the unauthentic</h2>\n<p>No specific du'a for completing the Quran is authentically reported from the Prophet ﷺ, and the narrations attributed to him on this are weak or fabricated. What is authentic is that Anas ibn Malik (may Allah be pleased with him) would gather his family at the completion and make du'a, so making du'a at the completion is recommended in general, using whatever authentic du'as are easy for you. The du'a printed at the back of the mushaf is not authentically attributed to Ibn Taymiyyah, even though its meanings are good. As for the completion du'a inside taraweeh prayer, there is a recognised disagreement between those who consider it prescribed, such as the Hanbalis and Shaykh Ibn Baz, and those who hold that it has no basis, such as the Malikis and Shaykh Bakr Abu Zayd. Ask the people of knowledge in your country about what suits your situation and your mosque.</p>\n\n<!--CTA:rafiq-->",
+ "faq": [
+  {
+   "q": "Is the dua after completing the Quran a bid'ah (innovation)?",
+   "a": "Making du'a at the completion of the Quran in general is not an innovation. It is authentically reported that Anas ibn Malik (may Allah be pleased with him) would gather his family when he completed the Quran and make du'a for them, and a group of the Tabi'un followed him. But committing to a particular wording and attributing it to the Prophet ﷺ is not sound, because no specific completion du'a is established from him."
+  },
+  {
+   "q": "Is the du'a printed at the back of the mushaf really from Ibn Taymiyyah?",
+   "a": "Its attribution to Ibn Taymiyyah is not established. Shaykh Ibn Baz said the attribution is questionable and he found no basis for it, and Shaykh Ibn 'Uthaymin said it has no basis from him. Its meanings are good on the whole, so there is no harm in using some of it, as long as you do not believe it is sunnah."
+  },
+  {
+   "q": "What should I say when I finish the Quran?",
+   "a": "Praise Allah, glorify Him and send blessings on the Prophet ﷺ, then ask for whatever you wish. It is good to choose du'as from the Quran, such as \"Our Lord, accept [this] from us. Indeed, You are the Hearing, the Knowing\", and the du'a \"to make the Quran the spring of my heart\" that is authentically reported in the Musnad of Ahmad. Gather your family if you can, as Anas did."
+  },
+  {
+   "q": "Should the imam make the khatm du'a in taraweeh prayer?",
+   "a": "Scholars differ. The known Hanbali position, chosen by Shaykh Ibn Baz, is that it is prescribed before ruku', without making it long. The Malikis and Shaykh Bakr Abu Zayd hold that it has no basis inside the prayer. The person praying behind the imam says \"Amin\" and should not leave the congregation because of it."
+  },
+  {
+   "q": "Is there a set time or place for the du'a after completing the Quran?",
+   "a": "No time or place is established by the Sunnah. A Muslim makes du'a after finishing the khatm at home or in the mosque, alone or with family. What matters is not to treat it as a required form, or to believe the khatm is incomplete without it."
+  }
+ ],
+ "internal_links": [
+  "ramadan-guide",
+  "taraweeh-rakaat",
+  "family-quran-khatma",
+  "ramadan-duas",
+  "quran-khatma-ramadan-schedule"
+ ],
+ "sources": [
+  {
+   "title": "Sunan ad-Darimi 3517: the report of Anas on completing the Quran",
+   "url": "https://hadithunlocked.com/darimi:3517"
+  },
+  {
+   "title": "IslamQA: Is there any du'a in the Sunnah for after one has completed the Quran?",
+   "url": "https://islamqa.info/en/answers/65581"
+  },
+  {
+   "title": "Shaykh Ibn Baz: is the khatm du'a attributed to Ibn Taymiyyah authentic? (Arabic)",
+   "url": "https://binbaz.org.sa/fatwas/2432/%D9%87%D9%84-%D9%8A%D8%B5%D8%AF-%D8%AF%D8%B9%D8%A7%D8%A1-%D8%AE%D8%AA%D9%85-%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D9%86%D8%B3%D9%88%D8%A8-%D9%84%D8%A7%D8%A8%D9%86-%D8%AA%D9%8A%D9%85%D9%8A%D8%A9"
+  },
+  {
+   "title": "Shaykh Ibn Baz: the ruling on the khatm du'a in prayer (Arabic)",
+   "url": "https://binbaz.org.sa/fatwas/20341/%D8%AD%D9%83%D9%85-%D8%AF%D8%B9%D8%A7%D8%A1-%D8%AE%D8%AA%D9%85-%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9"
+  },
+  {
+   "title": "Encyclopedia of Fiqh (Dorar): the khatm du'a in prayer (Arabic)",
+   "url": "https://dorar.net/feqhia/1257"
+  },
+  {
+   "title": "Jami' at-Tirmidhi 2917: whoever recites the Quran, let him ask Allah by it - Sunnah.com",
+   "url": "https://sunnah.com/tirmidhi:2917"
+  }
+ ]
+}

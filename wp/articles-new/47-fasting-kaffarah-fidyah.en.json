@@ -1,0 +1,195 @@
+{
+ "number": 47,
+ "slug": "fasting-kaffarah-fidyah",
+ "category": "Fasting",
+ "title": "Kaffarah and Fidyah in Fasting: The Difference, the Amounts and Who Owes Them",
+ "meta_title": "Kaffarah and Fidyah for Fasting: Amounts & Rules | Farhoon",
+ "meta_description": "Kaffarah and fidyah for fasting: the expiation for intercourse in Ramadan and its order, fidyah for the elderly and sick, amounts in grams, paying in cash.",
+ "focus_keyword": "kaffarah and fidyah",
+ "keywords": [
+  {
+   "keyword": "kaffarah and fidyah",
+   "type": "primary",
+   "est_monthly_searches": "500–2,000, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium; most results cover each one separately, without a comparison table and amounts in grams (estimated)"
+  },
+  {
+   "keyword": "kaffarah for breaking fast",
+   "type": "secondary",
+   "est_monthly_searches": "2,000–6,000, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium to hard (estimated)"
+  },
+  {
+   "keyword": "fidya for fasting",
+   "type": "secondary",
+   "est_monthly_searches": "3,000–10,000, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium to hard; charities publish yearly amounts (estimated)"
+  },
+  {
+   "keyword": "difference between kaffarah and fidyah",
+   "type": "question",
+   "est_monthly_searches": "300–1,000 (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy to medium (estimated)"
+  },
+  {
+   "keyword": "how much is fidya per day in kg",
+   "type": "long-tail",
+   "est_monthly_searches": "300–1,000, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy to medium (estimated)"
+  },
+  {
+   "keyword": "can fidya be paid in cash",
+   "type": "question",
+   "est_monthly_searches": "300–1,000, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium (estimated)"
+  },
+  {
+   "keyword": "fidya for elderly in ramadan",
+   "type": "long-tail",
+   "est_monthly_searches": "200–800 (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy (estimated)"
+  },
+  {
+   "keyword": "feeding sixty poor people",
+   "type": "LSI",
+   "est_monthly_searches": "200–800 (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium (estimated)"
+  }
+ ],
+ "keyword_variations": [
+  "kaffarah and fidyah",
+  "fidya and kaffara",
+  "kaffarah fasting",
+  "kaffara ramadan",
+  "kaffarah for breaking fast intentionally",
+  "kaffarah for intercourse in ramadan",
+  "fidya ramadan",
+  "fidyah fasting",
+  "fidya amount",
+  "fidya per day",
+  "fidya for sick person",
+  "fidya for chronic illness",
+  "fidya for delaying qada",
+  "feeding 60 poor people",
+  "fasting 60 days kaffarah",
+  "two consecutive months fasting",
+  "الكفارة والفدية في الصيام"
+ ],
+ "featured_snippet": {
+  "target_query": "difference between kaffarah and fidyah in fasting",
+  "type": "table",
+  "html": "<table><thead><tr><th></th><th>Kaffarah (expiation)</th><th>Fidyah (compensation)</th></tr></thead><tbody><tr><td>Cause</td><td>Deliberate intercourse during a day of Ramadan</td><td>Permanent inability to fast, or delaying make-up fasts without excuse (majority view)</td></tr><tr><td>Amount</td><td>Freeing a slave, then fasting two consecutive months, then feeding sixty poor people</td><td>Feeding one poor person for each day</td></tr><tr><td>Make-up fast too?</td><td>Yes, the day is also made up</td><td>The one unable to fast does not make up; the one who delayed makes up and pays fidyah</td></tr></tbody></table>"
+ },
+ "excerpt": "The difference between kaffarah and fidyah in fasting: the expiation for intercourse, its order and who owes it; fidyah for the elderly, the sick and delayed make-up fasts; amounts in grams and the ruling on paying in cash.",
+ "reading_minutes": 10,
+ "featured_image": {
+  "headline": "Kaffarah and Fidyah in Fasting",
+  "alt": "Kaffarah and fidyah in fasting: the difference between them, the amounts and who owes them"
+ },
+ "cta_text": "Review the rulings of fasting and expiations briefly in the simplified fiqh section of Rafiq Al-Taa, our free ad-free app (Arabic interface), with a Hijri calendar. Coming soon to Google Play.",
+ "images": [
+  {
+   "file": "fasting-kaffarah-fidyah-cover-en.webp",
+   "alt": "Cover image for the article on kaffarah and fidyah in fasting on a Farhoon background",
+   "caption": "",
+   "type": "cover",
+   "spec": "Title: Kaffarah and fidyah in fasting | The difference, the amounts and who owes them"
+  },
+  {
+   "file": "ramadan-kaffarah-order-steps-en.webp",
+   "alt": "The order of the kaffarah for intercourse during a day of Ramadan, step by step",
+   "caption": "Narrated by al-Bukhari 1936 and Muslim 1111",
+   "type": "steps",
+   "spec": "Title: Order of the kaffarah for intercourse in Ramadan | Free a slave | If unable: fast two consecutive months | If unable: feed sixty poor people | Along with making up the day and repentance"
+  },
+  {
+   "file": "fasting-fidyah-who-table-en.webp",
+   "alt": "Table of who owes fidyah for fasting and who owes a make-up fast",
+   "caption": "According to the majority of scholars",
+   "type": "table",
+   "spec": "Title: Who owes fidyah? | Elderly person unable to fast → fidyah, no make-up | Chronic illness → fidyah, no make-up | Delaying make-up without excuse → make-up + fidyah (majority) | Pregnant and breastfeeding women → make-up (fidyah is disputed) | Temporary illness and travellers → make-up only"
+  },
+  {
+   "file": "fidyah-kaffarah-amounts-grams-en.webp",
+   "alt": "Amount of fidyah and kaffarah feeding in grams according to the schools of law",
+   "caption": "Amounts are approximate",
+   "type": "table",
+   "spec": "Title: How much do I give? | One mudd (Malikis and Shafi'is) → 600–750 g per day, 36–45 kg for the kaffarah | Half a sa' (Hanbalis and Ibn Baz) → 1.5 kg per day, 90 kg for the kaffarah | Hanafis → half a sa' of wheat or a sa' of dates, or the value | From the staple food of the country"
+  }
+ ],
+ "content_html": "<p>The difference between <strong>kaffarah and fidyah</strong> in fasting is this: kaffarah is a heavy expiation for someone who has intercourse during a day of Ramadan, namely freeing a slave, then fasting two consecutive months, then feeding sixty poor people. Fidyah is feeding one poor person for each day, owed by someone permanently unable to fast and, according to the majority of scholars, by someone who delayed their make-up fasts without an excuse. In this article we give the amount of each in grams, who owes it, and the ruling on paying it in cash.</p>\n\n<h2>What is the difference between kaffarah and fidyah in fasting?</h2>\n<div class=\"f-snippet\"><table><thead><tr><th></th><th>Kaffarah (expiation)</th><th>Fidyah (compensation)</th></tr></thead><tbody><tr><td>Cause</td><td>Deliberate intercourse during a day of Ramadan</td><td>Permanent inability to fast, or delaying make-up fasts without excuse (majority view)</td></tr><tr><td>Amount</td><td>Freeing a slave, then fasting two consecutive months, then feeding sixty poor people</td><td>Feeding one poor person for each day</td></tr><tr><td>Make-up fast too?</td><td>Yes, the day is also made up</td><td>The one unable to fast does not make up; the one who delayed makes up and pays fidyah</td></tr></tbody></table></div>\n<p>Kaffarah is caused by a sin, and it does not replace the make-up fast (qada) or repentance. Fidyah, on the other hand, is basically a substitute for fasting for someone who cannot fast; it is not a punishment, except for the fidyah for delaying make-up fasts, which compensates for negligence. To know which things that break the fast require only a make-up day and which require kaffarah, see our article on <a href=\"/en/blog/fasting-invalidators/\">what breaks the fast</a>, and for all the rulings of the month see our <a href=\"/en/blog/ramadan-guide/\">complete Ramadan guide</a>.</p>\n\n<h2>What is the kaffarah for intercourse during a day of Ramadan?</h2>\n<p>The basis is the hadith of Abu Hurayrah (may Allah be pleased with him), who said:</p>\n<blockquote>\"While we were sitting with the Prophet ﷺ, a man came to him and said: 'O Messenger of Allah, I am ruined.' He asked: 'What is the matter with you?' He said: 'I had intercourse with my wife while I was fasting.' The Messenger of Allah ﷺ said: 'Can you find a slave to free?' He said: 'No.' He said: 'Can you fast two consecutive months?' He said: 'No.' He said: 'Can you find food for sixty poor people?' He said: 'No'…\" (Sahih al-Bukhari 1936; Sahih Muslim 1111)</blockquote>\n<p>The rest of the hadith tells that a large basket ('araq) of dates was brought to the Prophet ﷺ, and he told the man to give it in charity. The man said: \"To someone poorer than me? There is no household between its two lava plains (Madinah) poorer than mine.\" The Prophet ﷺ laughed and then said: \"Feed it to your family.\" This order is the same as the order of the expiation for zihar in the words of Allah:</p>\n<blockquote><bdi dir=\"rtl\" lang=\"ar\">﴿فَمَن لَّمْ يَجِدْ فَصِيَامُ شَهْرَيْنِ مُتَتَابِعَيْنِ مِن قَبْلِ أَن يَتَمَاسَّا ۖ فَمَن لَّمْ يَسْتَطِعْ فَإِطْعَامُ سِتِّينَ مِسْكِينًا﴾</bdi> \"And he who does not find [a slave] - then a fast for two months consecutively before they touch one another; and he who is unable - then the feeding of sixty poor persons.\" (Surah Al-Mujadilah 58:4, translation: Sahih International)</blockquote>\n\n<h3>Must the order of the kaffarah be followed?</h3>\n<ol>\n<li><strong>Freeing a believing slave:</strong> in reality this is not available today, so one moves to the next step.</li>\n<li><strong>Fasting two consecutive months:</strong> sixty days, or two lunar months, without a break except for a valid Islamic excuse such as menstruation or illness, which does not break the sequence.</li>\n<li><strong>Feeding sixty poor people:</strong> for someone genuinely unable to fast, because of old age, illness or severe hardship.</li>\n</ol>\n<p>The majority of scholars (the Hanafis, Shafi'is and Hanbalis) hold that the order is obligatory, so one may not move to feeding while able to fast, because the Prophet ﷺ asked the man about each option before the next. The Malikis hold that it is a free choice, and in their view feeding is better. See also the IslamQA fatwa on <a href=\"https://islamqa.info/en/answers/106532\">whether the expiation is required from the woman too</a>.</p>\n<!--IMG:2-->\n\n<h3>Who owes the kaffarah for intercourse?</h3>\n<ul>\n<li><strong>The man who did it deliberately:</strong> owes the kaffarah along with the make-up day and repentance, by agreement of the four schools.</li>\n<li><strong>The woman who consented:</strong> also owes the kaffarah according to the Hanafis, the Malikis and the relied-upon Hanbali position, and this was the view of Shaykh Ibn Baz and Shaykh Ibn 'Uthaymin. The Shafi'is, and one narration from Ahmad, hold that the kaffarah is on the man alone, because the Prophet ﷺ did not order the woman to do anything.</li>\n<li><strong>A woman who was forced, someone who forgot, and someone who did not know it was forbidden:</strong> owe no kaffarah according to the majority.</li>\n<li><strong>Someone who had intercourse on a day of make-up, voluntary or vowed fasting:</strong> owes no kaffarah, because it is specific to the days of Ramadan itself, but they must make the day up.</li>\n<li><strong>A traveller or a sick person who is not fasting because of the concession:</strong> owes no kaffarah for intercourse, because they are not fasting in the first place.</li>\n</ul>\n<h3>Intercourse on more than one day</h3>\n<p>The majority of scholars hold that each day requires its own kaffarah, because each day is a separate act of worship. The Hanafis hold that they merge, so one kaffarah is enough as long as no kaffarah was performed in between.</p>\n<h3>If someone is unable to do any of the options</h3>\n<p>Scholars differ. The well-known Hanbali view is that it lapses, based on the story of the man whom the Prophet ﷺ allowed to feed the dates to his family. The Shafi'is hold that it remains a debt to be paid whenever the person is able. The more cautious course is to pay it once you are able.</p>\n<h3>Does someone who deliberately ate or drank owe kaffarah?</h3>\n<p>Not according to the Shafi'is and Hanbalis: such a person must repent and make up the day only, because the text came about intercourse. The Hanafis and Malikis required the same kaffarah from anyone who deliberately breaks the fast by eating or drinking during a day of Ramadan, because they have violated the sanctity of the month.</p>\n\n<!--CTA:rafiq-->\n\n<h2>What is fidyah for fasting, and who owes it?</h2>\n<p>Fidyah is feeding one poor person for each day. Its basis is the saying of Allah:</p>\n<blockquote><bdi dir=\"rtl\" lang=\"ar\">﴿وَعَلَى الَّذِينَ يُطِيقُونَهُ فِدْيَةٌ طَعَامُ مِسْكِينٍ ۖ فَمَن تَطَوَّعَ خَيْرًا فَهُوَ خَيْرٌ لَّهُ﴾</bdi> \"And upon those who are able [to fast, but with hardship] - a ransom [as substitute] of feeding a poor person [each day]. And whoever volunteers good [i.e., excess] - it is better for him.\" (Surah Al-Baqarah 2:184, translation: Sahih International)</blockquote>\n<p>Ibn 'Abbas (may Allah be pleased with them both) said that this verse is not abrogated: it refers to the old man and the old woman who are unable to fast, so they feed one poor person in place of each day (Sahih al-Bukhari 4505). Al-Bukhari also mentioned, without a full chain, that Anas ibn Malik (may Allah be pleased with him), after he grew old, fed one poor person for each day for a year or two, giving bread and meat, and did not fast.</p>\n<h3>Who owes fidyah</h3>\n<table>\n<thead><tr><th>Situation</th><th>What is required</th></tr></thead>\n<tbody>\n<tr><td>An elderly person unable to fast</td><td>Fidyah for each day, no make-up</td></tr>\n<tr><td>Someone with a chronic illness with no hope of recovery</td><td>Fidyah for each day, no make-up (based on a trustworthy doctor's report)</td></tr>\n<tr><td>Someone who delayed make-up fasts without excuse until the next Ramadan began</td><td>Make-up plus fidyah for each day according to the majority; make-up alone according to the Hanafis</td></tr>\n<tr><td>Pregnant and breastfeeding women who did not fast out of fear for the child</td><td>Make-up; the Shafi'is and Hanbalis add fidyah, and this is disputed</td></tr>\n<tr><td>A sick person expected to recover, and a traveller</td><td>Make-up only; fidyah does not count for them</td></tr>\n</tbody>\n</table>\n<p>The fidyah for delaying make-up fasts and the final deadline for them are explained in detail, with a table of the remaining days, in our article on <a href=\"/en/blog/making-up-ramadan-fasts/\">making up missed Ramadan fasts</a>, and the rulings for pregnant and breastfeeding women are in our article on <a href=\"/en/blog/pregnant-breastfeeding-fasting/\">fasting while pregnant or breastfeeding</a>.</p>\n<!--IMG:3-->\n\n<h2>How much are fidyah and kaffarah in grams?</h2>\n<p>Jurists differ about the amount of food for one poor person. The weights below are approximate, because the sa' is a measure of volume, not of weight, and its weight varies with the type of food:</p>\n<table>\n<thead><tr><th>View</th><th>Food for one poor person</th><th>Fidyah for 30 days</th><th>Kaffarah feeding (60 poor people)</th></tr></thead>\n<tbody>\n<tr><td>Malikis and Shafi'is: one mudd (a quarter of a sa')</td><td>About 600 to 750 grams</td><td>About 18 to 22 kilograms</td><td>About 36 to 45 kilograms</td></tr>\n<tr><td>Hanbalis: a mudd of wheat or half a sa' of other foods; Ibn Baz gave fatwa with half a sa'</td><td>Half a sa', about 1.5 kilograms</td><td>About 45 kilograms</td><td>About 90 kilograms</td></tr>\n<tr><td>Hanafis: half a sa' of wheat or a sa' of dates or barley, or its value</td><td>Half a sa' of wheat or a sa' of dates</td><td>Depends on the type of food</td><td>Depends on the type of food</td></tr>\n</tbody>\n</table>\n<p>The food should be from the staple food of the country, such as rice, wheat and dates. One way that many scholars allow is to cook a meal and invite as many poor people as the number of days and feed them until they are full, as Anas (may Allah be pleased with him) did. See the IslamQA fatwa on <a href=\"https://islamqa.info/ar/answers/49944\">the amount of fidyah for fasting</a> (Arabic).</p>\n<h3>How to pay fidyah</h3>\n<ul>\n<li>You may pay it day by day, or gather it all at the end of the month.</li>\n<li>Many scholars allow the fidyah for many days to be given to a single poor person. For kaffarah feeding, however, the majority hold that it must be sixty different poor people, while the Hanafis allowed feeding one poor person for sixty days.</li>\n<li>Paying the fidyah for Ramadan before the month begins is not valid, while the Hanafis allowed paying the fidyah for the whole month at its start.</li>\n</ul>\n<!--IMG:4-->\n\n<h2>Can fidyah and kaffarah be paid in cash?</h2>\n<ul>\n<li><strong>The majority (Malikis, Shafi'is and Hanbalis):</strong> the value in money does not count, and food must be given, because the text mentions feeding. This is the view preferred by <a href=\"https://islamqa.info/ar/answers/567541\">IslamQA</a> (Arabic), which allows giving money to a trustworthy organisation that buys the food and distributes it to the poor.</li>\n<li><strong>The Hanafis:</strong> paying the value in cash is allowed. Egypt's Dar al-Ifta follows this view for fidyah and kaffarah, as in its fatwa on <a href=\"https://www.dar-alifta.org/ar/fatwa/details/16821\">the amount of the expiation for intercourse in Ramadan and paying it in cash</a> (Arabic), and it announces a minimum value for fidyah in Egypt every year.</li>\n</ul>\n<p>So someone who lives in a country where fatwas follow the Hanafi view and pays the value has fulfilled it according to them, and whoever wants to stay clear of the disagreement gives the food itself or appoints a trustworthy charity to buy it. Do not calculate the value of the fidyah yourself without referring to the competent authority in your country, because prices change.</p>\n\n<h2>Practical steps for someone who owes kaffarah or fidyah</h2>\n<ol>\n<li><strong>Identify the cause:</strong> intercourse during a day of Ramadan, permanent inability, or delayed make-up fasts.</li>\n<li><strong>Count the number:</strong> one kaffarah for each day of intercourse, and one fidyah for each day not fasted or whose make-up was delayed.</li>\n<li><strong>Keep the order of the kaffarah:</strong> do not move to feeding unless you are genuinely unable to fast the two months.</li>\n<li><strong>Choose the food and the amount:</strong> from the staple food of your country, according to the table above.</li>\n<li><strong>Get the food to the poor:</strong> yourself or through a trustworthy organisation.</li>\n<li><strong>Do not forget the make-up day and repentance:</strong> the kaffarah does not cancel the make-up of the day of intercourse.</li>\n</ol>\n<p><strong>Rafiq Al-Taa</strong>, our free ad-free Islamic app by Farhoon with an Arabic interface, has a section on simplified fiqh and fatwas where you can review the rulings of fasting briefly, a Hijri calendar that helps you keep track of your kaffarah fasting days and make-up days, and a Ramadan timetable. It is coming soon to Google Play, with no ads and no account needed.</p>\n\n<h2>Summary of kaffarah and fidyah in fasting</h2>\n<p>The heavy kaffarah is owed by someone who deliberately has intercourse during a day of Ramadan, and according to the majority it follows a fixed order: freeing a slave, then fasting two consecutive months, then feeding sixty poor people, along with making up the day and repenting. Fidyah is feeding one poor person for each day, owed by the elderly, by someone with a chronic illness, and, according to the majority, by someone who delayed make-up fasts without an excuse. Its amount is a mudd or half a sa' of the staple food of the country, and paying its value counts according to the Hanafis but not the majority. What we have presented is a summary of the well-known positions, so ask the people of knowledge in your country about your situation, and consult your doctor if your excuse is illness, to know whether recovery is expected.</p>\n\n<!--CTA:rafiq-->",
+ "faq": [
+  {
+   "q": "What is the kaffarah for having intercourse with one's wife during a day of Ramadan?",
+   "a": "He must repent and make up that day, and also pay a heavy kaffarah in a fixed order according to the majority: freeing a slave; if he cannot find one, fasting two consecutive months; if he cannot, feeding sixty poor people, as in the hadith of Abu Hurayrah in al-Bukhari and Muslim. Most scholars hold that a wife who consented owes the same."
+  },
+  {
+   "q": "How much is the fidyah for one day of fasting?",
+   "a": "Feeding one poor person from the staple food of the country: one mudd according to the Malikis and Shafi'is, about 600 to 750 grams, and half a sa' according to the Hanbalis for foods other than wheat, about one and a half kilograms, which is what Ibn Baz gave fatwa with. You may also cook a meal that fills the poor person."
+  },
+  {
+   "q": "Can fidyah be paid in cash?",
+   "a": "The value does not count according to the majority of scholars among the Malikis, Shafi'is and Hanbalis; food must be given, and you may appoint a trustworthy organisation to buy it. The Hanafis allow paying the value in cash, and Egypt's Dar al-Ifta gives fatwa with this view and announces a minimum value every year."
+  },
+  {
+   "q": "Can someone go straight to feeding for the kaffarah of intercourse?",
+   "a": "Not according to the majority of scholars, because the kaffarah follows a fixed order, and one only moves to feeding sixty poor people when genuinely unable to fast two consecutive months because of illness, old age or severe hardship. The Malikis hold that it is a free choice and that feeding is better."
+  },
+  {
+   "q": "Is fidyah due on someone who delayed making up Ramadan?",
+   "a": "If they delayed it without excuse until the next Ramadan began, then according to the majority they must make up the days and feed one poor person for each day, while according to the Hanafis only the make-up is due. If the delay was due to a continuing excuse such as illness, no fidyah is due, and they make up the days once the excuse ends."
+  },
+  {
+   "q": "Does someone who deliberately broke the fast by eating in Ramadan owe kaffarah?",
+   "a": "According to the Shafi'is and Hanbalis, they must repent and make up the day only, because the kaffarah was reported for intercourse. The Hanafis and Malikis require the same kaffarah because they violated the sanctity of the month. Deliberately breaking the fast without excuse is a major sin according to all views."
+  }
+ ],
+ "internal_links": [
+  "ramadan-guide",
+  "fasting-invalidators",
+  "making-up-ramadan-fasts",
+  "pregnant-breastfeeding-fasting"
+ ],
+ "sources": [
+  {
+   "title": "The Quran: Surah Al-Baqarah 2:184 - Quran.com",
+   "url": "https://quran.com/2/184"
+  },
+  {
+   "title": "The Quran: Surah Al-Mujadilah 58:4 - Quran.com",
+   "url": "https://quran.com/58/4"
+  },
+  {
+   "title": "Sahih al-Bukhari 1936: the expiation for intercourse in Ramadan - Sunnah.com",
+   "url": "https://sunnah.com/bukhari:1936"
+  },
+  {
+   "title": "Sahih al-Bukhari 4505: the fidyah of the old man - Sunnah.com",
+   "url": "https://sunnah.com/bukhari:4505"
+  },
+  {
+   "title": "IslamQA: the amount of fidyah for fasting (Arabic)",
+   "url": "https://islamqa.info/ar/answers/49944"
+  },
+  {
+   "title": "IslamQA: paying fidyah in cash (Arabic)",
+   "url": "https://islamqa.info/ar/answers/567541"
+  },
+  {
+   "title": "Dar al-Ifta al-Misriyyah: the amount of the expiation for intercourse in Ramadan and paying it in cash (Arabic)",
+   "url": "https://www.dar-alifta.org/ar/fatwa/details/16821"
+  },
+  {
+   "title": "IslamQA: Is expiation for intercourse in Ramadan required from the woman too?",
+   "url": "https://islamqa.info/en/answers/106532"
+  }
+ ]
+}

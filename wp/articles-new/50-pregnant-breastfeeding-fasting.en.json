@@ -1,0 +1,179 @@
+{
+ "number": 50,
+ "slug": "pregnant-breastfeeding-fasting",
+ "category": "Fasting",
+ "title": "Fasting While Pregnant or Breastfeeding: Make-Up or Fidyah? The Views of the Four Schools",
+ "meta_title": "Pregnant or Breastfeeding Fasting: Qada or Fidya? | Farhoon",
+ "meta_description": "Fasting while pregnant or breastfeeding: when you may break the fast, the four schools on qada and fidya, Ibn Abbas's report and questions for your doctor.",
+ "focus_keyword": "fasting while pregnant or breastfeeding",
+ "keywords": [
+  {
+   "keyword": "fasting while pregnant or breastfeeding",
+   "type": "primary",
+   "est_monthly_searches": "1,000–4,000, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium; many fatwas give one view, few attribute all four views to their schools accurately (estimated)"
+  },
+  {
+   "keyword": "breastfeeding fasting qada or fidya",
+   "type": "question",
+   "est_monthly_searches": "500–2,000, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy to medium (estimated)"
+  },
+  {
+   "keyword": "fidya for pregnant woman",
+   "type": "secondary",
+   "est_monthly_searches": "500–2,000 (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy to medium (estimated)"
+  },
+  {
+   "keyword": "making up fasts after pregnancy",
+   "type": "secondary",
+   "est_monthly_searches": "500–2,000 (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium (estimated)"
+  },
+  {
+   "keyword": "can a pregnant woman break her fast in ramadan",
+   "type": "question",
+   "est_monthly_searches": "1,000–4,000, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium; competes with medical sites (estimated)"
+  },
+  {
+   "keyword": "ibn abbas pregnant breastfeeding fidya",
+   "type": "long-tail",
+   "est_monthly_searches": "50–200 (estimated)",
+   "intent": "informational",
+   "kgr_note": "Very easy (estimated)"
+  },
+  {
+   "keyword": "missed two ramadans due to pregnancy and breastfeeding",
+   "type": "LSI",
+   "est_monthly_searches": "100–500 (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy (estimated)"
+  }
+ ],
+ "keyword_variations": [
+  "fasting while pregnant or breastfeeding",
+  "fasting while pregnant",
+  "fasting while breastfeeding",
+  "pregnant fasting ramadan",
+  "breastfeeding fasting ramadan",
+  "nursing mother fasting ramadan",
+  "pregnant woman ramadan qada or fidya",
+  "fidya for breastfeeding mother",
+  "does a breastfeeding mother have to make up fasts",
+  "can i fast while pregnant",
+  "kaffarah for pregnant woman not fasting",
+  "صيام الحامل والمرضع"
+ ],
+ "featured_snippet": {
+  "target_query": "what do pregnant and breastfeeding women owe if they break the fast",
+  "type": "table",
+  "html": "<table>\n<thead><tr><th>View</th><th>Held by</th><th>What she owes</th></tr></thead>\n<tbody>\n<tr><td>First</td><td>The Hanafis; chosen by Ibn Baz and Ibn 'Uthaymin</td><td>Make-up only, in all cases</td></tr>\n<tr><td>Second</td><td>The Shafi'is and Hanbalis</td><td>Fear for herself: make-up; fear for the child alone: make-up and fidyah</td></tr>\n<tr><td>Third</td><td>The Malikis</td><td>Pregnant woman: make-up; breastfeeding woman fearing for her child: make-up and fidyah</td></tr>\n<tr><td>Fourth</td><td>Reported from Ibn 'Abbas and Ibn 'Umar, and held by Ishaq</td><td>Fidyah without make-up</td></tr>\n</tbody>\n</table>"
+ },
+ "excerpt": "When pregnant and breastfeeding women may break the fast, the four views on make-up and fidyah and who held each, with the text and source of the report from Ibn 'Abbas and questions to ask your doctor.",
+ "reading_minutes": 11,
+ "featured_image": {
+  "headline": "Fasting While Pregnant or Breastfeeding",
+  "alt": "Fasting while pregnant or breastfeeding: make-up or fidyah in the four schools of law"
+ },
+ "cta_text": "Review the rulings of fasting in the simplified fiqh section of Rafiq Al-Taa, our free ad-free app (Arabic interface), with a Hijri calendar to plan your make-up days. Coming soon to Google Play.",
+ "images": [
+  {
+   "file": "pregnant-breastfeeding-fasting-cover-en.webp",
+   "alt": "Cover image for the article on fasting while pregnant or breastfeeding on a Farhoon background",
+   "caption": "",
+   "type": "cover",
+   "spec": "Title: Fasting while pregnant or breastfeeding | Make-up or fidyah? The views of the four schools"
+  },
+  {
+   "file": "pregnant-nursing-four-views-table-en.webp",
+   "alt": "Table of the four views on make-up fasts and fidyah for pregnant and breastfeeding women",
+   "caption": "When the fear is for the child alone",
+   "type": "table",
+   "spec": "Title: The four views | Hanafis: make-up only | Shafi'is and Hanbalis: make-up + fidyah | Malikis: pregnant woman make-up, breastfeeding woman make-up + fidyah | Ibn 'Abbas, Ibn 'Umar and Ishaq: fidyah without make-up | Fear for herself → make-up only"
+  },
+  {
+   "file": "pregnant-nursing-case-by-case-table-en.webp",
+   "alt": "Table of what pregnant and breastfeeding women owe by situation and school of law",
+   "caption": "",
+   "type": "table",
+   "spec": "Title: What do you owe? | Pregnant, fearing for herself → make-up according to all | Pregnant, fearing for the baby → Hanafis and Malikis: make-up; Shafi'is and Hanbalis: make-up + fidyah | Breastfeeding, fearing for the baby → Hanafis: make-up; the others: make-up + fidyah | No fear → fasting is obligatory"
+  },
+  {
+   "file": "pregnant-nursing-doctor-questions-en.webp",
+   "alt": "Questions for pregnant and breastfeeding women to ask the doctor before Ramadan",
+   "caption": "",
+   "type": "steps",
+   "spec": "Title: Five questions for your doctor before Ramadan | Will fasting harm my health or the baby? | Do I have gestational diabetes, high blood pressure or anaemia? | How much should I drink from maghrib to fajr? | Which danger signs mean I must break the fast? | Will my milk be enough for the baby if I fast?"
+  }
+ ],
+ "content_html": "<p>Pregnant and breastfeeding women may break the fast in Ramadan if they fear for themselves or for the unborn or nursing baby. What they owe afterwards, however, is one of the best-known questions of scholarly disagreement: a make-up fast (qada), fidyah (feeding a poor person for each day), or both? In this article we set out the rulings on <strong>fasting while pregnant or breastfeeding</strong> and the four scholarly views accurately, the report from Ibn 'Abbas and its source, with practical health advice.</p>\n\n<h2>What do pregnant and breastfeeding women owe if they break the fast in Ramadan?</h2>\n<div class=\"f-snippet\"><table>\n<thead><tr><th>View</th><th>Held by</th><th>What she owes</th></tr></thead>\n<tbody>\n<tr><td>First</td><td>The Hanafis; chosen by Ibn Baz and Ibn 'Uthaymin</td><td>Make-up only, in all cases</td></tr>\n<tr><td>Second</td><td>The Shafi'is and Hanbalis</td><td>Fear for herself: make-up; fear for the child alone: make-up and fidyah</td></tr>\n<tr><td>Third</td><td>The Malikis</td><td>Pregnant woman: make-up; breastfeeding woman fearing for her child: make-up and fidyah</td></tr>\n<tr><td>Fourth</td><td>Reported from Ibn 'Abbas and Ibn 'Umar, and held by Ishaq</td><td>Fidyah without make-up</td></tr>\n</tbody>\n</table></div>\n<p>If a pregnant or breastfeeding woman fears only for herself, or for herself and her child together, more than one scholar has reported agreement that she owes only the make-up fast, like a sick person. The major disagreement arises when the fear is for the child alone.</p>\n\n<h2>May pregnant and breastfeeding women break the fast in Ramadan?</h2>\n<p>Yes, they may break the fast on condition that there is fear of harm or hardship. The evidence is the saying of the Prophet ﷺ:</p>\n<blockquote>\"Allah has relieved the traveller of half the prayer, and has relieved the pregnant and breastfeeding woman of fasting.\" (Sunan Abi Dawud 2408 with similar wording, from the hadith of Anas ibn Malik al-Ka'bi, may Allah be pleased with him; graded hasan by Ibn Hajar and Shu'ayb al-Arna'ut)</blockquote>\n<p>The hadith is general, but scholars restricted it to cases of fear or hardship, because the concession was given to remove harm. So a pregnant or breastfeeding woman whom fasting does not harm, and whose child is not harmed by it, must fast. Ibn 'Aqil the Hanbali said: if she does not fear, breaking the fast is not permitted. See the fatwa <a href=\"https://islamqa.info/ar/answers/66438\">a pregnant or breastfeeding woman may only break the fast if she fears for herself or her child</a> (Arabic).</p>\n<p>Examples of fear that counts:</p>\n<ul>\n<li>Her doctor warns her against fasting because of weakness, anaemia, gestational diabetes or the like.</li>\n<li>Fasting causes her severe exhaustion, dizziness or clear dehydration.</li>\n<li>A breastfeeding mother's milk decreases with fasting to a degree that harms the baby, and nothing else can take its place.</li>\n<li>She knows this from previous experience in an earlier pregnancy or period of breastfeeding.</li>\n</ul>\n<p>The basis of the concession here is the ease about which Allah says: <bdi dir=\"rtl\" lang=\"ar\">﴿يُرِيدُ اللَّهُ بِكُمُ الْيُسْرَ وَلَا يُرِيدُ بِكُمُ الْعُسْرَ﴾</bdi> \"Allah intends for you ease and does not intend for you hardship.\" (Surah Al-Baqarah 2:185, translation: Sahih International)</p>\n\n<h2>The four views on make-up and fidyah in detail</h2>\n<h3>The first view: make-up only, in all cases</h3>\n<p>This is the Hanafi school: Abu Hanifah and his companions Abu Yusuf, Muhammad ibn al-Hasan and Zufar. In their view pregnant and breastfeeding women are like the sick: they break the fast and make up the days, with no fidyah, whether the fear is for themselves or for the child. Among contemporary scholars this was chosen by Shaykh Ibn Baz, the Permanent Committee and Shaykh Ibn 'Uthaymin. Ibn Baz said in his fatwa on <a href=\"https://binbaz.org.sa/fatwas/18389/حكم-الحامل-والمرضع-اذا-افطرتا-في-رمضان\">the ruling on pregnant and breastfeeding women who break the fast in Ramadan</a> (Arabic) that, if she has an excuse, she must make up the days without feeding, and that the view of feeding alone is a mistake according to the more correct of the two scholarly views. Their argument is that Allah mentioned the make-up fast for the sick and the traveller, and pregnant and breastfeeding women are in the same position.</p>\n<h3>The second view: it depends on the reason for the fear</h3>\n<p>This is the Shafi'i and Hanbali view. If they break the fast out of fear for themselves, or for themselves and their children, they owe only the make-up. If they break the fast out of fear for the child alone, they owe the make-up plus feeding one poor person for each day. They explained the fidyah by saying that here the fast is broken for the benefit of someone else, and they cited the reports from Ibn 'Abbas and Ibn 'Umar (may Allah be pleased with them) about feeding, while requiring the make-up by analogy with the sick person.</p>\n<h3>The third view: distinguishing between the pregnant and the breastfeeding woman</h3>\n<p>This is the Maliki school, as recorded in al-Mudawwanah from Imam Malik. A pregnant woman who breaks the fast makes up the days and owes no feeding, because she is treated like a sick person. A breastfeeding woman who fears for her child, when the baby will not take anyone else or she cannot find anyone else to nurse it, breaks the fast, makes up the days and feeds one mudd for each day, because she is not sick but broke the fast for someone else's sake. It is reported from some of Malik's companions that the feeding for the breastfeeding woman is recommended rather than obligatory.</p>\n<h3>The fourth view: fidyah without make-up</h3>\n<p>This is reported from 'Abdullah ibn 'Abbas and 'Abdullah ibn 'Umar (may Allah be pleased with them), was held by Ishaq ibn Rahawayh, and among contemporary scholars was preferred by Shaykh al-Albani. In this view, pregnant and breastfeeding women are treated like those who can fast only with hardship, so they feed one poor person for each day and owe no make-up. The text of the report and its source follow below.</p>\n<!--IMG:2-->\n\n<h2>The report from Ibn 'Abbas on pregnant and breastfeeding women: its text and source</h2>\n<p>Abu Dawud reported that Ibn 'Abbas (may Allah be pleased with them both), explaining the verse <bdi dir=\"rtl\" lang=\"ar\">﴿وَعَلَى الَّذِينَ يُطِيقُونَهُ فِدْيَةٌ طَعَامُ مِسْكِينٍ﴾</bdi> (\"And upon those who are able [to fast, but with hardship] - a ransom [as substitute] of feeding a poor person\"), said:</p>\n<blockquote>\"It was a concession for the old man and the old woman, who are able to fast, to break the fast and feed one poor person in place of each day; and the pregnant and the breastfeeding woman, if they fear\" (Abu Dawud said: meaning for their children) \"break the fast and feed.\" (Sunan Abi Dawud 2318; an-Nawawi graded its chain hasan, while al-Albani judged this wording shadh (irregular))</blockquote>\n<p>This is a mawquf report, meaning it is the saying of Ibn 'Abbas himself, not the words of the Prophet ﷺ. There is also a report from him that is even clearer in denying the make-up: he told a slave mother of his child (umm walad) who was pregnant that she owed the ransom and no make-up. Ad-Daraqutni graded its chain sahih, as Ibn Hajar reported in at-Talkhis al-Habir, and al-Albani graded the report of Ibn 'Abbas sahih in Irwa' al-Ghalil (913). It is also reported that Ibn 'Umar (may Allah be pleased with them both) told a pregnant woman who asked him: \"Break the fast and feed a poor person for each day, and do not make it up\" (reported by ad-Daraqutni), while another chain from him reports that the make-up is required.</p>\n<p>Scholars differ about using this report as evidence. Those who hold the fourth view took it, because it is a Companion's explanation of a verse and, in their view, no other Companion is known to have opposed it. The majority rejected it, because pregnant and breastfeeding women are able to make up the days once the excuse ends, so they resemble a sick person expected to recover more than an old man who cannot fast. IslamQA, in its fatwa on <a href=\"https://islamqa.info/ar/answers/49794\">the ruling on pregnant and breastfeeding women who break the fast in Ramadan</a> (Arabic), preferred the view of make-up alone, and in its fatwa on <a href=\"https://islamqa.info/ar/answers/315645\">a breastfeeding woman who paid fidyah without making up, following Ibn 'Abbas</a> (Arabic) it presented those among the early generations, and those who agreed with them, who held fidyah alone.</p>\n\n<!--CTA:rafiq-->\n\n<h2>A practical table: what do you owe in your situation?</h2>\n<table>\n<thead><tr><th>Your situation</th><th>Hanafis</th><th>Malikis</th><th>Shafi'is and Hanbalis</th></tr></thead>\n<tbody>\n<tr><td>Pregnant, fearing for herself</td><td>Make-up</td><td>Make-up</td><td>Make-up</td></tr>\n<tr><td>Pregnant, fearing for the unborn baby only</td><td>Make-up</td><td>Make-up</td><td>Make-up + fidyah</td></tr>\n<tr><td>Breastfeeding, fearing for herself</td><td>Make-up</td><td>Make-up</td><td>Make-up</td></tr>\n<tr><td>Breastfeeding, fearing for the baby only</td><td>Make-up</td><td>Make-up + fidyah</td><td>Make-up + fidyah</td></tr>\n<tr><td>No fear and no hardship</td><td colspan=\"3\">Fasting is obligatory and breaking it is not allowed</td></tr>\n</tbody>\n</table>\n<p>Fidyah is feeding one poor person for each day. According to the majority its amount is one mudd of the country's food, about 600 to 750 grams of rice or wheat, and some scholars allowed a filling meal. The difference between fidyah and kaffarah is explained in our article on <a href=\"/en/blog/fasting-kaffarah-fidyah/\">kaffarah and fidyah in fasting</a>.</p>\n<p><strong>If you want to be cautious</strong> and you make up the days and also pay the fidyah when your fear was for the child, you have stayed clear of the disagreement, because you have combined both views.</p>\n\n<h2>What if pregnancy and breastfeeding follow each other for years?</h2>\n<p>This is a common situation: a woman is pregnant, then breastfeeds, then becomes pregnant again, so the days of two or three Ramadans pile up. According to the majority, she is excused for the delay as long as the excuse continues, so she is not sinful and owes no fidyah for the delay, and she makes up all the days whenever she is able, even after several years. She may make them up separately on short winter days, or at times when breastfeeding is lighter.</p>\n<p>But if the excuse ends and she is able to make up the days and then delays without an excuse until another Ramadan arrives, Shaykh Ibn Baz said that, along with the make-up, she must feed one poor person for each day. This situation in particular, where many days have piled up, is one in which it is good for a woman to ask a trustworthy scholar in her country, because some scholars make it easier by following the view of Ibn 'Abbas. The make-up timings and the ruling on delay are set out in our article on <a href=\"/en/blog/making-up-ramadan-fasts/\">making up missed Ramadan fasts</a>.</p>\n<!--IMG:3-->\n\n<h2>Health advice: ask your doctor before Ramadan</h2>\n<p>The fiqh decision here is built on your health, so asking your doctor is part of knowing the ruling. Here are practical questions to ask your doctor before Ramadan, which is expected around 8 February 2027 (according to the Umm al-Qura calendar; the actual date depends on the sighting of the new moon):</p>\n<ol>\n<li>Will fasting affect my health or the baby's growth at this stage of pregnancy?</li>\n<li>Do I have anything that prevents fasting, such as gestational diabetes, high blood pressure or anaemia?</li>\n<li>How much water should I drink between iftar and suhur?</li>\n<li>Which signs mean I must break the fast immediately, such as severe dizziness, reduced baby movements or dehydration?</li>\n<li>Will my milk be enough for the baby if I fast, and will the baby need extra feeding?</li>\n</ol>\n<p>If you do fast, make sure to have a balanced, late suhur (the pre-dawn meal), drink water in portions from maghrib to fajr, and rest during the hot hours of the day. If danger signs appear, break the fast without hesitation: at that point breaking the fast is what the Shariah prescribes, and the days can be made up later.</p>\n<!--IMG:4-->\n<p><strong>Rafiq Al-Taa</strong>, our free ad-free Islamic app by Farhoon with an Arabic interface, has a section on simplified fiqh and fatwas where you can review the rulings of fasting, a Ramadan timetable that tells you the times of suhur and iftar, and a Hijri calendar that helps you plan your make-up days. It is coming soon to Google Play, with no ads and no account needed. For a summary of everyone with an excuse, see our article on <a href=\"/en/blog/who-can-break-fast-ramadan/\">who is exempt from fasting in Ramadan</a>, and for a plan for the whole month, our <a href=\"/en/blog/ramadan-guide/\">complete Ramadan guide</a>.</p>\n\n<h2>Summary of the rulings on fasting while pregnant or breastfeeding</h2>\n<p>Pregnant and breastfeeding women may break the fast if they fear for themselves or the child, and they must fast if there is no fear and no hardship. If they break the fast out of fear for themselves, they owe the make-up. If the fear is for the child alone: the Hanafis require only the make-up; the Shafi'is and Hanbalis require the make-up with fidyah; the Malikis require the make-up for the pregnant woman, and the make-up with fidyah for the breastfeeding woman; and fidyah without make-up is reported from Ibn 'Abbas and Ibn 'Umar. What we have presented is a summary of the well-known views, so ask the people of knowledge in your country about your particular situation, and consult your doctor before you decide.</p>\n\n<!--CTA:rafiq-->",
+ "faq": [
+  {
+   "q": "May a pregnant woman break the fast in Ramadan?",
+   "a": "A pregnant woman may break the fast if she fears for herself or her unborn baby, or if fasting causes her clear hardship, such as when her doctor warns her or she feels severe exhaustion. If there is no fear and no hardship, she must fast, because scholars tied the concession to the presence of fear."
+  },
+  {
+   "q": "Does a breastfeeding mother owe a make-up fast or fidyah?",
+   "a": "If she broke the fast out of fear for herself, she owes only the make-up. If she broke it out of fear for her baby alone, she owes the make-up according to the Hanafis, and the make-up plus feeding one poor person for each day according to the Malikis, Shafi'is and Hanbalis; fidyah without make-up is reported from Ibn 'Abbas and Ibn 'Umar. Combining the make-up and the fidyah is the more cautious course."
+  },
+  {
+   "q": "What is the Maliki view on pregnant and breastfeeding women?",
+   "a": "The Malikis distinguish between them, as in al-Mudawwanah: a pregnant woman who breaks the fast makes up the days and owes no feeding, because she is like a sick person; a breastfeeding woman who fears for her child, when the baby will not take anyone else, breaks the fast, makes up the days and feeds one mudd for each day. Some of Malik's companions are reported to have held that the feeding is recommended for the breastfeeding woman."
+  },
+  {
+   "q": "How authentic is the report from Ibn 'Abbas that pregnant and breastfeeding women break the fast and feed?",
+   "a": "It is a mawquf report from Ibn 'Abbas (may Allah be pleased with them both), narrated by Abu Dawud (2318), and an-Nawawi graded its chain hasan, while al-Albani judged this wording shadh (irregular). A wording from him that denies the make-up was graded sahih in its chain by ad-Daraqutni, and al-Albani graded it sahih in Irwa' al-Ghalil. Scholars differ about acting on it: some took it and the majority rejected it."
+  },
+  {
+   "q": "Pregnancy and breastfeeding followed each other and I did not make up two Ramadans. What should I do?",
+   "a": "As long as the excuse continues, you are excused for the delay and not sinful, and you make up all the days whenever you are able, even separately on winter days. If the excuse ended and you delayed the make-up without an excuse until another Ramadan arrived, then according to the majority you owe fidyah along with the make-up. Ask a trustworthy scholar in your country about your situation."
+  },
+  {
+   "q": "Does a pregnant woman need her doctor's permission to break the fast?",
+   "a": "A doctor's permission is not a condition if the woman finds clear hardship or fears harm from previous experience, but asking a trustworthy doctor is important when in doubt, because they can detect what may be hidden, such as gestational diabetes or anaemia. If danger signs appear, such as severe dizziness or dehydration, she must break the fast immediately."
+  }
+ ],
+ "internal_links": [
+  "ramadan-guide",
+  "who-can-break-fast-ramadan",
+  "fasting-kaffarah-fidyah",
+  "making-up-ramadan-fasts"
+ ],
+ "sources": [
+  {
+   "title": "The Quran: Surah Al-Baqarah 2:184–185 - Quran.com",
+   "url": "https://quran.com/2/184-185"
+  },
+  {
+   "title": "Sunan Abi Dawud 2318: the report of Ibn 'Abbas on pregnant and breastfeeding women - Sunnah.com",
+   "url": "https://sunnah.com/abudawud:2318"
+  },
+  {
+   "title": "Sunan Abi Dawud 2408: Allah has relieved the pregnant and breastfeeding woman of fasting - Sunnah.com",
+   "url": "https://sunnah.com/abudawud:2408"
+  },
+  {
+   "title": "IslamQA: ruling on pregnant and breastfeeding women who break the fast in Ramadan (Arabic)",
+   "url": "https://islamqa.info/ar/answers/49794"
+  },
+  {
+   "title": "IslamQA: a pregnant or breastfeeding woman may only break the fast if she fears for herself or her child (Arabic)",
+   "url": "https://islamqa.info/ar/answers/66438"
+  },
+  {
+   "title": "IslamQA: a breastfeeding woman who paid fidyah without making up, following Ibn 'Abbas (Arabic)",
+   "url": "https://islamqa.info/ar/answers/315645"
+  },
+  {
+   "title": "Shaykh Ibn Baz: ruling on pregnant and breastfeeding women who break the fast in Ramadan (Arabic)",
+   "url": "https://binbaz.org.sa/fatwas/18389/حكم-الحامل-والمرضع-اذا-افطرتا-في-رمضان"
+  }
+ ]
+}

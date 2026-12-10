@@ -1,0 +1,200 @@
+{
+ "number": 46,
+ "slug": "things-that-dont-break-fast",
+ "category": "Fasting",
+ "title": "Things That Don't Break Your Fast: Injections, Eye Drops, Inhalers, Siwak and Blood Tests",
+ "meta_title": "Things That Don't Break Your Fast: Medical Guide | Farhoon",
+ "meta_description": "Things that don't break your fast: injections, eye drops, asthma inhalers, blood tests, siwak and toothpaste, per Fiqh Academy resolutions 93 and 219.",
+ "focus_keyword": "things that don't break your fast",
+ "keywords": [
+  {
+   "keyword": "things that don't break your fast",
+   "type": "primary",
+   "est_monthly_searches": "2,000–8,000, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium; many scattered answers, few combine resolutions 93 and 219 in one table (estimated)"
+  },
+  {
+   "keyword": "does injection break fast",
+   "type": "question",
+   "est_monthly_searches": "2,000–6,000, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium (estimated)"
+  },
+  {
+   "keyword": "does inhaler break fast",
+   "type": "question",
+   "est_monthly_searches": "1,000–4,000, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy to medium (estimated)"
+  },
+  {
+   "keyword": "do eye drops break your fast",
+   "type": "question",
+   "est_monthly_searches": "1,000–4,000, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy to medium; NHS and fatwa pages rank (estimated)"
+  },
+  {
+   "keyword": "does blood test break fast",
+   "type": "question",
+   "est_monthly_searches": "500–2,000, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy (estimated)"
+  },
+  {
+   "keyword": "does toothpaste break your fast",
+   "type": "question",
+   "est_monthly_searches": "1,000–3,000, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium (estimated)"
+  },
+  {
+   "keyword": "medical treatments that break the fast",
+   "type": "secondary",
+   "est_monthly_searches": "200–800 (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy to medium; research and academic sites (estimated)"
+  },
+  {
+   "keyword": "islamic fiqh academy resolution invalidators of fasting medical",
+   "type": "LSI",
+   "est_monthly_searches": "50–200 (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy (estimated)"
+  }
+ ],
+ "keyword_variations": [
+  "things that don't break your fast",
+  "things that do not break the fast",
+  "what doesn't break your fast in ramadan",
+  "does injection break fast",
+  "does insulin injection break fast",
+  "does an inhaler break your fast",
+  "asthma inhaler in ramadan",
+  "do eye drops break fast",
+  "do nose drops break fast",
+  "does taking blood break your fast",
+  "blood donation in ramadan",
+  "does hijama break fast",
+  "does cupping break the fast",
+  "does miswak break fast",
+  "does toothpaste break fast",
+  "swallowing saliva while fasting",
+  "tasting food while fasting",
+  "mouthwash while fasting",
+  "ما لا يفطر الصائم"
+ ],
+ "featured_snippet": {
+  "target_query": "what does not break the fast",
+  "type": "paragraph",
+  "html": "<p>The following do not break the fast: non-nutritive medical injections in the skin, muscle or vein; eye, ear and nose drops, as long as you do not swallow what reaches your throat; the ordinary asthma inhaler; blood tests and blood donation; siwak, toothpaste and rinsing the mouth, taking care not to swallow; and swallowing your own saliva. Nutritive IV drips, blood transfusion and kidney dialysis, however, do break the fast.</p>"
+ },
+ "excerpt": "Do injections, eye drops, asthma inhalers, blood tests or toothpaste break the fast? The rulings in one table according to the two resolutions of the International Islamic Fiqh Academy, with the views of scholars.",
+ "reading_minutes": 10,
+ "featured_image": {
+  "headline": "Things That Don't Break Your Fast",
+  "alt": "Things that don't break your fast: injections, drops, asthma inhalers, siwak and blood tests"
+ },
+ "cta_text": "The Ramadan timetable and prayer times with the adhan in Rafiq Al-Taa, our free ad-free app (Arabic interface), help you time your medicine between iftar and suhur. Coming soon to Google Play.",
+ "images": [
+  {
+   "file": "things-that-dont-break-fast-cover-en.webp",
+   "alt": "Cover image for the article on things that don't break your fast on a Farhoon background",
+   "caption": "",
+   "type": "cover",
+   "spec": "Title: Things that don't break your fast | Injections, drops, inhalers, siwak and blood tests"
+  },
+  {
+   "file": "iifa-fasting-medical-rulings-table-en.webp",
+   "alt": "Table of medical treatments that break and don't break the fast according to the International Islamic Fiqh Academy",
+   "caption": "Resolution 93 (1997) and Resolution 219 (2018)",
+   "type": "table",
+   "spec": "Does not break the fast: non-nutritive injections, eye, ear and nose drops, ordinary asthma inhaler, blood tests and donation, cupping, siwak, toothpaste and rinsing without swallowing, ointments and patches, oxygen | Breaks the fast: nutritive drips, blood transfusion, kidney dialysis, nebuliser, dry powder capsules"
+  },
+  {
+   "file": "hijama-blood-donation-fasting-en.webp",
+   "alt": "Ruling on cupping, blood donation and blood tests for the fasting person according to the schools of law",
+   "caption": "A matter of scholarly disagreement",
+   "type": "diagram",
+   "spec": "Title: Cupping and blood donation | Majority (Hanafis, Malikis, Shafi'is): does not break the fast | Hanbalis: breaks the fast | Fiqh Academy resolution 219: does not break the fast | Blood test: does not break the fast | Blood transfusion to the fasting person: breaks the fast | Tip: delay it until night if you can"
+  },
+  {
+   "file": "fasting-patient-tips-steps-en.webp",
+   "alt": "Practical tips for the fasting patient before Ramadan",
+   "caption": "",
+   "type": "steps",
+   "spec": "Title: Four tips for the fasting patient | Consult your doctor before Ramadan | Delay drops and tests until night | Be careful not to swallow | Don't feel awkward about the concession to break the fast"
+  }
+ ],
+ "content_html": "<p>Every Ramadan, many fasting people ask the same questions: does an injection break the fast? Do eye drops, an asthma inhaler or a blood test invalidate it? The short answer on the <strong>things that don't break your fast</strong> is that most of these do not break it, provided nothing of them is swallowed, while nutritive drips, blood transfusion and kidney dialysis do. This is what the International Islamic Fiqh Academy concluded in two resolutions, which we present here together with the evidence from the Sunnah and the views of scholars.</p>\n\n<h2>What does not break the fast?</h2>\n<div class=\"f-snippet\"><p>The following do not break the fast: non-nutritive medical injections in the skin, muscle or vein; eye, ear and nose drops, as long as you do not swallow what reaches your throat; the ordinary asthma inhaler; blood tests and blood donation; siwak, toothpaste and rinsing the mouth, taking care not to swallow; and swallowing your own saliva. Nutritive IV drips, blood transfusion and kidney dialysis, however, do break the fast.</p></div>\n<p>The principle scholars built these rulings on is that what breaks the fast is what the evidence names: eating, drinking, sexual intercourse and whatever takes their place. Anything that is not food or drink, and does not do the job of food or drink, is not added to them without evidence. Part of Allah's mercy is His saying in the verses on fasting:</p>\n<blockquote><bdi dir=\"rtl\" lang=\"ar\">﴿يُرِيدُ اللَّهُ بِكُمُ الْيُسْرَ وَلَا يُرِيدُ بِكُمُ الْعُسْرَ﴾</bdi> \"Allah intends for you ease and does not intend for you hardship.\" (Surah Al-Baqarah 2:185, translation: Sahih International)</blockquote>\n<p>We have explained the list of things that do break the fast, and which of them require a make-up day (qada) and which require expiation (kaffarah), in our article on <a href=\"/en/blog/fasting-invalidators/\">what breaks the fast</a>. This article is dedicated to medical and modern questions. You will find all the rulings of the month in order in our <a href=\"/en/blog/ramadan-guide/\">complete Ramadan guide</a>.</p>\n\n<h2>What did the International Islamic Fiqh Academy say about medical treatments?</h2>\n<p>The International Islamic Fiqh Academy, part of the Organisation of Islamic Cooperation, issued two resolutions on this subject:</p>\n<ul>\n<li><strong>Resolution 93 (1/10) on things that break the fast in medical treatment:</strong> issued at the tenth session in Jeddah, 23 to 28 Safar 1418 AH (July 1997). It listed seventeen things that do not break the fast and postponed a decision on six questions, among them the asthma inhaler, cupping (hijama), blood tests and kidney dialysis. You can read it on <a href=\"https://iifa-aifi.org/en/32535.html\">the Academy's website</a>.</li>\n<li><strong>Resolution 219 (3/23), completing the earlier resolution:</strong> issued at the twenty-third session in Madinah, 19 to 23 Safar 1440 AH (October and November 2018), and it settled the postponed questions. Its English text is on <a href=\"https://iifa-aifi.org/en/34472.html\">the Academy's website</a>.</li>\n</ul>\n<p>This table summarises the two resolutions:</p>\n<table>\n<thead><tr><th>Question</th><th>Ruling</th><th>Resolution</th></tr></thead>\n<tbody>\n<tr><td>Eye, ear and nose drops, nasal spray and ear wash</td><td>Do not break the fast, as long as you avoid swallowing what reaches the throat</td><td>93 (1997)</td></tr>\n<tr><td>Non-nutritive injections in the skin, muscle or vein</td><td>Do not break the fast</td><td>93 (1997)</td></tr>\n<tr><td>Nutritive drips and injections</td><td>Break the fast</td><td>Excluded in 93</td></tr>\n<tr><td>Tablets placed under the tongue to treat angina</td><td>Do not break the fast if nothing is swallowed</td><td>93 (1997)</td></tr>\n<tr><td>Siwak and toothbrush, rinsing the mouth, gargling and mouth spray</td><td>Do not break the fast if swallowing is avoided</td><td>93 (1997)</td></tr>\n<tr><td>Oxygen, ointments and skin patches, and endoscopes without fluids</td><td>Do not break the fast</td><td>93 (1997)</td></tr>\n<tr><td>The ordinary asthma inhaler (metered doses)</td><td>Does not break the fast</td><td>219 (2018)</td></tr>\n<tr><td>Nebuliser and dry powder capsules for asthma</td><td>Break the fast</td><td>219 (2018)</td></tr>\n<tr><td>Drawing blood for tests, blood donation and cupping</td><td>Do not break the fast</td><td>219 (2018)</td></tr>\n<tr><td>Blood transfusion to the fasting person</td><td>Breaks the fast</td><td>219 (2018)</td></tr>\n<tr><td>Haemodialysis and peritoneal dialysis</td><td>Break the fast</td><td>219 (2018)</td></tr>\n<tr><td>Non-nutritive suppositories and enemas</td><td>Do not break the fast</td><td>219 (2018)</td></tr>\n</tbody>\n</table>\n<!--IMG:2-->\n<p>In the first resolution, the Academy advised Muslim doctors to suggest that patients postpone any of these treatments that can safely wait until after iftar (breaking the fast), to stay clear of the scholarly disagreement.</p>\n\n<h2>Does an injection break the fast?</h2>\n<p>Injections are of two kinds:</p>\n<ul>\n<li><strong>Non-nutritive medical injections:</strong> such as antibiotics, painkillers, insulin and vaccines, whether given in the skin, the muscle or the vein. These do not break the fast according to the Academy and most contemporary scholars, because they are not food or drink and do not take their place.</li>\n<li><strong>Nutritive injections and drips:</strong> such as an intravenous drip that replaces food. These break the fast, because they make eating and drinking unnecessary. Someone who needs them because of illness is excused for not fasting and makes up the days after recovering.</li>\n</ul>\n<p>People with diabetes in particular need to consult their doctor before Ramadan about insulin doses and timings. If the doctor decides that fasting harms them, then not fasting is a concession (rukhsah) for them. We explain this in detail in our article on <a href=\"/en/blog/fasting-sick-traveler/\">fasting for the sick and the traveller</a>.</p>\n\n<h2>Do eye, ear and nose drops break the fast?</h2>\n<p>Eye and ear drops do not break the fast according to the Academy and many contemporary scholars, because the eye and the ear are not normal passages for food, and what reaches the throat from them is very little. Some earlier jurists of the Maliki and Hanbali schools held that kohl breaks the fast if its taste is found in the throat, so whoever wants to be cautious can delay the drops until the night.</p>\n<p>The nose, however, is a passage to the throat. That is why the Prophet ﷺ said to Laqit ibn Sabirah (may Allah be pleased with him):</p>\n<blockquote>\"…and sniff water deeply into the nose, unless you are fasting.\" (Sunan Abi Dawud 142; Jami' at-Tirmidhi 788, who said: hasan sahih; graded sahih by al-Albani)</blockquote>\n<p>So nose drops and nasal sprays do not break the fast according to the Academy, as long as you avoid swallowing what reaches the throat. If you deliberately swallow it, the fast is broken.</p>\n\n<h2>Does an asthma inhaler break the fast?</h2>\n<p>The ordinary asthma inhaler, which releases a measured dose when pressed, does not break the fast according to Resolution 219 (3/23). It is directed to the airways, and only a small, unintended amount reaches the stomach, which is overlooked just like the trace of water left after rinsing the mouth. The resolution distinguished it from two things that do break the fast:</p>\n<ul>\n<li><strong>The nebuliser (steam or mist device):</strong> because the amount that reaches the stomach from it is far more than what is overlooked.</li>\n<li><strong>Dry powder capsules:</strong> because part of the powder reaches the stomach.</li>\n</ul>\n<p>Some scholars consider the inhaler to break the fast as a precaution, while most contemporary scholars hold that it does not. An asthma patient who needs a nebuliser during the day is excused: they break the fast and make the day up later.</p>\n\n<!--CTA:rafiq-->\n\n<h2>Do blood tests, blood donation and cupping break the fast?</h2>\n<h3>Blood tests</h3>\n<p>Drawing a small amount of blood for a test does not break the fast according to the general body of scholars, and this is what the Academy decided in Resolution 219.</p>\n<h3>Cupping and blood donation: a matter of disagreement</h3>\n<p>Two hadith on cupping (hijama) appear on the surface to conflict:</p>\n<blockquote>\"The one who cups and the one who is cupped have both broken their fast.\" (Sunan Abi Dawud 2367; graded sahih by al-Albani)</blockquote>\n<blockquote>Ibn 'Abbas (may Allah be pleased with them both) said: \"The Prophet ﷺ was cupped while he was fasting.\" (Sahih al-Bukhari 1939)</blockquote>\n<p>Anas ibn Malik (may Allah be pleased with him) was asked: \"Did you dislike cupping for the fasting person?\" He said: \"No, except because of the weakness it causes.\" (Sahih al-Bukhari 1940)</p>\n<p>So the majority, the Hanafis, Malikis and Shafi'is, held that cupping does not break the fast, and that the hadith about breaking the fast was either abrogated or refers to exposing the fast to ruin through weakness. The Hanbalis held that it does break the fast, and by analogy they included donating a large amount of blood; this is the view chosen by <a href=\"https://islamqa.info/en/answers/38023\">IslamQA</a>. In Resolution 219 the Academy adopted the majority view on cupping and blood donation. The more cautious course for anyone who wants cupping or to donate blood is to delay it until the night if they can.</p>\n<h3>Blood transfusion to the fasting person</h3>\n<p>A person who receives a blood transfusion has broken the fast according to the Academy's resolution, because transfused blood carries a large amount of water and nutrients.</p>\n<!--IMG:3-->\n\n<h2>Do siwak and toothpaste break the fast?</h2>\n<p>Using the siwak (a natural tooth-cleaning stick) is a sunnah at all times, for the fasting person and others, because the Prophet ﷺ said:</p>\n<blockquote>\"Were it not that I would be making things difficult for my ummah, I would have commanded them to use the siwak at every prayer.\" (Sahih al-Bukhari 887; Sahih Muslim 252)</blockquote>\n<p>He did not make an exception for the Dhuhr and 'Asr prayers for someone fasting. Al-Bukhari mentioned in his Sahih, without a full chain (mu'allaq), that Ibn 'Umar (may Allah be pleased with them both) said that the fasting person uses the siwak at the start and the end of the day but does not swallow his saliva. The Shafi'is and Hanbalis considered using the siwak after midday (zawal) disliked, while the majority allow it throughout the day.</p>\n<p>A toothbrush and toothpaste do not break the fast according to the Academy, as long as swallowing is avoided. However, toothpaste is strong in taste and penetrates easily, so many scholars consider it better to use it at night and to make do with the siwak, or a toothbrush without paste, during the day. If a fasting person does use it, they should take care not to swallow any and rinse the mouth well.</p>\n\n<h2>Do swallowing saliva, tasting food and rinsing the mouth break the fast?</h2>\n<ul>\n<li><strong>Swallowing saliva:</strong> does not break the fast, by consensus, because it cannot be avoided. As for phlegm that reaches the mouth, it is better to spit it out, and scholars differ about swallowing it.</li>\n<li><strong>Tasting food:</strong> does not break the fast if nothing is swallowed, such as a cook checking the salt. Al-Bukhari mentioned in his Sahih, without a full chain, that Ibn 'Abbas (may Allah be pleased with them both) said there is no harm in tasting from the pot or something similar. It is disliked when there is no need.</li>\n<li><strong>Rinsing the mouth, mouthwash and gargling:</strong> do not break the fast if swallowing is avoided, according to the Academy, but do not overdo it, as in the hadith of Laqit ibn Sabirah above.</li>\n<li><strong>Smelling perfume and fragrances:</strong> does not break the fast. Incense (bakhur), however, should not be deliberately inhaled, because its smoke has substance that reaches the throat.</li>\n<li><strong>Bathing, swimming and cooling off with water:</strong> do not break the fast, as long as water does not enter the stomach.</li>\n</ul>\n\n<h2>Other treatments that do not break the fast</h2>\n<ul>\n<li>Medicated ointments, creams and patches absorbed through the skin.</li>\n<li>Oxygen, and anaesthetic gases, as long as the patient is not given nutritive fluids.</li>\n<li>Cardiac catheterisation, endoscopy when no fluid or nutritive substance is introduced with it, and taking a sample from the liver or a similar organ.</li>\n<li>Tooth extraction and fillings, taking care not to swallow blood or water.</li>\n<li>Suppositories, washes or examination instruments inserted into the vagina or the urinary tract.</li>\n<li>General anaesthesia, if it starts during the fast and no nutritive fluids are given, according to Resolution 219.</li>\n</ul>\n<!--IMG:4-->\n\n<h2>Practical tips for the fasting patient</h2>\n<ol>\n<li><strong>Consult your doctor before Ramadan:</strong> to decide whether fasting harms you, and whether your doses can be moved to the night.</li>\n<li><strong>Delay what can be delayed:</strong> such as drops and non-urgent tests, until after iftar.</li>\n<li><strong>Be careful not to swallow:</strong> anything that enters the mouth or nose, whether a spray, a wash or toothpaste.</li>\n<li><strong>Do not feel awkward about the concession:</strong> if fasting harms you, not fasting is permitted. You make up the days if you recover, or pay the fidyah (feeding a poor person for each day) if your illness is chronic.</li>\n</ol>\n<p><strong>Rafiq Al-Taa</strong>, our free ad-free Islamic app by Farhoon with an Arabic interface, helps you organise your time in Ramadan with a Ramadan timetable and prayer times with the adhan, so you know when to take your medicine between iftar and suhur (the pre-dawn meal). It also has a section on simplified fiqh and fatwas. It is coming soon to Google Play, with no ads and no account needed.</p>\n\n<h2>Summary: things that don't break your fast</h2>\n<p>The fast is not broken by non-nutritive injections, eye, ear and nose drops, the ordinary asthma inhaler or blood tests, nor by siwak, toothpaste, rinsing the mouth and tasting food as long as you take care not to swallow, nor by swallowing your saliva. Cupping and blood donation do not break the fast according to the majority and the Academy's resolution, unlike the Hanbali view. Nutritive drips, blood transfusion, kidney dialysis and the nebuliser do break the fast. What we have presented is a summary of the resolutions and the well-known scholarly views, so ask the people of knowledge in your country about your situation, and consult your treating doctor before deciding whether to fast.</p>\n\n<!--CTA:rafiq-->",
+ "faq": [
+  {
+   "q": "Does an insulin injection break the fast?",
+   "a": "No. Insulin and other non-nutritive medical injections in the skin, muscle or vein do not break the fast according to Resolution 93 of the International Islamic Fiqh Academy. But a person with diabetes needs to consult their doctor before Ramadan, and if fasting harms them, not fasting is a concession for them."
+  },
+  {
+   "q": "Does an asthma inhaler break the fast?",
+   "a": "The ordinary metered-dose asthma inhaler does not break the fast according to the Academy's Resolution 219 of 2018, because what reaches the stomach from it is a small, unintended amount. The nebuliser and dry powder capsules do break the fast, so whoever needs them during the day breaks the fast and makes it up."
+  },
+  {
+   "q": "Do eye drops break the fast in Ramadan?",
+   "a": "Eye drops do not break the fast according to the International Islamic Fiqh Academy and most contemporary scholars, because the eye is not a passage for food. If you taste them in your throat, spit it out and do not swallow it. Whoever wants to be cautious can use them after iftar if the delay does no harm."
+  },
+  {
+   "q": "Does donating blood break the fast?",
+   "a": "Donating blood does not break the fast according to the majority and the Academy's Resolution 219, by analogy with cupping, since the Prophet ﷺ was cupped while fasting. The Hanbalis hold that cupping and what is similar to it breaks the fast, so the more cautious course is to delay donating until the night if possible."
+  },
+  {
+   "q": "Does toothpaste break the fast?",
+   "a": "It does not break the fast if the fasting person swallows none of it, according to the Academy's Resolution 93. But because its taste is strong and it penetrates easily, many scholars consider it better to use it at night and to make do with a siwak or a toothbrush without paste during the day."
+  },
+  {
+   "q": "Does swallowing saliva break the fast?",
+   "a": "No. Swallowing saliva does not break the fast by consensus of the scholars, because it cannot be avoided, and even if you gather it in your mouth and then swallow it, the majority hold that it does not break the fast. As for phlegm that reaches the mouth, it is better to spit it out, and scholars differ about swallowing it."
+  },
+  {
+   "q": "What does not break the fast but takes away its reward?",
+   "a": "Sins such as lying, backbiting, tale-bearing, insulting and false speech do not invalidate the fast according to the majority of scholars, so no make-up day is due, but they reduce its reward and may wipe it out. The Prophet ﷺ said: \"Whoever does not give up false speech and acting upon it, Allah has no need of his giving up his food and drink\" (Sahih al-Bukhari 1903). And he said: \"Perhaps a fasting person gets nothing from his fast except hunger\" (Sunan Ibn Majah 1690; al-Albani said: hasan sahih)."
+  }
+ ],
+ "internal_links": [
+  "ramadan-guide",
+  "fasting-invalidators",
+  "fasting-sick-traveler"
+ ],
+ "sources": [
+  {
+   "title": "International Islamic Fiqh Academy: Resolution 93 (1/10) Invalidators of Fasting in Medical Treatments",
+   "url": "https://iifa-aifi.org/en/32535.html"
+  },
+  {
+   "title": "International Islamic Fiqh Academy: Resolution 219 (3/23) Invalidators of Fasting in the Field of Therapeutics",
+   "url": "https://iifa-aifi.org/en/34472.html"
+  },
+  {
+   "title": "International Islamic Fiqh Academy: Resolution 93 (Arabic)",
+   "url": "https://iifa-aifi.org/ar/2009.html"
+  },
+  {
+   "title": "Sahih al-Bukhari 1939: the Prophet ﷺ was cupped while fasting - Sunnah.com",
+   "url": "https://sunnah.com/bukhari:1939"
+  },
+  {
+   "title": "Sahih al-Bukhari 1940: Anas asked about cupping for the fasting person - Sunnah.com",
+   "url": "https://sunnah.com/bukhari:1940"
+  },
+  {
+   "title": "Dorar: explanation of the hadith on cupping and the fast (Arabic)",
+   "url": "https://dorar.net/hadith/sharh/30287"
+  },
+  {
+   "title": "IslamQA: things which break the fast",
+   "url": "https://islamqa.info/en/answers/38023"
+  },
+  {
+   "title": "The Quran: Surah Al-Baqarah 2:185 - Quran.com",
+   "url": "https://quran.com/2/185"
+  }
+ ]
+}

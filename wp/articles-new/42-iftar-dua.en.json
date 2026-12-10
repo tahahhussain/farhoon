@@ -1,0 +1,183 @@
+{
+ "number": 42,
+ "slug": "iftar-dua",
+ "category": "Adhkar and Du'a",
+ "title": "Dua for Breaking Fast: The Authentic \"Dhahaba-z-Zama'u\", Its Source and the Popular Weak Wordings",
+ "meta_title": "Dua for Breaking Fast: Authentic Iftar Dua | Farhoon",
+ "meta_description": "The authentic dua for breaking fast, Dhahaba-z-zama'u, with its source and grading, when to say it, and the status of Allahumma laka sumtu and others.",
+ "focus_keyword": "dua for breaking fast",
+ "keywords": [
+  {
+   "keyword": "dua for breaking fast",
+   "type": "primary",
+   "est_monthly_searches": "20,000–60,000 seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium to hard; many pages give the text, but few grade every popular wording with its source (estimated)"
+  },
+  {
+   "keyword": "iftar dua",
+   "type": "secondary",
+   "est_monthly_searches": "10,000–40,000 seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium to hard (estimated)"
+  },
+  {
+   "keyword": "dhahaba al zama wabtallat al uruq",
+   "type": "long-tail",
+   "est_monthly_searches": "1,000–3,000 seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy to medium; served by the transliteration and meaning (estimated)"
+  },
+  {
+   "keyword": "allahumma laka sumtu hadith authentic",
+   "type": "question",
+   "est_monthly_searches": "500–2,000 seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy; few pages give the grading clearly (estimated)"
+  },
+  {
+   "keyword": "when to say iftar dua",
+   "type": "question",
+   "est_monthly_searches": "500–2,000 seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy (estimated)"
+  },
+  {
+   "keyword": "dua of fasting person is accepted",
+   "type": "LSI",
+   "est_monthly_searches": "500–1,500 (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy to medium (estimated)"
+  },
+  {
+   "keyword": "sunnah way to break fast",
+   "type": "LSI",
+   "est_monthly_searches": "500–1,500 seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy (estimated)"
+  }
+ ],
+ "keyword_variations": [
+  "iftar dua",
+  "dua for iftar",
+  "dua for breaking fast in ramadan",
+  "breaking fast dua",
+  "dua when breaking fast",
+  "dua before iftar",
+  "dua after iftar",
+  "dhahaba al zama",
+  "dhahabaz zamau wabtallatil uruq",
+  "dhahaba al zama'u wabtallat al 'uruq wa thabat al ajr",
+  "allahumma laka sumtu",
+  "allahumma inni laka sumtu",
+  "allahumma laka sumtu wa bika amantu",
+  "authentic iftar dua",
+  "dua for opening fast",
+  "roza kholne ki dua"
+ ],
+ "featured_snippet": {
+  "target_query": "what is the authentic dua for breaking fast",
+  "type": "paragraph",
+  "html": "<p>The iftar dua established from the Prophet ﷺ is: «ذَهَبَ الظَّمَأُ، وَابْتَلَّتِ العُرُوقُ، وَثَبَتَ الأَجْرُ إِنْ شَاءَ اللهُ» <em>Dhahaba-z-zama'u, wabtallatil-'uruqu, wa thabatal-ajru in sha' Allah</em> (\"The thirst has gone, the veins are moistened, and the reward is confirmed, if Allah wills\"). Abu Dawud narrated it (2357) and al-Albani graded it hasan. It is said after you first break your fast with dates or water. As for \"Allahumma laka sumtu wa 'ala rizqika aftartu\", its hadith is mursal and weak; you may say it as a general du'a without attributing it to the Prophet ﷺ.</p>"
+ },
+ "excerpt": "The established iftar dua \"Dhahaba-z-zama'u wabtallatil-'uruqu wa thabatal-ajru in sha' Allah\" with its source, grading, meaning and timing, plus a table grading the popular weak wordings and the hadiths on the fasting person's du'a.",
+ "reading_minutes": 9,
+ "featured_image": {
+  "headline": "The Authentic Dua for Breaking Fast",
+  "alt": "The authentic dua for breaking fast: Dhahaba-z-zama'u wabtallatil-'uruqu wa thabatal-ajru in sha' Allah"
+ },
+ "cta_text": "Check the Maghrib time in the Ramadan imsakiya of Rafiq Al-Taa, our free ad-free app (Arabic interface), read the iftar dhikr in Hisn al-Muslim and log your daily du'as. Coming soon to Google Play.",
+ "images": [
+  {
+   "file": "iftar-dua-cover-en.webp",
+   "alt": "Cover image for the article on the authentic dua for breaking fast, Dhahaba-z-zama'u",
+   "caption": "",
+   "type": "cover",
+   "spec": "Title: The Authentic Dua for Breaking Fast | Subtitle: Dhahaba-z-zama'u wabtallatil-'uruqu wa thabatal-ajru in sha' Allah | Crescent, dates and a glass of water"
+  },
+  {
+   "file": "iftar-sunnah-steps-en.webp",
+   "alt": "Steps for breaking the fast by the Sunnah, from du'a before sunset to saying Dhahaba-z-zama'u",
+   "caption": "The practical order for breaking the fast by the Sunnah",
+   "type": "steps",
+   "spec": "Title: Breaking the fast by the Sunnah in 6 steps | Step 1: Make du'a just before sunset | Step 2: Hasten to break the fast | Step 3: Say Bismillah | Step 4: Fresh dates, dried dates or water | Step 5: Dhahaba-z-zama'u wabtallatil-'uruqu wa thabatal-ajru in sha' Allah | Step 6: Praise Allah, then pray Maghrib"
+  },
+  {
+   "file": "iftar-dua-weak-wordings-table-en.webp",
+   "alt": "Table of popular iftar dua wordings and the grading of each by the hadith scholars",
+   "caption": "Only one wording is established; the rest are weak or have no basis",
+   "type": "table",
+   "spec": "Title: Iftar dua wordings and their grading | Dhahaba-z-zama'u wabtallatil-'uruq → hasan (Abu Dawud 2357) | Allahumma laka sumtu wa 'ala rizqika aftartu → weak, mursal (Abu Dawud 2358) | Fataqabbal minna innaka antas-Sami'ul-'Alim → very weak | Wa bika amantu wa 'alayka tawakkaltu → no basis | Wa bisawmi ghadin nawaytu → no basis"
+  },
+  {
+   "file": "fasting-person-dua-hadith-gradings-en.webp",
+   "alt": "Gradings of the hadiths on the answered du'a of the fasting person",
+   "caption": "",
+   "type": "infographic",
+   "spec": "Title: Is the fasting person's du'a never rejected? | Three du'as are answered: the fasting person, the wronged and the traveller → sahih (Sahih al-Jami' 3030) | The parent for the child, the fasting person and the traveller → hasan (Sahih al-Jami' 3032) | Three whose du'a is not rejected... the just ruler → disputed (at-Tirmidhi 3598) | The fasting person has a du'a at iftar that is not rejected → weak per al-Albani (Ibn Majah 1753)"
+  }
+ ],
+ "content_html": "<p>Many fasting Muslims look up the authentic <strong>dua for breaking fast</strong> just before Maghrib, and find many wordings without knowing which one is established from the Prophet ﷺ. The short answer: only one wording is established, \"Dhahaba-z-zama'u wabtallatil-'uruqu wa thabatal-ajru in sha' Allah\". The other popular wordings are weak or have no basis. In this article we give the text of each wording, its source and its grading as the hadith scholars report them, when the du'a is said, and how authentic the hadith \"the du'a of a fasting person is not rejected\" is.</p>\n\n<h2>What is the authentic iftar dua from the Prophet ﷺ?</h2>\n<div class=\"f-snippet\"><p>The iftar dua established from the Prophet ﷺ is: «ذَهَبَ الظَّمَأُ، وَابْتَلَّتِ العُرُوقُ، وَثَبَتَ الأَجْرُ إِنْ شَاءَ اللهُ» <em>Dhahaba-z-zama'u, wabtallatil-'uruqu, wa thabatal-ajru in sha' Allah</em> (\"The thirst has gone, the veins are moistened, and the reward is confirmed, if Allah wills\"). Abu Dawud narrated it (2357) and al-Albani graded it hasan. It is said after you first break your fast with dates or water. As for \"Allahumma laka sumtu wa 'ala rizqika aftartu\", its hadith is mursal and weak; you may say it as a general du'a without attributing it to the Prophet ﷺ.</p></div>\n<p>This is the wording that scholars mention in books of adhkar under the chapter \"What to say when breaking the fast\", including the well-known <em>Hisn al-Muslim</em> (Fortress of the Muslim). It is more remembrance and praise than a request; after it, the fasting person may ask for whatever good he wishes in this world and the Hereafter.</p>\n\n<h2>The hadith of \"Dhahaba-z-zama'u\": text, source and grading</h2>\n<p>Abu Dawud narrated from Marwan ibn Salim al-Muqaffa', who said: I saw Ibn 'Umar (may Allah be pleased with them both) grip his beard and cut off what was longer than his fist, and he said:</p>\n<blockquote><p>«كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا أَفْطَرَ قَالَ: ذَهَبَ الظَّمَأُ، وَابْتَلَّتِ الْعُرُوقُ، وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ»</p><p>\"When the Messenger of Allah ﷺ broke his fast, he would say: <em>Dhahaba-z-zama'u, wabtallatil-'uruqu, wa thabatal-ajru in sha' Allah</em>, the thirst has gone, the veins are moistened, and the reward is confirmed, if Allah wills.\" (Abu Dawud 2357; graded hasan by al-Albani in <em>Sahih Abi Dawud</em>)</p></blockquote>\n<p>Here is a summary of the scholars' rulings on the hadith, as reported by the hadith encyclopedia of <a href=\"https://dorar.net/hadith/sharh/87925\">Dorar (Arabic)</a> and the books of takhrij (hadith referencing):</p>\n<table>\n<thead><tr><th>Source or scholar</th><th>Ruling</th></tr></thead>\n<tbody>\n<tr><td>Sunan Abi Dawud (2357)</td><td>Narrated it in the Book of Fasting, chapter on what to say when breaking the fast</td></tr>\n<tr><td>Ad-Daraqutni in his <em>Sunan</em></td><td>Graded its chain hasan</td></tr>\n<tr><td>Al-Hakim in <em>al-Mustadrak</em></td><td>Graded it sahih, and adh-Dhahabi agreed</td></tr>\n<tr><td>Al-Albani (<em>Sahih Abi Dawud</em> and <em>Irwa' al-Ghalil</em>)</td><td>Hasan</td></tr>\n</tbody>\n</table>\n<p>So the hadith is hasan according to most of those who graded it, which is why scholars put it before all other iftar wordings. Hadith numbers can differ slightly between editions of Sunan Abi Dawud; the number used here follows the edition commonly used on hadith websites.</p>\n\n<h2>What does \"Dhahaba-z-zama'u wabtallatil-'uruqu wa thabatal-ajr\" mean?</h2>\n<ul>\n<li><strong>Dhahaba-z-zama'u (the thirst has gone):</strong> <em>zama'</em> means thirst, so the thirst the fasting person felt all day has gone with the water he drank.</li>\n<li><strong>Wabtallatil-'uruqu (the veins are moistened):</strong> moisture has returned to the veins after the dryness of fasting, a description of the body's relief after effort.</li>\n<li><strong>Wa thabatal-ajru (the reward is confirmed):</strong> the reward of the fast has been gained and settled, so the tiredness has gone and the reward remains. A beautiful reminder that the hardship of obedience passes quickly while its reward stays.</li>\n<li><strong>In sha' Allah (if Allah wills):</strong> the Prophet ﷺ said it seeking blessing and leaving the matter to Allah's will, not out of doubt about Allah's generosity, because the acceptance of deeds is in Allah's hand alone.</li>\n</ul>\n<p>The meaning makes clear that this dhikr fits after drinking, since one only says \"the thirst has gone\" after having drunk. In the agreed-upon hadith: «لِلصَّائِمِ فَرْحَتَانِ يَفْرَحُهُمَا: إِذَا أَفْطَرَ فَرِحَ، وَإِذَا لَقِيَ رَبَّهُ فَرِحَ بِصَوْمِهِ» \"The fasting person has two joys: when he breaks his fast he rejoices, and when he meets his Lord he rejoices because of his fasting.\" (Al-Bukhari 1904 and Muslim 1151). This du'a is an expression of that first joy.</p>\n\n<h2>When is the iftar dua said: before or after eating?</h2>\n<p>The wording of the hadith is \"when he broke his fast, he would say\". That is why Shaykh Ibn 'Uthaymin and others held that \"Dhahaba-z-zama'u\" is said after you start breaking your fast, because it reports that the thirst has gone. As for free du'a, in which the fasting person asks for his needs, many scholars hold that it is best just before iftar at sunset, because at that moment the fasting person is humble and broken-hearted while still fasting. See the details in the fatwa on <a href=\"https://islamqa.info/ar/answers/14103\">the time of du'a at iftar (Arabic)</a>.</p>\n<h3>The practical order for breaking the fast by the Sunnah</h3>\n<ol>\n<li><strong>Make du'a just before sunset</strong> for whatever you wish, while you are still fasting.</li>\n<li><strong>Hasten to break the fast</strong> once you are sure the sun has set. The Prophet ﷺ said: «لَا يَزَالُ النَّاسُ بِخَيْرٍ مَا عَجَّلُوا الْفِطْرَ» \"People will remain upon good as long as they hasten to break the fast.\" (Al-Bukhari 1957 and Muslim 1098)</li>\n<li><strong>Say \"Bismillah\"</strong> before you eat. If you forget, say: «بسم الله أوله وآخره» <em>Bismillahi awwalahu wa akhirah</em>, \"In the name of Allah at its beginning and its end.\" (Abu Dawud 3767; graded sahih by al-Albani)</li>\n<li><strong>Break your fast with fresh dates, dried dates or water:</strong> «كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُفْطِرُ عَلَى رُطَبَاتٍ قَبْلَ أَنْ يُصَلِّيَ، فَإِنْ لَمْ تَكُنْ رُطَبَاتٌ فَعَلَى تَمَرَاتٍ، فَإِنْ لَمْ تَكُنْ حَسَا حَسَوَاتٍ مِنْ مَاءٍ» \"The Messenger of Allah ﷺ used to break his fast with some fresh dates before praying; if there were no fresh dates, then with some dried dates; and if there were none, he would take a few sips of water.\" (Abu Dawud 2356; al-Albani said: hasan sahih)</li>\n<li><strong>After the first drink, say:</strong> «ذهب الظمأ، وابتلت العروق، وثبت الأجر إن شاء الله» <em>Dhahaba-z-zama'u, wabtallatil-'uruqu, wa thabatal-ajru in sha' Allah.</em></li>\n<li><strong>Praise Allah</strong> after the meal, then pray Maghrib.</li>\n</ol>\n<!--IMG:2-->\n\n<!--CTA:rafiq-->\n\n<h2>Popular weak iftar dua wordings and their grading</h2>\n<p>Other iftar wordings circulate in messages and images, some labelled \"the Prophetic du'a\". Here are the best known, with the hadith scholars' ruling on each:</p>\n<table>\n<thead><tr><th>Wording</th><th>Source</th><th>Grading</th></tr></thead>\n<tbody>\n<tr><td>«اللهم لك صمت، وعلى رزقك أفطرت» <em>Allahumma laka sumtu, wa 'ala rizqika aftartu</em> (O Allah, for You I fasted, and with Your provision I break my fast)</td><td>Abu Dawud (2358), from Mu'adh ibn Zuhrah, who heard that the Prophet ﷺ used to say it</td><td>Weak because it is mursal (a Companion is missing from the chain); al-Albani graded it weak in <em>Da'if Abi Dawud</em>, and Ibn Hajar considered it more likely to be the words of ar-Rabi' ibn Khuthaym</td></tr>\n<tr><td>«اللهم لك صمنا، وعلى رزقك أفطرنا، فتقبّل منا إنك أنت السميع العليم» <em>Allahumma laka sumna, wa 'ala rizqika aftarna, fataqabbal minna innaka antas-Sami'ul-'Alim</em> (O Allah, for You we fasted, and with Your provision we break our fast, so accept it from us; You are the All-Hearing, the All-Knowing)</td><td>Ad-Daraqutni and at-Tabarani, from Ibn 'Abbas</td><td>Very weak; its chain includes 'Abd al-Malik ibn Harun ibn 'Antarah, who is abandoned (<em>matruk</em>)</td></tr>\n<tr><td>«بسم الله، اللهم لك صمت وعلى رزقك أفطرت» <em>Bismillah, Allahumma laka sumtu wa 'ala rizqika aftartu</em></td><td>At-Tabarani, from Anas</td><td>Very weak; it includes Dawud ibn az-Zibriqan, who is abandoned</td></tr>\n<tr><td>The addition «وبك آمنت، وعليك توكلت» <em>wa bika amantu, wa 'alayka tawakkaltu</em> (and in You I believe, and upon You I rely)</td><td>Not found in any book of hadith with a chain</td><td>No basis, as Mulla 'Ali al-Qari pointed out in <em>Mirqat al-Mafatih</em>, even though its meaning is correct</td></tr>\n<tr><td>The addition «وبصوم غدٍ نويت» <em>wa bisawmi ghadin nawaytu</em> (and I intend to fast tomorrow)</td><td>From the words of some later authors</td><td>No basis in the Sunnah; the intention is in the heart</td></tr>\n<tr><td>«اللهم إني أسألك برحمتك التي وسعت كل شيء أن تغفر لي» <em>Allahumma inni as'aluka birahmatikal-lati wasi'at kulla shay'in an taghfira li</em> (O Allah, I ask You by Your mercy which encompasses all things to forgive me)</td><td>Ibn Majah (1753), as something 'Abdullah ibn 'Amr (may Allah be pleased with them both) did, not a saying of the Prophet ﷺ</td><td>Graded weak by al-Albani and hasan by some hadith scholars; it is a report from a Companion, not a hadith of the Prophet ﷺ</td></tr>\n</tbody>\n</table>\n<!--IMG:3-->\n<h3>Is it allowed to say these wordings?</h3>\n<p>Yes. A fasting person may say \"Allahumma laka sumtu wa 'ala rizqika aftartu\" and similar words as a general du'a, because the meaning is correct and there is nothing wrong in it. The mistake is to attribute it to the Prophet ﷺ as his established Sunnah, to put it before the authentic wording, or to believe the iftar is incomplete without it. It is better to memorise and say the established wording, then make whatever du'a you wish. IslamQA explains this in its fatwa on <a href=\"https://islamqa.info/ar/answers/93066\">the prescribed dhikr at iftar (Arabic)</a>.</p>\n\n<h2>Is the du'a of a fasting person never rejected? How authentic are these hadiths?</h2>\n<p>It is widely said that \"the fasting person has a du'a that is not rejected\". Several hadiths carry this meaning, with different gradings:</p>\n<ul>\n<li><strong>«ثَلَاثَةٌ لَا تُرَدُّ دَعْوَتُهُمْ: الصَّائِمُ حَتَّى يُفْطِرَ، وَالْإِمَامُ الْعَادِلُ، وَدَعْوَةُ الْمَظْلُومِ...»</strong> \"Three people's du'a is not rejected: the fasting person until he breaks his fast, the just ruler, and the du'a of the one who has been wronged...\" At-Tirmidhi narrated it (3598) and said: hasan; Ibn Majah (1752) and Ahmad narrated it too. Hadith scholars differed over it: al-Albani graded it weak in this wording in <em>as-Silsilah ad-Da'ifah</em> (1358) because one of its narrators, Abu Mudillah, is unknown, yet graded it sahih in <em>Sahih Ibn Majah</em>, and others such as al-Mundhiri graded it hasan. So its authenticity is disputed.</li>\n<li><strong>«ثَلَاثُ دَعَوَاتٍ مُسْتَجَابَاتٍ: دَعْوَةُ الصَّائِمِ، وَدَعْوَةُ الْمَظْلُومِ، وَدَعْوَةُ الْمُسَافِرِ»</strong> \"Three du'as are answered: the du'a of the fasting person, the du'a of the one who has been wronged, and the du'a of the traveller.\" At-Tabarani narrated it in <em>ad-Du'a</em>, and al-Bayhaqi, from Abu Hurayrah; al-Albani graded it sahih in <em>Sahih al-Jami'</em> (3030).</li>\n<li><strong>«ثَلَاثُ دَعَوَاتٍ لَا تُرَدُّ: دَعْوَةُ الْوَالِدِ لِوَلَدِهِ، وَدَعْوَةُ الصَّائِمِ، وَدَعْوَةُ الْمُسَافِرِ»</strong> \"Three du'as are not rejected: the du'a of a parent for his child, the du'a of the fasting person, and the du'a of the traveller.\" Al-Bayhaqi narrated it from Anas; al-Albani graded it hasan in <em>Sahih al-Jami'</em> (3032).</li>\n<li><strong>«إِنَّ لِلصَّائِمِ عِنْدَ فِطْرِهِ لَدَعْوَةً مَا تُرَدُّ»</strong> \"At the time of breaking his fast, the fasting person has a du'a that is not rejected.\" Ibn Majah narrated it (1753); al-Albani graded it weak in <em>Da'if Ibn Majah</em>, while al-Busiri graded its chain sahih.</li>\n</ul>\n<!--IMG:4-->\n<p>In conclusion, the virtue of the fasting person's du'a is established by these hadiths taken together, and the strongest of them is \"Three du'as are answered\". This is supported by the fact that Allah placed the verse about du'a in the middle of the verses on fasting:</p>\n<blockquote><bdi dir=\"rtl\" lang=\"ar\">﴿وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ الدَّاعِ إِذَا دَعَانِ ۖ فَلْيَسْتَجِيبُوا لِي وَلْيُؤْمِنُوا بِي لَعَلَّهُمْ يَرْشُدُونَ﴾</bdi><p>\"And when My servants ask you, [O Muhammad], concerning Me - indeed I am near. I respond to the invocation of the supplicant when he calls upon Me. So let them respond to Me [by obedience] and believe in Me that they may be [rightly] guided.\" (Surah Al-Baqarah 2:186, translation: Sahih International)</p></blockquote>\n<p>Scholars differed about the time of this du'a: some said it covers the whole day of fasting until iftar, and others said it is at iftar, shortly before and after it. The safest approach is to make plenty of du'a during the day and to be especially earnest in the moments before sunset, as in the fatwa <a href=\"https://islamqa.info/ar/answers/293455\">when is the fasting person's du'a that is not rejected? (Arabic)</a></p>\n\n<h2>What should a fasting person ask for at iftar?</h2>\n<p>There is no specific required du'a after \"Dhahaba-z-zama'u\", so ask for what matters to you, in your own language, with a present heart. Among the most comprehensive du'as is one the Prophet ﷺ used to say often: <bdi dir=\"rtl\" lang=\"ar\">﴿رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ﴾</bdi> <em>Rabbana atina fid-dunya hasanatan wa fil-akhirati hasanatan wa qina 'adhaban-nar</em>, \"Our Lord, give us in this world [that which is] good and in the Hereafter [that which is] good and protect us from the punishment of the Fire.\" (Surah Al-Baqarah 2:201, translation: Sahih International). We have gathered other authentic du'as from the Quran and Sunnah in our article on <a href=\"/en/blog/ramadan-duas/\">Ramadan duas from the Quran and Sunnah</a>.</p>\n<h3>The du'a when you break your fast at someone else's home</h3>\n<p>If you break your fast with someone, make du'a for them with what the Prophet ﷺ used to say to those who fed him: «أَفْطَرَ عِنْدَكُمُ الصَّائِمُونَ، وَأَكَلَ طَعَامَكُمُ الْأَبْرَارُ، وَصَلَّتْ عَلَيْكُمُ الْمَلَائِكَةُ» <em>Aftara 'indakumus-sa'imun, wa akala ta'amakumul-abrar, wa sallat 'alaykumul-mala'ikah</em>, \"May fasting people break their fast with you, may the righteous eat your food, and may the angels pray for you.\" (Abu Dawud 3854; graded sahih by al-Albani). On the virtue of feeding fasting people, read our article on <a href=\"/en/blog/iftar-saim-reward/\">the reward for giving iftar to a fasting person</a>.</p>\n\n<h2>Common mistakes with the iftar dua</h2>\n<ul>\n<li><strong>Attributing the weak wordings to the Prophet ﷺ:</strong> such as saying with certainty \"The Messenger of Allah said: Allahumma laka sumtu...\". The correct way is to say: it was narrated with a weak chain.</li>\n<li><strong>Delaying iftar to finish a long du'a:</strong> the Sunnah is to hasten iftar; you can make du'a before sunset and after the first date.</li>\n<li><strong>\"Du'a for day 1, day 2...\" of Ramadan:</strong> lists that assign a particular du'a to each day of the month have no basis in the Sunnah.</li>\n<li><strong>Being busy with your phone at iftar:</strong> it is one of the most hopeful times for du'a, so give it to your Lord, not to photos and messages.</li>\n<li><strong>Breaking the fast before making sure the sun has set:</strong> rely on your country's adhan or a reliable timetable, and do not rush before the time.</li>\n</ul>\n<p>For the sunnahs at the other end of the day, the time and virtue of suhoor, see our article on <a href=\"/en/blog/suhoor-virtue-time/\">suhoor: its virtue and time</a>, and for the full picture of the month's rulings and worship, read our <a href=\"/en/blog/ramadan-guide/\">complete Ramadan guide</a>.</p>\n\n<h2>The iftar dua in the Rafiq Al-Taa app</h2>\n<p>The <strong>Rafiq Al-Taa</strong> app, our free Islamic app at Farhoon (Arabic interface), has a section for du'as and <em>Hisn al-Muslim</em>, which gathers the adhkar of the day and night, including the dhikr for iftar. With it comes a Ramadan imsakiya showing the Maghrib time in your city, an adhan that works even when the app is closed, and the \"My Worship\" section (<em>Ta'ati</em>), where you record your daily du'as and adhkar. The app is coming soon to Google Play, with no ads and no account, and your data stays on your device.</p>\n\n<h2>Summary: the iftar dua</h2>\n<p>Only one iftar wording is established: \"Dhahaba-z-zama'u wabtallatil-'uruqu wa thabatal-ajru in sha' Allah\", a hasan hadith narrated by Abu Dawud, said after you begin breaking your fast. \"Allahumma laka sumtu wa 'ala rizqika aftartu\" is mursal and weak, and the addition \"wa bika amantu wa 'alayka tawakkaltu\" has no basis; you may make du'a with their meanings without attributing them to the Prophet ﷺ. The du'a of a fasting person is hoped to be answered, so use the last moments of your fast for du'a. Anyone with a specific question about the rulings of fasting should ask the scholars in their country.</p>\n\n<!--CTA:rafiq-->",
+ "faq": [
+  {
+   "q": "What is the authentic dua for breaking fast?",
+   "a": "The du'a established from the Prophet ﷺ at iftar is: Dhahaba-z-zama'u, wabtallatil-'uruqu, wa thabatal-ajru in sha' Allah (the thirst has gone, the veins are moistened, and the reward is confirmed, if Allah wills). Abu Dawud narrated it (2357) from Ibn 'Umar, and ad-Daraqutni and al-Albani graded it hasan. After it, the fasting person may ask for whatever good he wishes in this world and the Hereafter."
+  },
+  {
+   "q": "Is \"Allahumma laka sumtu wa 'ala rizqika aftartu\" authentic?",
+   "a": "Abu Dawud narrated this wording (2358) from Mu'adh ibn Zuhrah as mursal, meaning without naming the Companion, so it is weak, and al-Albani graded it weak. Its meaning is correct, so a fasting person may say it as a general du'a, but it should not be attributed to the Prophet ﷺ as an established sunnah, and it is better to say Dhahaba-z-zama'u first."
+  },
+  {
+   "q": "When do I say Dhahaba-z-zama'u wabtallatil-'uruq?",
+   "a": "It is said after you begin breaking your fast, that is, after the first date or sip of water, because the hadith says \"when he broke his fast, he would say\", and its meaning reports that the thirst has gone. As for asking for your needs, many scholars hold it is best just before sunset while you are still fasting."
+  },
+  {
+   "q": "Is the addition \"wa bika amantu wa 'alayka tawakkaltu\" part of the iftar dua?",
+   "a": "No. This addition has no basis in the books of hadith with chains, as Mulla 'Ali al-Qari pointed out in Mirqat al-Mafatih, even though its meaning is correct. Whoever says it believing it is part of the Prophetic du'a is mistaken, and whoever remembers Allah with its meaning without that belief is not to blame."
+  },
+  {
+   "q": "Is the du'a of a fasting person really answered?",
+   "a": "Yes. The virtue of the fasting person's du'a is established by hadiths including: three du'as are answered, the du'a of the fasting person, the du'a of the wronged and the du'a of the traveller, which al-Albani graded sahih in Sahih al-Jami' (3030). As for the hadith \"at the time of breaking his fast, the fasting person has a du'a that is not rejected\", al-Albani graded it weak. So make plenty of du'a during your fast and just before iftar."
+  },
+  {
+   "q": "Is it obligatory to say the iftar dua?",
+   "a": "No, it is a recommended sunnah. Whoever breaks his fast without saying it has a valid fast and commits no sin. But it is better to keep to it, following the Prophet ﷺ, to say Bismillah before eating and praise Allah after it, and to use the time of iftar for du'a."
+  }
+ ],
+ "internal_links": [
+  "ramadan-guide",
+  "ramadan-duas",
+  "iftar-saim-reward",
+  "suhoor-virtue-time"
+ ],
+ "sources": [
+  {
+   "title": "Sunan Abi Dawud 2357: what to say when breaking the fast (Sunnah.com)",
+   "url": "https://sunnah.com/abudawud:2357"
+  },
+  {
+   "title": "Sunan Abi Dawud 2358: the mursal hadith of Mu'adh ibn Zuhrah (Sunnah.com)",
+   "url": "https://sunnah.com/abudawud:2358"
+  },
+  {
+   "title": "Dorar: explanation of the hadith Dhahaba-z-zama'u wabtallatil-'uruq (Arabic)",
+   "url": "https://dorar.net/hadith/sharh/87925"
+  },
+  {
+   "title": "IslamQA: the prescribed dhikr at iftar (Arabic)",
+   "url": "https://islamqa.info/ar/answers/93066"
+  },
+  {
+   "title": "IslamQA: the time of du'a at iftar (Arabic)",
+   "url": "https://islamqa.info/ar/answers/14103"
+  },
+  {
+   "title": "IslamQA: when is the fasting person's du'a that is not rejected? (Arabic)",
+   "url": "https://islamqa.info/ar/answers/293455"
+  },
+  {
+   "title": "The Quran: Surah Al-Baqarah 2:186",
+   "url": "https://quran.com/2/186"
+  }
+ ]
+}

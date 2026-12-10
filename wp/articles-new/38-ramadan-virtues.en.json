@@ -1,0 +1,196 @@
+{
+ "number": 38,
+ "slug": "ramadan-virtues",
+ "category": "Fasting",
+ "title": "The Virtues of Ramadan and Its Fasting: Authentic Hadith and Famous Weak Ones",
+ "meta_title": "Virtues of Ramadan: Authentic & Weak Hadith | Farhoon",
+ "meta_description": "The virtues of Ramadan, its fasting and night prayer from authentic hadith, with each hadith's number and grading, plus famous weak and fabricated ones.",
+ "focus_keyword": "virtues of ramadan",
+ "keywords": [
+  {
+   "keyword": "virtues of ramadan",
+   "type": "primary",
+   "est_monthly_searches": "2,000–8,000, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium to hard; many large sites, but few give hadith numbers and gradings or flag weak reports (estimated)"
+  },
+  {
+   "keyword": "virtues of fasting in ramadan",
+   "type": "secondary",
+   "est_monthly_searches": "1,000–4,000, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium (estimated)"
+  },
+  {
+   "keyword": "hadith about ramadan",
+   "type": "secondary",
+   "est_monthly_searches": "3,000–10,000, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium; pages list hadith without references (estimated)"
+  },
+  {
+   "keyword": "weak hadith about ramadan",
+   "type": "long-tail",
+   "est_monthly_searches": "100–500, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy; clear intent and few matching titles (estimated)"
+  },
+  {
+   "keyword": "first ten days of ramadan mercy hadith authentic",
+   "type": "question",
+   "est_monthly_searches": "500–2,000, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy; fatwa pages dominate (estimated)"
+  },
+  {
+   "keyword": "fast and you will be healthy hadith",
+   "type": "question",
+   "est_monthly_searches": "100–500 (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy (estimated)"
+  },
+  {
+   "keyword": "whoever fasts ramadan out of faith and hope of reward",
+   "type": "LSI",
+   "est_monthly_searches": "500–2,000, seasonal (estimated)",
+   "intent": "informational",
+   "kgr_note": "Medium (estimated)"
+  },
+  {
+   "keyword": "ar-rayyan gate",
+   "type": "LSI",
+   "est_monthly_searches": "500–2,000 (estimated)",
+   "intent": "informational",
+   "kgr_note": "Easy to medium (estimated)"
+  }
+ ],
+ "keyword_variations": [
+  "virtues of ramadan",
+  "virtue of ramadan",
+  "benefits of ramadan in islam",
+  "excellence of ramadan",
+  "virtues of fasting",
+  "ramadan hadith",
+  "authentic hadith about ramadan",
+  "weak hadith ramadan",
+  "first ten days mercy second ten forgiveness",
+  "fast and be healthy hadith",
+  "sleep of fasting person is worship",
+  "qiyam ramadan virtue",
+  "fadl ramadan",
+  "fadail ramadan"
+ ],
+ "featured_snippet": {
+  "target_query": "what are the virtues of ramadan",
+  "type": "list",
+  "html": "<ul>\n<li><strong>The month of the Quran:</strong> the Quran was revealed in it, and it contains Laylat al-Qadr, which is better than a thousand months.</li>\n<li><strong>Forgiveness of sins:</strong> whoever fasts it out of faith and in hope of reward is forgiven his previous sins, and the same for whoever prays its nights.</li>\n<li><strong>The gates of Paradise are opened:</strong> the gates of Hell are closed and the devils are chained.</li>\n<li><strong>Freed from the Fire:</strong> Allah frees people from the Fire every night of it.</li>\n<li><strong>A reward beyond counting:</strong> fasting is for Allah and He rewards it, and those who fast have a gate of Paradise called ar-Rayyan.</li>\n<li><strong>'Umrah in Ramadan equals a Hajj</strong> in reward.</li>\n</ul>"
+ },
+ "excerpt": "The most important authentic reports on the virtues of Ramadan, its fasting and its night prayer, with each hadith's number and grading, and a warning about the most famous weak and fabricated hadith.",
+ "reading_minutes": 9,
+ "featured_image": {
+  "headline": "The Virtues of Ramadan",
+  "alt": "The virtues of Ramadan and its fasting in authentic hadith"
+ },
+ "cta_text": "Read your daily portion from the Madinah mushaf with tafsir offline in Rafiq Al-Taa, our free ad-free app (Arabic interface), and track your worship in \"My Worship\". Coming soon to Google Play.",
+ "images": [
+  {
+   "file": "ramadan-virtues-cover-en.webp",
+   "alt": "Cover image for the article on the virtues of Ramadan and its fasting on a Farhoon background",
+   "caption": "",
+   "type": "cover",
+   "spec": "Title: The Virtues of Ramadan | Authentic hadith and famous weak ones"
+  },
+  {
+   "file": "ramadan-virtues-sahih-hadith-table-en.webp",
+   "alt": "Table of authentic hadith on the virtues of Ramadan with their sources",
+   "caption": "Al-Bukhari and Muslim numbers follow the standard numbering",
+   "type": "table",
+   "spec": "Title: Virtues of Ramadan in authentic hadith | Sins forgiven through fasting → al-Bukhari 38, Muslim 760 | Forgiveness through night prayer → al-Bukhari 37, Muslim 759 | Gates of Paradise opened → al-Bukhari 1899, Muslim 1079 | Fasting is for Me and I reward it → al-Bukhari 1904 | The gate of ar-Rayyan → al-Bukhari 1896 | 'Umrah equals a Hajj → al-Bukhari 1782 | People freed every night → at-Tirmidhi 682 (sahih)"
+  },
+  {
+   "file": "ramadan-weak-hadith-table-en.webp",
+   "alt": "Table of famous hadith about the virtues of Ramadan that are not authentic, with their rulings",
+   "caption": "Do not attribute these to the Prophet ﷺ",
+   "type": "table",
+   "spec": "Title: Famous hadith that are not authentic | \"Its beginning is mercy, its middle is forgiveness\" → weak, munkar | \"Fast and you will be healthy\" → weak | \"The sleep of a fasting person is worship\" → weak | \"If the servants knew what is in Ramadan\" → fabricated | \"O Allah, bless us in Rajab and Sha'ban\" → weak | Check any hadith on Dorar (dorar.net)"
+  },
+  {
+   "file": "ramadan-virtues-7-steps-en.webp",
+   "alt": "Seven practical steps to make the most of the virtues of Ramadan",
+   "caption": "",
+   "type": "steps",
+   "spec": "Title: 7 steps to make the most of Ramadan | Step 1: Renew your intention | Step 2: Guard your tongue | Step 3: Taraweeh until the imam finishes | Step 4: A daily Quran portion | Step 5: Charity and giving iftar | Step 6: Strive in the last ten | Step 7: Repent and ask for pardon"
+  }
+ ],
+ "content_html": "<p>Before the month begins, many Muslims look up the <strong>virtues of Ramadan</strong> and its fasting, and they find a mix of texts: some authentic and established in al-Bukhari and Muslim, and some weak or fabricated that have spread through sermons and messages. In this article we gather the most important authentic reports about the virtues of Ramadan, with the number and grading of each hadith, and then point out the most famous hadith that are not authentic, so you know what to share and what to leave.</p>\n<p>Ramadan 1448 AH is expected to begin around 8 February 2027 according to the Umm al-Qura calendar; the actual start depends on the sighting of the new moon.</p>\n\n<h2>What are the virtues of Ramadan?</h2>\n<div class=\"f-snippet\"><ul>\n<li><strong>The month of the Quran:</strong> the Quran was revealed in it, and it contains Laylat al-Qadr, which is better than a thousand months.</li>\n<li><strong>Forgiveness of sins:</strong> whoever fasts it out of faith and in hope of reward is forgiven his previous sins, and the same for whoever prays its nights.</li>\n<li><strong>The gates of Paradise are opened:</strong> the gates of Hell are closed and the devils are chained.</li>\n<li><strong>Freed from the Fire:</strong> Allah frees people from the Fire every night of it.</li>\n<li><strong>A reward beyond counting:</strong> fasting is for Allah and He rewards it, and those who fast have a gate of Paradise called ar-Rayyan.</li>\n<li><strong>'Umrah in Ramadan equals a Hajj</strong> in reward.</li>\n</ul></div>\n<p>All of these virtues are established by the Quran or by authentic hadith, and we give the evidence for each one in the sections below.</p>\n\n<h2>Ramadan: the month the Quran was revealed</h2>\n<p>The greatest honour given to Ramadan is that Allah chose it for the revelation of the Quran. He says:</p>\n<blockquote><bdi dir=\"rtl\" lang=\"ar\">﴿شَهْرُ رَمَضَانَ الَّذِي أُنزِلَ فِيهِ الْقُرْآنُ هُدًى لِّلنَّاسِ وَبَيِّنَاتٍ مِّنَ الْهُدَىٰ وَالْفُرْقَانِ ۚ فَمَن شَهِدَ مِنكُمُ الشَّهْرَ فَلْيَصُمْهُ﴾</bdi> [Surah Al-Baqarah 2:185]<br>\"The month of Ramadan [is that] in which was revealed the Qur'an, a guidance for the people and clear proofs of guidance and criterion. So whoever sights [the crescent of] the month, let him fast it.\" (Surah Al-Baqarah 2:185, translation: Sahih International)</blockquote>\n<p>Allah linked the obligation of fasting to the revelation of the Quran. That is why the Prophet ﷺ used to study the Quran with Jibril (Gabriel, peace be upon him) every night of Ramadan, as in the hadith of Ibn 'Abbas (may Allah be pleased with them both) (Sahih al-Bukhari 6). So reciting the Quran often and reflecting on it are among the most special deeds of this month.</p>\n<p>Fasting itself is an ancient obligation that was prescribed for nations before us, and its goal is taqwa (mindfulness of Allah):</p>\n<blockquote><bdi dir=\"rtl\" lang=\"ar\">﴿يَا أَيُّهَا الَّذِينَ آمَنُوا كُتِبَ عَلَيْكُمُ الصِّيَامُ كَمَا كُتِبَ عَلَى الَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ﴾</bdi> [Surah Al-Baqarah 2:183]<br>\"O you who have believed, decreed upon you is fasting as it was decreed upon those before you that you may become righteous.\" (Surah Al-Baqarah 2:183, translation: Sahih International)</blockquote>\n\n<h2>The virtues of fasting Ramadan in authentic hadith</h2>\n<h3>Forgiveness of previous sins</h3>\n<p>Abu Hurayrah (may Allah be pleased with him) reported that the Prophet ﷺ said:</p>\n<blockquote>\"Whoever fasts Ramadan out of faith and in hope of reward will be forgiven his previous sins.\" (Sahih al-Bukhari 38; Sahih Muslim 760)</blockquote>\n<p><strong>Out of faith</strong> (iman) means believing that Allah made it obligatory and believing in the reward He promised for it. <strong>In hope of reward</strong> (ihtisab) means seeking the reward from Allah alone, not out of habit or to keep up with other people. A sincere intention is what turns hunger and thirst into worship that wipes away sins.</p>\n<h3>Fasting is for Allah, and He rewards it</h3>\n<p>Abu Hurayrah (may Allah be pleased with him) reported that the Messenger of Allah ﷺ said:</p>\n<blockquote>\"Allah said: Every deed of the son of Adam is for him except fasting; it is for Me and I shall reward it. Fasting is a shield... By the One in whose hand is the soul of Muhammad, the smell from the mouth of a fasting person is better to Allah than the scent of musk. The fasting person has two joys: when he breaks his fast he rejoices, and when he meets his Lord he rejoices because of his fasting.\" (Sahih al-Bukhari 1904; Sahih Muslim 1151)</blockquote>\n<p>Scholars explain that Allah singled out fasting by attributing it to Himself because it is a secret between the servant and his Lord that no one else sees. It is the deed furthest from showing off, so Allah took charge of its reward Himself without specifying how many times it is multiplied. A \"shield\" (junnah) means protection and cover: fasting protects a person from sins in this world and from the Fire in the next.</p>\n<h3>The gate of ar-Rayyan for those who fast</h3>\n<p>Sahl ibn Sa'd (may Allah be pleased with him) reported that the Prophet ﷺ said:</p>\n<blockquote>\"In Paradise there is a gate called ar-Rayyan, through which those who fast will enter on the Day of Resurrection, and no one else will enter through it.\" (Sahih al-Bukhari 1896; Sahih Muslim 1152)</blockquote>\n<h3>From Ramadan to Ramadan is an expiation</h3>\n<p>Abu Hurayrah (may Allah be pleased with him) reported that the Messenger of Allah ﷺ said:</p>\n<blockquote>\"The five prayers, from one Friday to the next, and from one Ramadan to the next are expiations for what is between them, as long as major sins are avoided.\" (Sahih Muslim 233)</blockquote>\n<p>The expiation here is for minor sins. Major sins need their own repentance, which is why Ramadan is a chance to renew your repentance from every sin.</p>\n<h3>The condition: your tongue and limbs must fast too</h3>\n<p>This virtue is not complete for someone who abstains from food but \"breaks his fast\" on lies and injustice. The Prophet ﷺ said: \"Whoever does not give up false speech and acting upon it, Allah has no need of his giving up his food and drink.\" (Sahih al-Bukhari 1903)</p>\n\n<h2>Table of authentic hadith on the virtues of Ramadan</h2>\n<p>This table brings together the most important established hadith with their sources, so you can share them with confidence:</p>\n<table>\n<thead><tr><th>Virtue</th><th>Meaning of the hadith in brief</th><th>Source</th><th>Grading</th></tr></thead>\n<tbody>\n<tr><td>Sins forgiven through fasting</td><td>Whoever fasts Ramadan out of faith and in hope of reward is forgiven</td><td>Al-Bukhari 38, Muslim 760</td><td>Agreed upon</td></tr>\n<tr><td>Sins forgiven through night prayer</td><td>Whoever prays in Ramadan out of faith and in hope of reward is forgiven</td><td>Al-Bukhari 37, Muslim 759</td><td>Agreed upon</td></tr>\n<tr><td>The gates of Paradise and Hell</td><td>The gates of Paradise are opened, the gates of Hell are closed and the devils are chained</td><td>Al-Bukhari 1899, Muslim 1079</td><td>Agreed upon</td></tr>\n<tr><td>Fasting is for Allah</td><td>Every deed of the son of Adam is for him except fasting</td><td>Al-Bukhari 1904, Muslim 1151</td><td>Agreed upon</td></tr>\n<tr><td>The gate of ar-Rayyan</td><td>A gate of Paradise that only those who fast will enter</td><td>Al-Bukhari 1896, Muslim 1152</td><td>Agreed upon</td></tr>\n<tr><td>'Umrah in Ramadan</td><td>Equals a Hajj in reward</td><td>Al-Bukhari 1782, Muslim 1256</td><td>Agreed upon</td></tr>\n<tr><td>Expiation between two Ramadans</td><td>As long as major sins are avoided</td><td>Muslim 233</td><td>Sahih</td></tr>\n<tr><td>People freed every night</td><td>Allah frees people from the Fire, and that is every night</td><td>At-Tirmidhi 682, Ibn Majah 1642</td><td>Graded sahih by al-Albani</td></tr>\n<tr><td>Intercession of fasting and the Quran</td><td>They will intercede for the servant on the Day of Resurrection</td><td>Ahmad 6626</td><td>Graded sahih by al-Albani</td></tr>\n</tbody>\n</table>\n<!--IMG:2-->\n\n<h2>The virtue of praying at night in Ramadan and Laylat al-Qadr</h2>\n<p>Praying the nights of Ramadan has its own virtue, separate from fasting its days. The Prophet ﷺ said:</p>\n<blockquote>\"Whoever stands (in prayer) in Ramadan out of faith and in hope of reward will be forgiven his previous sins.\" (Sahih al-Bukhari 37; Sahih Muslim 759)</blockquote>\n<p>In another narration: \"And whoever stands (in prayer) on Laylat al-Qadr out of faith and in hope of reward will be forgiven his previous sins.\" (Sahih al-Bukhari 1901; Sahih Muslim 760) And whoever prays Taraweeh with the imam until he finishes is recorded as having prayed a whole night, as in the hadith of Abu Dharr (may Allah be pleased with him) (Jami' at-Tirmidhi 806, who said: hasan sahih; graded sahih by al-Albani). You will find how many rak'ahs it has and how to pray it in our article on <a href=\"/en/blog/taraweeh-rakaat/\">Taraweeh prayer</a>.</p>\n<p>As for Laylat al-Qadr, it is the crown of this month. Allah says:</p>\n<blockquote><bdi dir=\"rtl\" lang=\"ar\">﴿إِنَّا أَنزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ ۝ وَمَا أَدْرَاكَ مَا لَيْلَةُ الْقَدْرِ ۝ لَيْلَةُ الْقَدْرِ خَيْرٌ مِّنْ أَلْفِ شَهْرٍ﴾</bdi> [Surah Al-Qadr 97:1–3]<br>\"Indeed, We sent it [i.e., the Qur'an] down during the Night of Decree. And what can make you know what is the Night of Decree? The Night of Decree is better than a thousand months.\" (Surah Al-Qadr 97:1–3, translation: Sahih International)</blockquote>\n<p>A thousand months is more than eighty-three years, which means that worship on a single night can exceed the worship of a whole lifetime. Its established signs and when to seek it are explained in our article on <a href=\"/en/blog/laylat-al-qadr-signs/\">the signs of Laylat al-Qadr</a>.</p>\n\n<!--CTA:rafiq-->\n\n<h2>The gates of Paradise open, and people are freed from the Fire every night</h2>\n<p>Abu Hurayrah (may Allah be pleased with him) reported that the Messenger of Allah ﷺ said:</p>\n<blockquote>\"When Ramadan comes, the gates of Paradise are opened, the gates of Hell are closed and the devils are chained.\" (Sahih al-Bukhari 1899 with similar wording; Sahih Muslim 1079, and this is his wording)</blockquote>\n<p>Another hadith from Abu Hurayrah (may Allah be pleased with him) adds more detail:</p>\n<blockquote>\"On the first night of the month of Ramadan, the devils and the rebellious jinn are chained. The gates of Hell are closed and not one of them is opened, and the gates of Paradise are opened and not one of them is closed. A caller calls out: O seeker of good, come forward; O seeker of evil, hold back. And Allah has people whom He frees from the Fire, and that is every night.\" (Jami' at-Tirmidhi 682; Sunan Ibn Majah 1642; graded sahih by al-Albani)</blockquote>\n<p>This authentic hadith means we have no need for the weak hadith that divides the month into mercy, then forgiveness, then freedom from the Fire. Freedom from the Fire happens on every night of the month, not only at its end.</p>\n<p>If someone asks why we still see sins in Ramadan when the devils are chained, scholars have answered that those chained are the most rebellious devils, or most of them, and that sins also come from the soul that inclines to evil and from bad habits. And it is plain to see that there are fewer sins in Ramadan than in other months.</p>\n\n<h2>Other established virtues of Ramadan</h2>\n<ul>\n<li><strong>'Umrah in it equals a Hajj:</strong> the Prophet ﷺ told a woman from the Ansar who had missed the Hajj that an 'Umrah in Ramadan equals a Hajj (Sahih al-Bukhari 1782; Sahih Muslim 1256). This means it is equal in reward; it does not remove the obligation of Hajj.</li>\n<li><strong>Generosity and charity:</strong> the Prophet ﷺ was the most generous of people, and he was at his most generous in Ramadan (Sahih al-Bukhari 6). One of the greatest forms of generosity is giving iftar to people who are fasting; we explain its reward in our article on <a href=\"/en/blog/iftar-saim-reward/\">the reward for giving iftar</a>.</li>\n<li><strong>Fasting and the Quran intercede:</strong> the Prophet ﷺ said: \"Fasting and the Quran will intercede for the servant on the Day of Resurrection.\" (Musnad Ahmad 6626; graded sahih by al-Albani in Sahih al-Jami' 3882, while Shu'ayb al-Arna'ut graded its chain weak in his edition of the Musnad)</li>\n<li><strong>A warning against wasting it:</strong> the Prophet ﷺ climbed the minbar and said that a man to whom Ramadan comes and then passes before he is forgiven has had his nose rubbed in the dust, meaning he has failed and lost (Jami' at-Tirmidhi 3545; al-Albani said: hasan sahih). Reaching the month is a blessing, and wasting it is a loss.</li>\n</ul>\n\n<h2>Famous hadith about the virtues of Ramadan that are not authentic</h2>\n<p>Some hadith about the virtues of Ramadan circulate in phone messages and sermons although they are not established from the Prophet ﷺ, and it is not allowed to attribute them to him as if they were certain. The most famous are:</p>\n<table>\n<thead><tr><th>The circulating text</th><th>Ruling</th><th>Reason, in brief</th></tr></thead>\n<tbody>\n<tr><td>\"Its beginning is mercy, its middle is forgiveness and its end is freedom from the Fire\" (from the long hadith of Salman)</td><td>Weak; Abu Hatim said: munkar (rejected)</td><td>Its chain includes 'Ali ibn Zayd ibn Jud'an, who is weak, and it is broken. Ibn Khuzaymah included it with the reservation \"if the report is authentic\"</td></tr>\n<tr><td>\"Fast and you will be healthy\"</td><td>Weak</td><td>All its chains are weak or very weak, and al-Albani graded it weak</td></tr>\n<tr><td>\"The sleep of a fasting person is worship, and his silence is glorification\"</td><td>Weak</td><td>Al-Bayhaqi graded its chain weak, and it includes a narrator described as a liar</td></tr>\n<tr><td>\"If the servants knew what is in Ramadan, my nation would wish that it lasted the whole year\"</td><td>Fabricated</td><td>Ibn al-Jawzi, ash-Shawkani and al-Albani judged it fabricated; the problem is the narrator Jarir ibn Ayyub</td></tr>\n<tr><td>\"O Allah, bless us in Rajab and Sha'ban and let us reach Ramadan\"</td><td>Weak</td><td>Its chain includes Za'idah ibn Abi ar-Ruqad and Ziyad an-Numayri, both of whom are weak</td></tr>\n</tbody>\n</table>\n<!--IMG:3-->\n<p>Some important notes about these hadith:</p>\n<ul>\n<li>A hadith being weak does not mean everything in its meaning is false. Fasting may be good for health, and it is legitimate to ask Allah to let you reach Ramadan in other words, but these wordings should not be attributed to the Prophet ﷺ.</li>\n<li>The Permanent Committee for Fatwa graded the hadith of Salman weak, not fabricated, as mentioned in an answer on <a href=\"https://islamqa.info/ar/answers/106480\">IslamQA</a> (Arabic). For the details of its defect, see the answer on <a href=\"https://islamqa.info/ar/answers/21364\">the authenticity of the hadith \"its beginning is mercy\"</a> (Arabic).</li>\n<li>If you want to check any hadith that reaches you, search for its first words in the <a href=\"https://dorar.net/hadith\">Dorar hadith encyclopedia</a> (Arabic) and look at the \"summary of the scholar's ruling\" (khulasat hukm al-muhaddith).</li>\n</ul>\n\n<h2>Why stick to the authentic reports about Ramadan?</h2>\n<p>Because what is authentic is more than enough: forgiveness of previous sins through fasting, another forgiveness through night prayer, a third through praying on Laylat al-Qadr, freedom from the Fire every night, a special gate in Paradise, and a reward that Allah takes charge of Himself. Whoever knows this does not need a weak hadith to motivate him. Sharing only what is authentic is a matter of trust towards the Prophet ﷺ, and it protects people from building their worship on what is not established.</p>\n\n<h2>How can you make the most of Ramadan in practice?</h2>\n<ol>\n<li><strong>Renew your intention every day:</strong> fast out of faith and in hope of reward, not out of habit.</li>\n<li><strong>Guard your tongue and your limbs:</strong> leave lying, backbiting and arguing, and say \"I am fasting\" if someone provokes you.</li>\n<li><strong>Pray Taraweeh with the imam until he finishes</strong> so that a whole night is recorded for you.</li>\n<li><strong>Keep a daily portion of the Quran</strong> with some reflection.</li>\n<li><strong>Give charity and provide iftar for someone fasting</strong>, even if it is a little.</li>\n<li><strong>Strive in the last ten nights</strong> and seek Laylat al-Qadr in the odd nights.</li>\n<li><strong>Repent from every sin</strong> and ask for pardon, because forgiveness is the goal.</li>\n</ol>\n<!--IMG:4-->\n<p><strong>Rafiq Al-Taa</strong>, our free Islamic app with an Arabic interface, helps you stay consistent: it has a \"My Worship\" section to track your prayers, adhkar, reading and du'a every day with a streak counter, the Madinah mushaf with tafsir that works offline, and a Ramadan timetable. It is coming soon to Google Play, with no ads and no account. For the full plan of the month from preparation to Eid, see our <a href=\"/en/blog/ramadan-guide/\">complete Ramadan guide</a>.</p>\n\n<h2>Summary: the virtues of Ramadan</h2>\n<p>The virtues of Ramadan are established by the Quran and authentic Sunnah: the Quran was revealed in it, it contains Laylat al-Qadr, fasting it and praying its nights are causes for the forgiveness of previous sins, the gates of Paradise are opened in it, and Allah frees people from the Fire every night of it. As for \"its beginning is mercy and its middle is forgiveness\", \"fast and you will be healthy\" and \"the sleep of a fasting person is worship\", they cannot be attributed to the Prophet ﷺ. So share what is authentic, act on it, and welcome the month with a repentant heart.</p>\n\n<!--CTA:rafiq-->\n",
+ "faq": [
+  {
+   "q": "What is the greatest virtue of fasting Ramadan?",
+   "a": "The greatest is the forgiveness of previous sins for whoever fasts it out of faith and in hope of reward, as in the hadith of Abu Hurayrah (may Allah be pleased with him) reported by al-Bukhari and Muslim. Alongside this, Allah has singled out fasting for Himself and takes charge of its reward, and those who fast have a gate in Paradise called ar-Rayyan that no one else will enter."
+  },
+  {
+   "q": "Is the hadith \"Its beginning is mercy, its middle is forgiveness and its end is freedom from the Fire\" authentic?",
+   "a": "No. It is part of a long hadith attributed to Salman al-Farisi. Its chain includes 'Ali ibn Zayd ibn Jud'an, who is weak; Abu Hatim ar-Razi said it is munkar (rejected), and al-Albani graded it weak. What is authentic is that people are freed from the Fire on every night of Ramadan, as in the hadith of at-Tirmidhi 682."
+  },
+  {
+   "q": "Is the hadith \"Fast and you will be healthy\" authentic?",
+   "a": "It is not authentic from the Prophet ﷺ. It has been narrated through chains from Abu Hurayrah, Ibn 'Abbas and 'Ali, all of which are weak or very weak, and al-Albani graded it weak. Doctors may confirm health benefits of fasting, but this wording should not be attributed to the Prophet ﷺ."
+  },
+  {
+   "q": "What does fasting Ramadan \"out of faith and in hope of reward\" mean?",
+   "a": "Out of faith means believing that Allah made it obligatory and believing in the reward He promised for it. In hope of reward means seeking the reward from Allah alone, not to show off, out of habit or to keep up with people. Whoever combines both in his fasting can hope for what was promised: the forgiveness of his previous sins."
+  },
+  {
+   "q": "Why do we see sins in Ramadan if the devils are chained?",
+   "a": "Scholars have mentioned that those who are chained are the most rebellious devils, or most of them, and that sins have other causes, such as the soul that inclines to evil, bad habits and bad company. Even so, it is plain to see that there are fewer sins and that people turn more to worship in Ramadan compared with other months."
+  },
+  {
+   "q": "Why did Allah favour Ramadan over all other months?",
+   "a": "Allah favoured it because He creates what He wills and chooses, as He says: \"And your Lord creates what He wills and chooses\" (Surah Al-Qasas 28:68, translation: Sahih International). He chose Ramadan for the revelation of the Quran (Surah Al-Baqarah 2:185), placed in it Laylat al-Qadr, which is \"better than a thousand months\" (Surah Al-Qadr 97:3, translation: Sahih International), made its fasting a pillar of Islam, and made fasting it and praying its nights out of faith and in hope of reward a cause for the forgiveness of previous sins."
+  }
+ ],
+ "internal_links": [
+  "ramadan-guide",
+  "taraweeh-rakaat",
+  "laylat-al-qadr-signs",
+  "iftar-saim-reward"
+ ],
+ "sources": [
+  {
+   "title": "The Quran: Surah Al-Baqarah 2:183–185 - Quran.com",
+   "url": "https://quran.com/2/183-185"
+  },
+  {
+   "title": "The Quran: Surah Al-Qadr - Quran.com",
+   "url": "https://quran.com/97"
+  },
+  {
+   "title": "Dorar: hadith encyclopedia (Arabic)",
+   "url": "https://dorar.net/hadith"
+  },
+  {
+   "title": "Sahih al-Bukhari 1904: every deed of the son of Adam is for him except fasting - Sunnah.com",
+   "url": "https://sunnah.com/bukhari:1904"
+  },
+  {
+   "title": "HadeethEnc: every deed of the son of Adam is for him except fasting",
+   "url": "https://hadeethenc.com/en/browse/hadith/3546"
+  },
+  {
+   "title": "IslamQA: the authenticity of \"its beginning is mercy and its middle is forgiveness\" (Arabic)",
+   "url": "https://islamqa.info/ar/answers/21364"
+  },
+  {
+   "title": "IslamQA: the hadith of Salman on the virtues of Ramadan is weak (Arabic)",
+   "url": "https://islamqa.info/ar/answers/106480"
+  },
+  {
+   "title": "IslamQA: is \"fast and you will be healthy\" authentic? (Arabic)",
+   "url": "https://islamqa.info/ar/answers/144126"
+  },
+  {
+   "title": "IslamQA: \"the sleep of a fasting person is worship\" is weak (Arabic)",
+   "url": "https://islamqa.info/ar/answers/106528"
+  }
+ ]
+}
