@@ -873,5 +873,65 @@
   "file": "135-tafkhim-tarqiq.json",
   "slug": "tafkhim-tarqiq",
   "title": "التفخيم والترقيق في التجويد: حروفه وأحكام الراء واللام والألف"
+ },
+ {
+  "number": 136,
+  "file": "136-eclipse-prayer.json",
+  "slug": "eclipse-prayer",
+  "title": "صلاة الكسوف: حكمها وكيفيتها خطوة بخطوة ووقتها والدعاء فيها"
+ },
+ {
+  "number": 137,
+  "file": "137-asma-allah-al-husna.json",
+  "slug": "asma-allah-al-husna",
+  "title": "أسماء الله الحسنى: حديث التسعة والتسعين ومعنى الإحصاء وكيفية الدعاء بها"
+ },
+ {
+  "number": 138,
+  "file": "138-sick-person-prayer.json",
+  "slug": "sick-person-prayer",
+  "title": "صلاة المريض: كيف يصلي قاعدًا أو على الكرسي أو مستلقيًا؟"
+ },
+ {
+  "number": 139,
+  "file": "139-missed-prayers-qada.json",
+  "slug": "missed-prayers-qada",
+  "title": "قضاء الصلوات الفائتة: حكمها وكيفيتها وترتيبها بالتفصيل"
+ },
+ {
+  "number": 140,
+  "file": "140-dua-for-the-sick.json",
+  "slug": "dua-for-the-sick",
+  "title": "دعاء المريض: أدعية صحيحة للمريض ولمن يعوده مع درجة كل حديث"
+ },
+ {
+  "number": 141,
+  "file": "141-kaffarat-al-majlis.json",
+  "slug": "kaffarat-al-majlis",
+  "title": "كفارة المجلس: لفظها الثابت ودرجتها ومتى تُقال وما تكفّره"
+ },
+ {
+  "number": 142,
+  "file": "142-tawbah-nasuh.json",
+  "slug": "tawbah-nasuh",
+  "title": "التوبة النصوح: شروطها وحقوق العباد وتكرار الذنب وصلاة التوبة"
+ },
+ {
+  "number": 143,
+  "file": "143-muhasabat-al-nafs.json",
+  "slug": "muhasabat-al-nafs",
+  "title": "محاسبة النفس: معناها وأدلتها وطريقة عملية يومية في خمس دقائق"
+ },
+ {
+  "number": 144,
+  "file": "144-dua-for-the-deceased.json",
+  "slug": "dua-for-the-deceased",
+  "title": "دعاء للميت: الأدعية الثابتة بدرجتها وما يصل إلى الميت"
+ },
+ {
+  "number": 145,
+  "file": "145-monday-thursday-fasting.json",
+  "slug": "monday-thursday-fasting",
+  "title": "صيام الاثنين والخميس: فضله ونيته وحكم الجمع مع القضاء"
  }
 ]
