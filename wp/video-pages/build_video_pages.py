@@ -76,13 +76,42 @@ CSS = """<style>
 .fv ol{padding-right:22px;margin:6px 0 10px}
 .fv-more{font-size:.95rem}
 .fv-embed:empty{display:none}
-.fv-embed{margin:12px 0;max-width:420px}
+.fv-embed{margin:12px 0;max-width:360px}
+.fv-embed iframe{width:100%;aspect-ratio:9/16;border:0;border-radius:12px;display:block}
+.fv-embed .fv-link{display:inline-block;margin:4px 6px 0 0;font-size:.9rem}
 @media(max-width:600px){.fv{font-size:1rem}.fv h2{font-size:1.2rem}.fv-ep{padding:12px}}
 </style>"""
 
 e = html.escape
 TASH = re.compile(r"[ً-ْٰـ]")
 
+
+
+# ---------- video links (filled in after each video is published) ----------
+# video-links.csv: code,platform,url  (one row per platform; youtube rows become the player, others become links)
+import csv as _csv, re as _re, html as _html
+LINKS = {}
+_lf = HERE / "video-links.csv"
+if _lf.exists():
+    for _r in _csv.DictReader(open(_lf, encoding="utf-8-sig")):
+        if _r.get("code") and _r.get("url", "").startswith("https://"):
+            LINKS.setdefault(_r["code"].strip().upper(), []).append((_r.get("platform", "").strip().lower(), _r["url"].strip()))
+_NAMES = {"youtube": "يوتيوب", "tiktok": "تيك توك", "instagram": "إنستغرام", "facebook": "فيسبوك", "snapchat": "سناب شات", "threads": "ثريدز"}
+
+def _yt_id(url):
+    m = _re.search(r"(?:youtube\.com/(?:shorts/|watch\?v=|embed/)|youtu\.be/)([A-Za-z0-9_-]{11})", url)
+    return m.group(1) if m else None
+
+def embed_html(code, title=""):
+    rows = LINKS.get(code.upper(), [])
+    out = []
+    for plat, url in rows:
+        vid = _yt_id(url) if plat in ("youtube", "") else None
+        if vid and not any("<iframe" in o for o in out):
+            out.insert(0, f'<iframe src="https://www.youtube-nocookie.com/embed/{vid}" title="{_html.escape(title or code)}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>')
+        else:
+            out.append(f'<a class="fv-link" href="{_html.escape(url)}" target="_blank" rel="noopener">شاهد على {_NAMES.get(plat, plat or "المنصة")}</a>')
+    return "".join(out)
 
 def plain(t):
     return re.sub(r"\s+", " ", TASH.sub("", t)).strip()
@@ -185,7 +214,7 @@ def ep_html(ep, arts):
     rel = RELATED.get(ep["code"])
     if rel and rel in arts:
         h.append(f'<p class="fv-more">للتوسّع: {art_link(rel, arts)}</p>')
-    h.append(f'<div class="fv-embed" data-code="{ep["code"]}"></div>')
+    h.append(f'<div class="fv-embed" data-code="{ep["code"]}">{embed_html(ep["code"], ep["title"])}</div>')
     h.append("</article>")
     return "\n".join(h)
 
@@ -479,7 +508,7 @@ def check(pages, eps, items, qulha, arts):
                 if an and not pg and an != "verification":
                     errs.append(f"{p['slug']}: bad anchor {href}")
                 continue
-            if href != "/editorial-policy/":
+            if href != "/editorial-policy/" and not re.match(r"https://(www\.)?(youtube\.com|youtu\.be|tiktok\.com|instagram\.com|facebook\.com|snapchat\.com|threads\.(net|com))/", href):
                 errs.append(f"{p['slug']}: unexpected link {href}")
         if not p["meta_title"].endswith(" | فرحون") or len(p["meta_title"]) > 60:
             errs.append(f"{p['slug']}: meta_title length {len(p['meta_title'])}")
