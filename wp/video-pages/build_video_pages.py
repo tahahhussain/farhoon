@@ -58,29 +58,7 @@ RELATED = {
     "QN-22-021": "congregational-prayer",
 }
 
-CSS = """<style>
-.fv{direction:rtl;text-align:right;color:#1B1748;line-height:1.95;font-size:1.05rem}
-.fv h2{color:#1B1748;font-size:1.35rem;margin:28px 0 10px;line-height:1.5}
-.fv h3{color:#1B1748;font-size:1.15rem;margin:18px 0 8px}
-.fv a{color:#1B1748;text-decoration:underline;text-decoration-color:#FFC93C;text-underline-offset:3px}
-.fv-lead{font-size:1.12rem}
-.fv-box{background:#FFF8E1;border-right:5px solid #FFC93C;border-radius:10px;padding:12px 16px;margin:16px 0}
-.fv-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:14px 0;padding:0;list-style:none}
-.fv-cards li{border:1px solid #E4E1F2;border-top:4px solid #1B1748;border-radius:10px;padding:12px 14px;background:#fff}
-.fv-ep{border:1px solid #E4E1F2;border-right:5px solid #FFC93C;border-radius:12px;padding:14px 16px;margin:22px 0;background:#fff}
-.fv-ep h2{margin-top:4px}
-.fv-date{color:#4A4670;font-size:.92rem;margin:0 0 8px}
-.fv blockquote{background:#F5F3FC;border-right:4px solid #1B1748;margin:12px 0;padding:12px 16px;border-radius:8px;font-size:1.08rem}
-.fv-ref{display:block;font-size:.88rem;color:#4A4670;margin-top:6px}
-.fv-dhikr{font-weight:700;background:#FFF8E1;border-radius:8px;padding:8px 12px}
-.fv ol{padding-right:22px;margin:6px 0 10px}
-.fv-more{font-size:.95rem}
-.fv-embed:empty{display:none}
-.fv-embed{margin:12px 0;max-width:360px}
-.fv-embed iframe{width:100%;aspect-ratio:9/16;border:0;border-radius:12px;display:block}
-.fv-embed .fv-link{display:inline-block;margin:4px 6px 0 0;font-size:.9rem}
-@media(max-width:600px){.fv{font-size:1rem}.fv h2{font-size:1.2rem}.fv-ep{padding:12px}}
-</style>"""
+CSS = ""  # styles live in the theme: farhoon-theme/farhoon/assets/videos.css
 
 e = html.escape
 TASH = re.compile(r"[ً-ْٰـ]")
@@ -102,8 +80,10 @@ def _yt_id(url):
     m = _re.search(r"(?:youtube\.com/(?:shorts/|watch\?v=|embed/)|youtu\.be/)([A-Za-z0-9_-]{11})", url)
     return m.group(1) if m else None
 
-def embed_html(code, title=""):
+def embed_html(code, title="", poster=""):
     rows = LINKS.get(code.upper(), [])
+    if not rows:
+        return poster
     out = []
     for plat, url in rows:
         vid = _yt_id(url) if plat in ("youtube", "") else None
@@ -203,24 +183,41 @@ def art_link(slug, arts, label=None):
     return f'<a href="/blog/{slug}/">{e(label or a["title"])}</a>'
 
 
-def ep_html(ep, arts):
-    h = [f'<article class="fv-ep" id="{ep["code"].lower()}">', f'<h2>{e(ep["title"])}</h2>',
-         f'<p class="fv-date">موعد النشر: {e(gdate(ep["row"]))}</p>', f'<p>{e(ep["intro"])}</p>']
+def sdate(r):
+    y, m, d = map(int, r["التاريخ"].split("-"))
+    return f"{d} {MONTHS[m - 1]}"
+
+
+def poster_html(ep, n):
+    return (f'<span class="fv-poster"><img src="/wp-content/themes/farhoon/img/face.png" alt="" width="56" height="56" loading="lazy">'
+            f'<span class="fv-ps-series">{e(SERIES[ep["p"]]["name"])}</span><strong class="fv-ps-title">{e(ep["title"])}</strong>'
+            f'<span class="fv-ps-soon">الفيديو يُنشر {e(sdate(ep["row"]))}</span></span>')
+
+
+def ep_html(ep, arts, n=0):
+    code = ep["code"]
+    h = [f'<article class="fv-ep fv-s-{ep["p"].lower()}" id="{code.lower()}">',
+         f'<div class="fv-media"><div class="fv-embed" data-code="{code}" data-title="{e(ep["title"])}">{embed_html(code, ep["title"], poster_html(ep, n))}</div></div>',
+         '<div class="fv-body">',
+         f'<p class="fv-meta"><span class="fv-num">الحلقة {n}</span><span class="fv-date">{e(gdate(ep["row"]))}</span></p>',
+         f'<h3 class="fv-title"><a href="#{code.lower()}">{e(ep["title"])}</a></h3>', f'<p class="fv-intro">{e(ep["intro"])}</p>']
     if ep.get("dhikr"):
         h.append(f'<p class="fv-dhikr">ذكرُ الحلقة: {e(ep["dhikr"])}</p>')
     h.append(f'<blockquote><p>{e(ep["hadith"])}</p><span class="fv-ref">المصدر: {e(ep["ref"])}</span></blockquote>')
     if ep["steps"]:
-        h.append("<h3>خطوات اليوم</h3><ol>" + "".join(f"<li>{e(s)}</li>" for s in ep["steps"]) + "</ol>")
-    rel = RELATED.get(ep["code"])
+        h.append('<div class="fv-steps"><h4>خطوات اليوم</h4><ol>' + "".join(f"<li>{e(x)}</li>" for x in ep["steps"]) + "</ol></div>")
+    rel = RELATED.get(code)
     if rel and rel in arts:
         h.append(f'<p class="fv-more">للتوسّع: {art_link(rel, arts)}</p>')
-    h.append(f'<div class="fv-embed" data-code="{ep["code"]}">{embed_html(ep["code"], ep["title"])}</div>')
-    h.append("</article>")
+    h.append("</div></article>")
     return "\n".join(h)
 
 
-def wrap(body):
-    return CSS + '\n<div class="fv">\n' + body + "\n</div>"
+def wrap(body, band, accent=""):
+    """band: kicker, sub, crumb, stats (list). The theme template (videos-page.php) moves it into the title band."""
+    data = "".join(f' data-{k}="{e(v)}"' for k, v in [("kicker", band["kicker"]), ("sub", band["sub"]), ("crumb", band["crumb"]),
+                                                       ("stats", " | ".join(band["stats"])), ("accent", accent)])
+    return f'<div class="fv-banddata" hidden{data}></div>\n<div class="fv">\n' + body + "\n</div>"
 
 
 # ---------------------------------------------------------------- text of the pages (MSA, own words, no new hadith)
@@ -392,20 +389,21 @@ dict(slug="ahadith-al-rizq-wal-sadaqa", title="أحاديث الرزق والص�
 
 
 def main_page(eps_by_p, arts):
-    cards = "".join(f'<li><h3><a href="/videos/{SERIES[p]["hub"]}/">{e(SERIES[p]["name"])}</a></h3><p>{e(SERIES_LINE[p])}</p>'
-                     f'<p class="fv-more">عدد الحلقات المجدولة: {len(eps_by_p.get(p, []))}</p></li>' for p in SERIES)
-    topics = "".join(f'<li><a href="/videos/{t["slug"]}/">{e(t["title"])}</a></li>' for t in TOPICS)
+    cards = "".join(f'<li class="fv-s-{p.lower()}"><a class="fv-scard" href="/videos/{SERIES[p]["hub"]}/"><span class="fv-scard-top"><span class="fv-scard-name">{e(SERIES[p]["name"])}</span>'
+                     f'<span class="fv-scard-count">{len(eps_by_p.get(p, []))} حلقة</span></span><span class="fv-scard-line">{e(SERIES_LINE[p])}</span>'
+                     f'<span class="fv-scard-go">شاهد الحلقات ←</span></a></li>' for p in SERIES)
+    topics = "".join(f'<li><a href="/videos/{t["slug"]}/"><span>{e(t["title"].split(":")[0])}</span><small>{e(t["title"].split(":", 1)[1].strip() if ":" in t["title"] else "")}</small></a></li>' for t in TOPICS)
     body = f"""<p class="fv-lead">فيديوهات فرحون مقاطع قصيرة تُنشر كلّ يوم، يحمل كلّ واحدٍ منها حديثًا نبويًّا صحيحًا واحدًا، ومعه فكرةٌ قريبة من حياتك اليومية وخطوةٌ عملية تستطيع أن تبدأ بها في اليوم نفسه. الهدف بسيط: أن يصل إليك حديثٌ صحيح في دقائق قليلة، فتفهمه وتعمل به، لا أن تمرّ عليه سريعًا ثم تنساه.</p>
 <p>نكتب نصوص الحلقات بالعربية الفصحى الواضحة، ونعرض الحديث بلفظه كما ورد في مصدره، ونذكر الكتاب ورقم الحديث على الشاشة. ولا نقدّم في الحلقات فتاوى ولا أحكامًا فقهية تفصيلية؛ فهذه لها أهلها من العلماء، أمّا نحن فنذكّر بالحديث ومعناه القريب وخطوةٍ للعمل به.</p>
 <h2>السلاسل الخمس</h2>
 <p>تتوزّع الحلقات على خمس سلاسل، لكلّ سلسلةٍ زاويةٌ مختلفة في عرض الحديث:</p>
-<ul class="fv-cards">{cards}</ul>
+<ul class="fv-series-cards">{cards}</ul>
 <p>في صفحة كلّ سلسلة تجد حلقاتها مرتّبةً بموعد النشر، ومع كلّ حلقة الحديث ومصدره وخطوات اليوم. وسيظهر الفيديو داخل الحلقة نفسها عند نشره.</p>
 <h2>أين تشاهد الحلقات؟</h2>
-<p>ستُنشر الحلقات على حسابات فرحون في يوتيوب (Shorts) وتيك توك وإنستغرام وفيسبوك وسناب شات وثريدز. وحسابات النشر قيد الإعداد، وسنضيف روابطها في هذه الصفحة حين تكتمل. وإلى ذلك الحين تجد نصّ كلّ حلقة وحديثها ومصدرها هنا في موقع فرحون.</p>
+<ul class="fv-platforms"><li>يوتيوب Shorts</li><li>تيك توك</li><li>إنستغرام</li><li>فيسبوك</li><li>سناب شات</li><li>ثريدز</li></ul>\n<p>ستُنشر الحلقات على حسابات فرحون في يوتيوب (Shorts) وتيك توك وإنستغرام وفيسبوك وسناب شات وثريدز. وحسابات النشر قيد الإعداد، وسنضيف روابطها في هذه الصفحة حين تكتمل. وإلى ذلك الحين تجد نصّ كلّ حلقة وحديثها ومصدرها هنا في موقع فرحون.</p>
 <h2>الأحاديث حسب الموضوع</h2>
 <p>إن كنت تبحث عن موضوعٍ بعينه لا عن سلسلة، فقد جمعنا أحاديث الحلقات في صفحاتٍ موضوعية، مع شرحٍ مبسّط ورابطٍ إلى كلّ حلقة:</p>
-<ul>{topics}</ul>
+<ul class="fv-topic-cards">{topics}</ul>
 <h2 id="verification">كيف نتحقّق من الأحاديث</h2>
 <div class="fv-box">
 <p>لا يُنشر حديثٌ في حلقات فرحون قبل أن يمرّ بخطوات تحقّقٍ ثابتة:</p>
@@ -423,17 +421,39 @@ def main_page(eps_by_p, arts):
     return dict(slug="videos", parent_slug="", title="فيديوهات فرحون: حديث نبوي صحيح كل يوم",
                 meta_title="فيديوهات فرحون: حديث نبوي صحيح كل يوم | فرحون",
                 meta_description="مقاطع قصيرة يومية من فرحون، في كل مقطع حديث صحيح بلفظه ومصدره وخطوة عملية. خمس سلاسل، وكل حديث متحقق منه في الدرر السنية.",
-                content_html=wrap(body))
+                content_html=wrap(body, dict(kicker="حديثٌ نبويٌّ صحيح كلّ يوم", crumb="فيديوهات فرحون",
+                    sub="مقاطع قصيرة، في كلّ مقطعٍ حديثٌ صحيح بلفظه ومصدره، وفكرةٌ من حياتك، وخطوةٌ تبدأ بها اليوم.",
+                    stats=[f"{sum(len(v) for v in eps_by_p.values())} حلقة", f"{len(SERIES)} سلاسل", "كلّ حديثٍ متحقَّقٌ منه"])))
+
+
+def series_nav(cur):
+    return '<nav class="fv-series-nav" aria-label="السلاسل">' + "".join(
+        f'<a class="fv-s-{q.lower()}{" on" if q == cur else ""}" href="/videos/{SERIES[q]["hub"]}/"{" aria-current=\"page\"" if q == cur else ""}>{e(SERIES[q]["name"])}</a>' for q in SERIES) + "</nav>"
 
 
 def hub_page(p, eps, arts):
     m = HUB_META[p]
-    body = HUB_INTRO[p] + f'\n<p class="fv-more">عدد الحلقات في هذه الصفحة: {len(eps)}. ولمعرفة طريقة التحقّق من الأحاديث راجع <a href="/videos/#verification">كيف نتحقّق من الأحاديث</a>.</p>\n'
-    body += "\n".join(ep_html(x, arts) for x in eps)
-    others = " · ".join(f'<a href="/videos/{SERIES[q]["hub"]}/">{e(SERIES[q]["name"])}</a>' for q in SERIES if q != p)
-    body += f'\n<p class="fv-more">سلاسل أخرى: {others} · <a href="/videos/">كلّ فيديوهات فرحون</a></p>'
+    months = []
+    for i, x in enumerate(eps, 1):
+        key = x["row"]["التاريخ"][:7]
+        if not months or months[-1][0] != key:
+            months.append((key, []))
+        months[-1][1].append((i, x))
+    def mname(k):
+        y, mm = map(int, k.split("-"))
+        return f"{MONTHS[mm - 1]} {y}"
+    body = series_nav(p) + '\n<section class="fv-intro-box">' + HUB_INTRO[p] + f'\n<p class="fv-more">عدد الحلقات في هذه الصفحة: {len(eps)}. ولمعرفة طريقة التحقّق من الأحاديث راجع <a href="/videos/#verification">كيف نتحقّق من الأحاديث</a>.</p></section>\n'
+    if len(months) > 1:
+        body += '<nav class="fv-month-nav" aria-label="الشهور">' + "".join(f'<a href="#m-{k}">{e(mname(k))} <small>{len(v)}</small></a>' for k, v in months) + "</nav>\n"
+    for k, v in months:
+        body += f'<section class="fv-month" id="m-{k}"><h2 class="fv-month-h">{e(mname(k))}<small>{len(v)} حلقة</small></h2>\n'
+        body += "\n".join(ep_html(x, arts, i) for i, x in v) + "\n</section>\n"
+    others = "".join(f'<a class="fv-s-{q.lower()}" href="/videos/{SERIES[q]["hub"]}/">{e(SERIES[q]["name"])}</a>' for q in SERIES if q != p)
+    body += f'\n<section class="fv-end"><h2>سلاسل أخرى من فرحون</h2><div class="fv-end-links">{others}<a href="/videos/">كلّ فيديوهات فرحون</a></div></section>'
+    span = f"{mname(months[0][0])} – {mname(months[-1][0])}" if len(months) > 1 else (mname(months[0][0]) if months else "")
+    band = dict(kicker="سلسلة من فيديوهات فرحون", crumb=SERIES[p]["name"], sub=SERIES_LINE[p], stats=[f"{len(eps)} حلقة", span, "حديثٌ صحيح في كلّ حلقة"])
     return dict(slug=SERIES[p]["hub"], parent_slug="videos", title=m["title"], meta_title=m["mt"], meta_description=m["md"],
-                content_html=wrap(body))
+                content_html=wrap(body, band, p.lower()))
 
 
 def topic_page(t, by_code, arts):
@@ -454,14 +474,16 @@ def topic_page(t, by_code, arts):
         links = "، ".join(f'<a href="/videos/{SERIES[x["p"]]["hub"]}/#{x["code"].lower()}">{e(x["title"])}</a> ({e(SERIES[x["p"]]["name"])})' for x in g["eps"])
         rel = next((RELATED[x["code"]] for x in g["eps"] if RELATED.get(x["code"]) in arts), None)
         extra = f' · للتوسّع: {art_link(rel, arts)}' if rel else ""
-        items.append(f'<li><blockquote><p>{e(ep["hadith"])}</p><span class="fv-ref">المصدر: {e(ep["ref"])}</span></blockquote>'
-                     f'<p class="fv-more">شاهد الحلقة: {links}{extra}</p></li>')
-    more = "، ".join(art_link(s, arts) for s in t["arts"] if s in arts)
-    others = " · ".join(f'<a href="/videos/{o["slug"]}/">{e(o["title"])}</a>' for o in TOPICS if o is not t)
+        items.append(f'<li class="fv-hcard"><blockquote><p>{e(ep["hadith"])}</p><span class="fv-ref">المصدر: {e(ep["ref"])}</span></blockquote>'
+                     f'<p class="fv-more"><span class="fv-watch">▶ شاهد الحلقة:</span> {links}{extra}</p></li>')
+    more = "".join(f"<li>{art_link(s, arts)}</li>" for s in t["arts"] if s in arts)
+    others = "".join(f'<a href="/videos/{o["slug"]}/">{e(o["title"].split(":")[0])}</a>' for o in TOPICS if o is not t)
     body = (t["body"] + f'\n<h2>الأحاديث كما وردت في الحلقات</h2>\n<p>عدد الأحاديث في هذه الصفحة: {len(groups)}. وكلّ حديثٍ منها منقولٌ بلفظه من نصّ الحلقة، مع مصدره، بعد التحقّق منه في موسوعة الدرر السنية (<a href="/videos/#verification">طريقة التحقّق</a>).</p>\n'
-            f'<ol>{"".join(items)}</ol>\n<h2>اقرأ أيضًا</h2>\n<p>من مدوّنة فرحون: {more}.</p>\n<p class="fv-more">صفحات موضوعية أخرى: {others} · <a href="/videos/">كلّ فيديوهات فرحون</a></p>')
+            f'<ol class="fv-hcards">{"".join(items)}</ol>\n<h2>اقرأ أيضًا في مدوّنة فرحون</h2>\n<ul class="fv-read">{more}</ul>\n<section class="fv-end"><h2>صفحات موضوعية أخرى</h2><div class="fv-end-links">{others}<a href="/videos/">كلّ فيديوهات فرحون</a></div></section>')
+    band = dict(kicker="أحاديث حسب الموضوع", crumb=t["title"].split(":")[0], sub=t["md"],
+                stats=[f"{len(groups)} حديثًا", "بلفظها ومصدرها", "مع حلقات الفيديو"])
     return dict(slug=t["slug"], parent_slug="videos", title=t["title"], meta_title=t["mt"], meta_description=t["md"],
-                content_html=wrap(body)), len(groups)
+                content_html=wrap(body, band, "topic")), len(groups)
 
 
 # ---------------------------------------------------------------- checks
@@ -507,6 +529,8 @@ def check(pages, eps, items, qulha, arts):
                     errs.append(f"{p['slug']}: bad anchor {href}")
                 if an and not pg and an != "verification":
                     errs.append(f"{p['slug']}: bad anchor {href}")
+                continue
+            if re.match(r"^#(m-\d{4}-\d{2}|[a-z]{2}-[\d-]+)$", href):
                 continue
             if href != "/editorial-policy/" and not re.match(r"https://(www\.)?(youtube\.com|youtu\.be|tiktok\.com|instagram\.com|facebook\.com|snapchat\.com|threads\.(net|com))/", href):
                 errs.append(f"{p['slug']}: unexpected link {href}")
