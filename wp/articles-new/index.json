@@ -933,5 +933,39 @@
   "file": "145-monday-thursday-fasting.json",
   "slug": "monday-thursday-fasting",
   "title": "صيام الاثنين والخميس: فضله ونيته وحكم الجمع مع القضاء"
+ },
+ {
+  "number": 146,
+  "file": "146-ramadan-2027-date.json",
+  "slug": "ramadan-2027-date",
+  "title": "متى رمضان 2027؟ الموعد المتوقع وكم بقي عليه وموعد عيد الفطر",
+  "en": "146-ramadan-2027-date.en.json"
+ },
+ {
+  "number": 147,
+  "file": "147-umrah-in-ramadan.json",
+  "slug": "umrah-in-ramadan",
+  "title": "العمرة في رمضان: فضلها ومعنى أنها تعدل حجة وأفضل وقت لها",
+  "en": "147-umrah-in-ramadan.en.json"
+ },
+ {
+  "number": 148,
+  "file": "148-died-with-missed-fasts.json",
+  "slug": "died-with-missed-fasts",
+  "title": "من مات وعليه صيام من رمضان: هل يُصام عنه أم يُطعم؟"
+ },
+ {
+  "number": 149,
+  "file": "149-diabetes-fasting.json",
+  "slug": "diabetes-fasting",
+  "title": "صيام مريض السكري: متى يصوم ومتى يجب أن يفطر؟",
+  "en": "149-diabetes-fasting.en.json"
+ },
+ {
+  "number": 150,
+  "file": "150-menstruation-in-ramadan.json",
+  "slug": "menstruation-in-ramadan",
+  "title": "الحيض في رمضان: الطهر قبل الفجر وقضاء الصيام وحبوب منع الدورة",
+  "en": "150-menstruation-in-ramadan.en.json"
  }
 ]
