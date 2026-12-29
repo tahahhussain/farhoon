@@ -974,5 +974,12 @@
   "slug": "ramadan-quiz",
   "title": "أسئلة رمضانية مع خيارات: ٣٠ سؤالًا وجوابًا بالأدلة للمسابقات",
   "en": "151-ramadan-quiz.en.json"
+ },
+ {
+  "number": 152,
+  "file": "152-ramadan-greetings.json",
+  "slug": "ramadan-greetings",
+  "title": "حكم التهنئة برمضان وعباراتها: رمضان مبارك أم رمضان كريم؟",
+  "en": "152-ramadan-greetings.en.json"
  }
 ]
