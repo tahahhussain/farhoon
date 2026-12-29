@@ -981,5 +981,25 @@
   "slug": "ramadan-greetings",
   "title": "حكم التهنئة برمضان وعباراتها: رمضان مبارك أم رمضان كريم؟",
   "en": "152-ramadan-greetings.en.json"
+ },
+ {
+  "number": 153,
+  "file": "153-daily-ramadan-duas.json",
+  "slug": "daily-ramadan-duas",
+  "title": "دعاء كل يوم من رمضان: هل ثبت عن النبي ﷺ؟ و٣٠ دعاءً صحيحًا",
+  "en": "153-daily-ramadan-duas.en.json"
+ },
+ {
+  "number": 154,
+  "file": "154-ramadan-school-speech.json",
+  "slug": "ramadan-school-speech",
+  "title": "إذاعة مدرسية عن رمضان كاملة وكلمة قصيرة للأطفال جاهزة للقراءة"
+ },
+ {
+  "number": 155,
+  "file": "155-tahajjud-prayer.json",
+  "slug": "tahajjud-prayer",
+  "title": "صلاة التهجد في رمضان: الفرق بينها وبين التراويح وكم ركعة وكيف تصلى",
+  "en": "155-tahajjud-prayer.en.json"
  }
 ]
