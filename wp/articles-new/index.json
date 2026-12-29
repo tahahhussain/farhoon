@@ -967,5 +967,12 @@
   "slug": "menstruation-in-ramadan",
   "title": "الحيض في رمضان: نزول الدم قبل المغرب والطهر قبل الفجر والقضاء",
   "en": "150-menstruation-in-ramadan.en.json"
+ },
+ {
+  "number": 151,
+  "file": "151-ramadan-quiz.json",
+  "slug": "ramadan-quiz",
+  "title": "أسئلة رمضانية مع خيارات: ٣٠ سؤالًا وجوابًا بالأدلة للمسابقات",
+  "en": "151-ramadan-quiz.en.json"
  }
 ]
