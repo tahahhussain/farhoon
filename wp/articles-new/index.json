@@ -1001,5 +1001,12 @@
   "slug": "tahajjud-prayer",
   "title": "صلاة التهجد في رمضان: الفرق بينها وبين التراويح وكم ركعة وكيف تصلى",
   "en": "155-tahajjud-prayer.en.json"
+ },
+ {
+  "number": 156,
+  "file": "156-taraweeh-at-home.json",
+  "slug": "taraweeh-at-home",
+  "title": "صلاة التراويح في البيت وللنساء: كيف تصلى وكم ركعة وهل المسجد أفضل؟",
+  "en": "156-taraweeh-at-home.en.json"
  }
 ]
