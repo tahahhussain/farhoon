@@ -1008,5 +1008,12 @@
   "slug": "taraweeh-at-home",
   "title": "صلاة التراويح في البيت وللنساء: كيف تصلى وكم ركعة وهل المسجد أفضل؟",
   "en": "156-taraweeh-at-home.en.json"
+ },
+ {
+  "number": 157,
+  "file": "157-janabah-while-fasting.json",
+  "slug": "janabah-while-fasting",
+  "title": "الاحتلام في نهار رمضان: هل يبطل الصيام؟ وحكم من أصبح جنبًا وهو صائم",
+  "en": "157-janabah-while-fasting.en.json"
  }
 ]
